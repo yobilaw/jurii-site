@@ -26,7 +26,7 @@
 }
 
 html, body, #root, #root>div {
-  @apply bg-neutral text-neutral-content;
+  /*@apply bg-neutral text-neutral-content;*/
 }
 
 

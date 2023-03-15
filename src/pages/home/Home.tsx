@@ -13,12 +13,12 @@ const Home = () => {
 
     return (
         <>
-            <div className="relative max-w-6xl mx-auto h-0 pointer-events-none" aria-hidden="true">
-                <PageIllustration/>
-            </div>
+            {/*<div className="relative max-w-6xl mx-auto h-0 pointer-events-none" aria-hidden="true">*/}
+            {/*    <PageIllustration/>*/}
+            {/*</div>*/}
 
             {/*  Page sections */}
-            <HeroFeatures/>
+            <HeroHome/>
             <Process/>
             {/*<FeaturesHome />*/}
             {/*<Tabs />*/}

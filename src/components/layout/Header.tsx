@@ -38,7 +38,7 @@ const Header = () => {
                     {/* Site branding */}
                     <div className="shrink-0 mr-4">
                         {/* Logo */}
-                        <Link to="/" className="block text-neutral-content" aria-label="Cruip">
+                        <Link to="/" className="block text-neutral-content" aria-label="Jurii">
                             <LogoMenu />
                         </Link>
                     </div>
@@ -77,7 +77,7 @@ const Header = () => {
 
                         <ul className="flex  justify-end flex-wrap items-center">
                             <li>
-                                <Link to="/signin" className="btn btn-outline transition duration-150 ease-in-out">Sign in</Link>
+                                <Link to="/signin" className="btn btn-outline btn-secondary transition duration-150 ease-in-out">Sign in</Link>
                             </li>
                             <li>
                                 <Link to="/signup" className="btn btn-primary ml-3">Sign up</Link>

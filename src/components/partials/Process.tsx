@@ -22,8 +22,8 @@ const Process = () => {
                                  style={{width: 'calc(100% - 32px)', left: 'calc(50% + 48px)', top: '32px'}}
                                  data-aos="fade-in" data-aos-delay="200"></div>
                             <svg className="w-16 h-16 mb-4" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
-                                <rect className="fill-current text-yellow-600" width="64" height="64" rx="32"/>
-                                <path className="stroke-current text-yellow-300" strokeWidth="2" strokeLinecap="square"
+                                <rect className="fill-current text-accent" width="64" height="64" rx="32"/>
+                                <path className="stroke-current text-white" strokeWidth="2" strokeLinecap="square"
                                       d="M21 23h22v18H21z" fill="none" fillRule="evenodd"/>
                                 <path className="stroke-current text-yellow-100" d="M26 28h12M26 32h12M26 36h5"
                                       strokeWidth="2" strokeLinecap="square"/>
@@ -40,9 +40,9 @@ const Process = () => {
                                  style={{width: 'calc(100% - 32px)', left: 'calc(50% + 48px)', top: '32px'}}
                                  data-aos="fade-in" data-aos-delay="400"></div>
                             <svg className="w-16 h-16 mb-4" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
-                                <rect className="fill-current text-yellow-600" width="64" height="64" rx="32"/>
+                                <rect className="fill-current text-accent" width="64" height="64" rx="32"/>
                                 <g fill="none" fillRule="evenodd">
-                                    <path className="stroke-current text-yellow-300"
+                                    <path className="stroke-current text-white"
                                           d="M40 22a2 2 0 012 2v16a2 2 0 01-2 2H24a2 2 0 01-2-2V24a2 2 0 012-2"
                                           strokeWidth="2" strokeLinecap="square"/>
                                     <path className="stroke-current text-yellow-100" strokeWidth="2"
@@ -57,8 +57,8 @@ const Process = () => {
                         {/* 3rd item */}
                         <div className="relative flex flex-col items-center" data-aos="fade-up" data-aos-delay="400">
                             <svg className="w-16 h-16 mb-4" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
-                                <rect className="fill-current text-yellow-600" width="64" height="64" rx="32"/>
-                                <path className="stroke-current text-yellow-300" strokeWidth="2" strokeLinecap="square"
+                                <rect className="fill-current text-accent" width="64" height="64" rx="32"/>
+                                <path className="stroke-current text-white" strokeWidth="2" strokeLinecap="square"
                                       d="M21 35l4 4 12-15" fill="none" fillRule="evenodd"/>
                                 <path className="stroke-current text-yellow-100" d="M42 29h-3M42 34h-7M42 39H31"
                                       strokeWidth="2" strokeLinecap="square"/>
