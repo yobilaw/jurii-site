@@ -44,15 +44,17 @@ export const LogoHome = () => {
 export const LogoFooter = () => {
   return (
     <div className="flex justify-center items-center">
-      <Image
-        src={LogoEmblemSvg}
-        alt="Picture of the author"
-        className="h-10 pr-1 w-auto"
-        // width={500} automatically provided
-        // height={500} automatically provided
-        // blurDataURL="data:..." automatically provided
-        // placeholder="blur" // Optional blur-up while loading
-      />
+      <div className="h-10 pr-1">
+        <Image
+          src={LogoEmblemSvg}
+          alt="Picture of the author"
+          className="h-10 pr-1 w-auto"
+          // width={500} automatically provided
+          // height={500} automatically provided
+          // blurDataURL="data:..." automatically provided
+          // placeholder="blur" // Optional blur-up while loading
+        />
+      </div>
       <h2 className="pt-3 text-3xl font-yobii">
         Yobii<span className="text-primary">:</span>
       </h2>
