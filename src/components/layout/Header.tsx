@@ -37,7 +37,7 @@ const Header = () => {
           {/* Site branding */}
           <div className="shrink-0 mr-4">
             {/* Logo */}
-            <Link href="/" className="block text-neutral" aria-label="Cruip">
+            <Link href="/" className="block text-neutral-content" aria-label="Cruip">
               <LogoMenu />
             </Link>
           </div>
@@ -47,41 +47,53 @@ const Header = () => {
             {/* Desktop menu links */}
             <ul className="flex justify-end flex-wrap items-center pr-4">
               <li>
-                <Link href="/features" className="text-neutral hover:text-primary px-4 py-2 flex items-center transition duration-150 ease-in-out">
+                <Link
+                  href="/features"
+                  className="text-neutral-content hover:text-primary px-4 py-2 flex items-center transition duration-150 ease-in-out"
+                >
                   Features
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="text-neutral hover:text-primary px-4 py-2 flex items-center transition duration-150 ease-in-out">
+                <Link
+                  href="/about"
+                  className="text-neutral-content hover:text-primary px-4 py-2 flex items-center transition duration-150 ease-in-out"
+                >
                   About
                 </Link>
               </li>
               <li>
-                <Link href="/resources" className="text-neutral hover:text-primary px-4 py-2 flex items-center transition duration-150 ease-in-out">
+                <Link
+                  href="/resources"
+                  className="text-neutral-content hover:text-primary px-4 py-2 flex items-center transition duration-150 ease-in-out"
+                >
                   Resources
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="text-neutral hover:text-primary px-4 py-2 flex items-center transition duration-150 ease-in-out">
+                <Link
+                  href="/contact"
+                  className="text-neutral-content hover:text-primary px-4 py-2 flex items-center transition duration-150 ease-in-out"
+                >
                   Contact
                 </Link>
               </li>
               {/*<Dropdown title="Docs & Resources">
                                 <li>
-                                    <Link href="/contact" className="font-medium text-sm text-neutral hover:text-primary flex py-2 px-4 leading-tight">Documentation</Link>
+                                    <Link href="/contact" className="font-medium text-sm text-neutral-content hover:text-primary flex py-2 px-4 leading-tight">Documentation</Link>
                                 </li>
                                 <li>
-                                    <Link href="/help" className="font-medium text-sm text-neutral hover:text-primary flex py-2 px-4 leading-tight">Help center</Link>
+                                    <Link href="/help" className="font-medium text-sm text-neutral-content hover:text-primary flex py-2 px-4 leading-tight">Help center</Link>
                                 </li>
                                 <li>
-                                    <Link href="/404" className="font-medium text-sm text-neutral hover:text-primary flex py-2 px-4 leading-tight">404</Link>
+                                    <Link href="/404" className="font-medium text-sm text-neutral-content hover:text-primary flex py-2 px-4 leading-tight">404</Link>
                                 </li>
                             </Dropdown>*/}
             </ul>
 
             <ul className="flex  justify-end flex-wrap items-center">
               <li>
-                <Link href="/signin" className="btn btn-outline transition duration-150 ease-in-out">
+                <Link href="/signin" className="btn btn-secondary btn-outline transition duration-150 ease-in-out">
                   Sign in
                 </Link>
               </li>
@@ -105,7 +117,7 @@ const Header = () => {
             >
               <span className="sr-only">Menu</span>
               <svg
-                className="w-6 h-6 fill-current text-neutral hover:text-gray-200 transition duration-150 ease-in-out"
+                className="w-6 h-6 fill-current text-neutral-content hover:text-gray-200 transition duration-150 ease-in-out"
                 viewBox="0 0 24 24"
                 xmlns="http://www.w3.org/2000/svg"
               >
@@ -124,28 +136,28 @@ const Header = () => {
             >
               <ul className="bg-neutral px-4 py-2">
                 <li>
-                  <Link href="/features" className="flex text-neutral hover:text-primary py-2">
+                  <Link href="/features" className="flex text-neutral-content hover:text-primary py-2">
                     Features
                   </Link>
                 </li>
                 <li>
-                  <Link href="/about" className="flex text-neutral hover:text-primary py-2">
+                  <Link href="/about" className="flex text-neutral-content hover:text-primary py-2">
                     About
                   </Link>
                 </li>
                 <li>
-                  <Link href="/resources" className="flex text-neutral hover:text-primary py-2">
+                  <Link href="/resources" className="flex text-neutral-content hover:text-primary py-2">
                     Resources
                   </Link>
                 </li>
                 <li>
-                  <Link href="/contact" className="flex text-neutral hover:text-primary py-2">
+                  <Link href="/contact" className="flex text-neutral-content hover:text-primary py-2">
                     Contact
                   </Link>
                 </li>
 
                 {/*<li className="py-2 my-2 border-t border-b border-gray-700">
-                                    <span className="flex text-neutral py-2">Support</span>
+                                    <span className="flex text-neutral-content py-2">Support</span>
                                     <ul className="pl-4">
                                         <li>
                                             <Link href="/contact" className="text-sm flex font-medium text-gray-400 hover:text-primary py-2">Contact us</Link>

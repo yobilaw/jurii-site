@@ -6,7 +6,8 @@ export const Logo = () => {
   return (
     <>
       <h2 className="pt-6 text-center text-5xl font-yobii">
-        Yobii: <span className="text-primary">Identity</span>
+        jurii
+        {/* <span className="text-primary">: Identity</span> */}
       </h2>
     </>
   );
@@ -16,7 +17,8 @@ export const LogoMenu = () => {
   return (
     <>
       <h2 className="pt-2 text-2xl font-yobii">
-        Yobii<span className="text-primary">: Identity</span>
+        jurii
+        {/* <span className="text-primary">: Identity</span> */}
       </h2>
     </>
   );
@@ -35,7 +37,8 @@ export const LogoHome = () => {
         // placeholder="blur" // Optional blur-up while loading
       />
       <h2 className="pt-6 text-center text-5xl font-yobii">
-        Yobii: <span className="text-primary">Identity</span>
+        jurii
+        {/* <span className="text-primary">Identity</span> */}
       </h2>
     </>
   );
@@ -56,7 +59,8 @@ export const LogoFooter = () => {
         />
       </div>
       <h2 className="pt-3 text-3xl font-yobii">
-        Yobii<span className="text-primary">:</span>
+        jurii
+        {/* <span className="text-primary">:</span> */}
       </h2>
     </div>
   );
