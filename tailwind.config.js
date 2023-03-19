@@ -65,12 +65,12 @@ module.exports = {
         98: '.98',
       },
     },
-    screens: {
-      sm: '600px',
-      md: '1024px',
-      lg: '1440px',
-      xl: '1920px',
-    },
+    // screens: {
+    //   sm: '600px',
+    //   md: '1024px',
+    //   lg: '1440px',
+    //   xl: '1920px',
+    // },
     fontFamily: {
       inter: ['Inter', 'sans-serif'],
       'architects-daughter': ['"Architects Daughter"', 'sans-serif'],
