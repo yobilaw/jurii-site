@@ -12,7 +12,7 @@ function HeroHome() {
     <section className="relative">
       {/* Dark background */}
       <div
-        className="absolute inset-0 bg-slate-900 pointer-events-none -z-10 [clip-path:polygon(0_0,_5760px_0,_5760px_calc(100%_-_352px),_0_100%)]"
+        className="absolute inset-0 bg-neutral pointer-events-none -z-10 [clip-path:polygon(0_0,_5760px_0,_5760px_calc(100%_-_352px),_0_100%)]"
         aria-hidden="true"
       ></div>
 

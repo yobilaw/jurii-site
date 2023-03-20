@@ -2,6 +2,9 @@ import Head from 'next/head';
 import HeroHome from '@/components/partials/HeroHome';
 import HomeWhat from '@/components/partials/home/HomeWhat';
 import HomeWhy from '@/components/partials/home/HomeWhy';
+import HomeWho from '@/components/partials/home/HomeWho';
+import HomeHow from '@/components/partials/home/HomeHow';
+import HomeCta from '@/components/partials/home/HomeCta';
 
 export default function Home() {
   return (
@@ -15,13 +18,9 @@ export default function Home() {
       <HeroHome />
       <HomeWhat />
       <HomeWhy />
-      {/* <FeaturesBlocks /> */}
-      {/* <FeaturesHome /> */}
-      {/* <FeaturesHome02 /> */}
-      {/* <FeaturesHome03 /> */}
-      {/* <Target /> */}
-      {/* <PricingSection /> */}
-      {/* <Cta /> */}
+      <HomeWho />
+      <HomeHow />
+      <HomeCta />
     </>
   );
 }
