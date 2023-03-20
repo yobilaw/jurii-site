@@ -14,7 +14,7 @@ const HomeCta = () => {
             </div>
 
             <div className="relative">
-              <h2 className="h2 font-playfair-display text-slate-800 mb-4">
+              <h2 className="h2 text-slate-800 mb-4">
                 Say goodbye to borders, <br /> and <span className="text-secondary">expand your horizons</span>.
               </h2>
               <p className="text-xl text-slate-500 mb-8">

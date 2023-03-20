@@ -11,13 +11,10 @@ import AvatarImage06 from '../images/support-avatar-06.jpg';
 function SupportContent() {
   return (
     <section className="bg-slate-50">
-
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="py-12 md:py-20">
-
           {/* Articles */}
           <div className="max-w-3xl mx-auto space-y-4" data-aos-id-support>
-
             {/* Article*/}
             <article className="bg-white p-6 md:px-8 shadow-lg" data-aos="fade-up" data-aos-anchor="[data-aos-id-support]">
               <div className="flex">
@@ -30,8 +27,10 @@ function SupportContent() {
                 {/* Content */}
                 <div className="grow">
                   <header>
-                    <h2 className="h4 font-playfair-display mb-2">
-                      <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="#0">Getting Started with Tidy</Link>
+                    <h2 className="h4 mb-2">
+                      <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="#0">
+                        Getting Started with Tidy
+                      </Link>
                     </h2>
                   </header>
                   <p className="text-slate-500 mb-4">New to Tidy or feeling a little lost? Start here ;)</p>
@@ -41,7 +40,16 @@ function SupportContent() {
                       <img className="rounded-full border-2 border-white box-content" src={AvatarImage02} width="32" height="32" alt="Avatar 02" />
                       <img className="rounded-full border-2 border-white box-content" src={AvatarImage03} width="32" height="32" alt="Avatar 03" />
                     </div>
-                    <div className="grow text-sm font-medium text-slate-600"><Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">4 Articles</Link> written by <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">Anna L.</Link>, and 2 others</div>
+                    <div className="grow text-sm font-medium text-slate-600">
+                      <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        4 Articles
+                      </Link>{' '}
+                      written by{' '}
+                      <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        Anna L.
+                      </Link>
+                      , and 2 others
+                    </div>
                   </footer>
                 </div>
               </div>
@@ -59,8 +67,10 @@ function SupportContent() {
                 {/* Content */}
                 <div className="grow">
                   <header>
-                    <h2 className="h4 font-playfair-display mb-2">
-                      <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="#0">Account Access and Billing</Link>
+                    <h2 className="h4 mb-2">
+                      <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="#0">
+                        Account Access and Billing
+                      </Link>
                     </h2>
                   </header>
                   <p className="text-slate-500 mb-4">Managing your account; upgrading, downgrading and cancellations, payments, etc.</p>
@@ -70,7 +80,16 @@ function SupportContent() {
                       <img className="rounded-full border-2 border-white box-content" src={AvatarImage04} width="32" height="32" alt="Avatar 04" />
                       <img className="rounded-full border-2 border-white box-content" src={AvatarImage05} width="32" height="32" alt="Avatar 05" />
                     </div>
-                    <div className="grow text-sm font-medium text-slate-600"><Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">7 Articles</Link> written by <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">Anna L.</Link>, and 2 others</div>
+                    <div className="grow text-sm font-medium text-slate-600">
+                      <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        7 Articles
+                      </Link>{' '}
+                      written by{' '}
+                      <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        Anna L.
+                      </Link>
+                      , and 2 others
+                    </div>
                   </footer>
                 </div>
               </div>
@@ -88,8 +107,10 @@ function SupportContent() {
                 {/* Content */}
                 <div className="grow">
                   <header>
-                    <h2 className="h4 font-playfair-display mb-2">
-                      <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="#0">Best Practices</Link>
+                    <h2 className="h4 mb-2">
+                      <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="#0">
+                        Best Practices
+                      </Link>
                     </h2>
                   </header>
                   <p className="text-slate-500 mb-4">Practical platform tips and recommendations.</p>
@@ -99,7 +120,16 @@ function SupportContent() {
                       <img className="rounded-full border-2 border-white box-content" src={AvatarImage02} width="32" height="32" alt="Avatar 02" />
                       <img className="rounded-full border-2 border-white box-content" src={AvatarImage03} width="32" height="32" alt="Avatar 03" />
                     </div>
-                    <div className="grow text-sm font-medium text-slate-600"><Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">2 Articles</Link> written by <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">Kevin P.</Link>, and 2 others</div>
+                    <div className="grow text-sm font-medium text-slate-600">
+                      <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        2 Articles
+                      </Link>{' '}
+                      written by{' '}
+                      <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        Kevin P.
+                      </Link>
+                      , and 2 others
+                    </div>
                   </footer>
                 </div>
               </div>
@@ -117,8 +147,10 @@ function SupportContent() {
                 {/* Content */}
                 <div className="grow">
                   <header>
-                    <h2 className="h4 font-playfair-display mb-2">
-                      <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="#0">API</Link>
+                    <h2 className="h4 mb-2">
+                      <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="#0">
+                        API
+                      </Link>
                     </h2>
                   </header>
                   <p className="text-slate-500 mb-4">Find the most commonly asked questions about Tidy's API</p>
@@ -126,7 +158,15 @@ function SupportContent() {
                     <div className="flex shrink-0 -space-x-3 -ml-0.5 mr-3">
                       <img className="rounded-full border-2 border-white box-content" src={AvatarImage01} width="32" height="32" alt="Avatar 01" />
                     </div>
-                    <div className="grow text-sm font-medium text-slate-600"><Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">2 Articles</Link> written by <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">Anna L.</Link></div>
+                    <div className="grow text-sm font-medium text-slate-600">
+                      <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        2 Articles
+                      </Link>{' '}
+                      written by{' '}
+                      <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        Anna L.
+                      </Link>
+                    </div>
                   </footer>
                 </div>
               </div>
@@ -144,8 +184,10 @@ function SupportContent() {
                 {/* Content */}
                 <div className="grow">
                   <header>
-                    <h2 className="h4 font-playfair-display mb-2">
-                      <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="#0">Other Tools</Link>
+                    <h2 className="h4 mb-2">
+                      <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="#0">
+                        Other Tools
+                      </Link>
                     </h2>
                   </header>
                   <p className="text-slate-500 mb-4">Tutorials, FAQs and best practices with tools like Tidy Pro, Tidy Tracker, and more.</p>
@@ -155,14 +197,21 @@ function SupportContent() {
                       <img className="rounded-full border-2 border-white box-content" src={AvatarImage04} width="32" height="32" alt="Avatar 04" />
                       <img className="rounded-full border-2 border-white box-content" src={AvatarImage05} width="32" height="32" alt="Avatar 05" />
                     </div>
-                    <div className="grow text-sm font-medium text-slate-600"><Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">5 Articles</Link> written by <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">Anna L.</Link>, and 2 others</div>
+                    <div className="grow text-sm font-medium text-slate-600">
+                      <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        5 Articles
+                      </Link>{' '}
+                      written by{' '}
+                      <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        Anna L.
+                      </Link>
+                      , and 2 others
+                    </div>
                   </footer>
                 </div>
               </div>
             </article>
-
           </div>
-
         </div>
       </div>
     </section>

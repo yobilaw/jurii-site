@@ -22,7 +22,7 @@ function HeroHome() {
           <div className="max-w-xl mx-auto md:max-w-none md:flex md:items-center md:space-x-8 lg:space-x-16 xl:space-x-20 space-y-16 md:space-y-0">
             {/* Content */}
             <div className="text-center md:text-left md:min-w-[30rem]" data-aos="fade-right">
-              <h1 className="h1 font-playfair-display text-slate-100 mb-4">
+              <h1 className="h1 text-slate-100 mb-4">
                 Connect, Choose <br />& Collaborate
               </h1>
               <p className="text-xl text-slate-400 mb-8">

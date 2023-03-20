@@ -30,7 +30,7 @@ const HomeWhy = () => {
         <div className="py-12 md:py-20 border-t border-slate-200">
           {/* Section header */}
           <div className="max-w-3xl mx-auto text-center pb-12 md:pb-20">
-            <h2 className="h2 font-playfair-display text-slate-800">Why Jurii ?</h2>
+            <h2 className="h2 text-slate-800">Why Jurii ?</h2>
           </div>
 
           {/* Section content */}
@@ -108,7 +108,7 @@ const HomeWhy = () => {
             {/* Content */}
             <div className="md:w-7/12 lg:w-1/2" data-aos="fade-up">
               <div className="mb-8 text-center md:text-left">
-                <h3 className="h3 text-slate-800 font-playfair-display mb-3">For Companies</h3>
+                <h3 className="h3 text-slate-800 mb-3">For Companies</h3>
                 <p className="text-xl text-slate-500">
                   Finding the right law firm for your needs is difficult locally, and near impossible internationally, we make things easier by
                   bringing them to you, with advanced searching, and well vetted companies, finding the right law firm became a click away.
@@ -274,7 +274,7 @@ const HomeWhy = () => {
             {/* Content */}
             <div className="md:w-7/12 lg:w-1/2" data-aos="fade-up">
               <div className="mb-8 text-center md:text-left">
-                <h3 className="h3 text-slate-800 font-playfair-display mb-3">For Law Firms</h3>
+                <h3 className="h3 text-slate-800 mb-3">For Law Firms</h3>
                 <p className="text-xl text-slate-500">
                   If your not a huge Legal500 Law Firm chances are your probably invisible to the rest of the world. Make that a thing of the past and
                   join now to expand your reach to a new global market.

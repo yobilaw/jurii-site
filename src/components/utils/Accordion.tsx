@@ -1,26 +1,24 @@
 import React, { useState, useRef, useEffect } from 'react';
 import PropTypes from 'prop-types';
 
-function Accordion({
-  children,
-  tag = 'li',
-  title,
-  active
-}) {
+function Accordion({ children, tag = 'li', title, active }) {
   const [accordionOpen, setAccordionOpen] = useState(false);
   const accordion = useRef(null);
   const Component = tag;
 
   useEffect(() => {
-    setAccordionOpen(active)
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [accordion])
+    setAccordionOpen(active);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [accordion]);
 
   return (
     <Component>
       <button
-        className="h4 font-playfair-display flex items-center justify-between w-full text-left py-5"
-        onClick={(e) => { e.preventDefault(); setAccordionOpen(!accordionOpen); }}
+        className="h4 flex items-center justify-between w-full text-left py-5"
+        onClick={(e) => {
+          e.preventDefault();
+          setAccordionOpen(!accordionOpen);
+        }}
         aria-expanded={accordionOpen}
       >
         <span>{title}</span>
@@ -42,9 +40,7 @@ function Accordion({
 export default Accordion;
 
 Accordion.propTypes = {
-  children: PropTypes.oneOfType([
-    PropTypes.string.isRequired
-  ]),
+  children: PropTypes.oneOfType([PropTypes.string.isRequired]),
   tag: PropTypes.string,
   title: PropTypes.string.isRequired,
   active: PropTypes.bool,
