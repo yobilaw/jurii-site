@@ -7,7 +7,7 @@ function WofSingleHero() {
   return (
     <section className="relative">
       {/* Dark background */}
-      <div className="absolute inset-0 bg-slate-900 pointer-events-none -z-10" aria-hidden="true">
+      <div className="absolute inset-0 bg-gray-900 pointer-events-none -z-10" aria-hidden="true">
         <div className="w-full h-full" data-aos="fade">
           <img className="opacity-10 w-full h-full object-cover" src={PageHero} width="1440" height="497" alt="Hero" />
         </div>
@@ -28,10 +28,10 @@ function WofSingleHero() {
                 </span>{' '}
                 Back to Wall of Love
               </Link>
-              <h1 className="h2 text-slate-100 mb-4">How Black Inc. Increased team collboration with Tidy</h1>
+              <h1 className="h2 text-gray-50 mb-4">How Black Inc. Increased team collboration with Tidy</h1>
             </div>
-            <div className="text-slate-400" data-aos="fade-up">
-              4 min read <span className="text-slate-600">·</span> Sep 24, 2021
+            <div className="text-gray-400" data-aos="fade-up">
+              4 min read <span className="text-gray-600">·</span> Sep 24, 2021
             </div>
           </div>
         </div>

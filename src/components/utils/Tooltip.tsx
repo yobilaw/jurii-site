@@ -1,12 +1,7 @@
 import React, { useState } from 'react';
 import Transition from '../utils/Transition';
 
-function Tooltip({
-  children,
-  className,
-  position,
-}) {
-
+function Tooltip({ children, className, position }) {
   const [tooltipOpen, setTooltipOpen] = useState(false);
 
   const positionOuterClasses = (position) => {
@@ -20,7 +15,7 @@ function Tooltip({
       default:
         return 'bottom-full left-1/2 transform -translate-x-1/2';
     }
-  }
+  };
 
   const positionInnerClasses = (position) => {
     switch (position) {
@@ -43,13 +38,8 @@ function Tooltip({
       onFocus={() => setTooltipOpen(true)}
       onBlur={() => setTooltipOpen(false)}
     >
-      <button
-        className="block"
-        aria-haspopup="true"
-        aria-expanded={tooltipOpen}
-        onClick={(e) => e.preventDefault()}
-      >
-        <svg className="w-4 h-4 fill-current text-slate-400 shrink-0" viewBox="0 0 16 16">
+      <button className="block" aria-haspopup="true" aria-expanded={tooltipOpen} onClick={(e) => e.preventDefault()}>
+        <svg className="w-4 h-4 fill-current text-gray-400 shrink-0" viewBox="0 0 16 16">
           <path d="M8 0c4.4 0 8 3.6 8 8s-3.6 8-8 8-8-3.6-8-8 3.6-8 8-8Zm0 14c3.3 0 6-2.7 6-6s-2.7-6-6-6-6 2.7-6 6 2.7 6 6 6ZM7 7h2v5H7V7Zm1-1a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z" />
         </svg>
       </button>
@@ -57,7 +47,7 @@ function Tooltip({
         <Transition
           show={tooltipOpen}
           tag="div"
-          className={`min-w-[12rem] bg-slate-800 p-2 rounded overflow-hidden ${positionInnerClasses(position)}`}
+          className={`min-w-[12rem] bg-gray-800 p-2 rounded overflow-hidden ${positionInnerClasses(position)}`}
           enter="transition ease-out duration-200 transform"
           enterStart="opacity-0 -translate-y-2"
           enterEnd="opacity-100 translate-y-0"

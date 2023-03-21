@@ -4,9 +4,9 @@ function Newsletter() {
   return (
     <section>
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="pb-12 md:pb-20 border-b border-slate-200">
+        <div className="pb-12 md:pb-20 border-b border-gray-200">
           {/* CTA box */}
-          <div className="max-w-3xl mx-auto bg-slate-900 rounded-sm p-8">
+          <div className="max-w-3xl mx-auto bg-gray-900 rounded-sm p-8">
             <div className="flex flex-col justify-between items-center">
               {/* CTA content */}
               <div className="text-center">
@@ -26,14 +26,14 @@ function Newsletter() {
                     />
                   </svg>
                 </div>
-                <h3 className="h4 text-slate-100 mb-2">Sign up for Tidy Digest</h3>
-                <p className="text-slate-400 mb-6">Stay in the loop with the Tidy industry - get the latest news, stories and tools.</p>
+                <h3 className="h4 text-gray-50 mb-2">Sign up for Tidy Digest</h3>
+                <p className="text-gray-400 mb-6">Stay in the loop with the Tidy industry - get the latest news, stories and tools.</p>
                 {/* CTA form */}
                 <form className="w-full">
                   <div className="flex flex-col sm:flex-row justify-center max-w-xs mx-auto sm:max-w-md">
                     <input
                       type="email"
-                      className="form-input w-full appearance-none bg-slate-800 border border-slate-700 focus:border-slate-600 rounded-sm px-4 py-3 mb-2 sm:mb-0 sm:mr-2 text-white placeholder-slate-500"
+                      className="form-input w-full appearance-none bg-gray-800 border border-gray-700 focus:border-gray-600 rounded-sm px-4 py-3 mb-2 sm:mb-0 sm:mr-2 text-white placeholder-gray-500"
                       placeholder="Your email"
                       aria-label="Your email…"
                     />
@@ -42,8 +42,8 @@ function Newsletter() {
                     </button>
                   </div>
                   {/* Success message */}
-                  {/* <p class="text-xs text-slate-500 mt-3 italic">Thanks for subscribing!</p> */}
-                  <p className="text-xs text-slate-500 mt-3 italic">No spam. You can unsubscribe at any time.</p>
+                  {/* <p class="text-xs text-gray-500 mt-3 italic">Thanks for subscribing!</p> */}
+                  <p className="text-xs text-gray-500 mt-3 italic">No spam. You can unsubscribe at any time.</p>
                 </form>
               </div>
             </div>

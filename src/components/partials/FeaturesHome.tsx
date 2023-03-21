@@ -21,14 +21,14 @@ function FeaturesHome() {
 
   return (
     <section className="relative">
-      <div className="absolute inset-0 bg-slate-100 pointer-events-none mb-64 md:mb-80" aria-hidden="true"></div>
+      <div className="absolute inset-0 bg-gray-50 pointer-events-none mb-64 md:mb-80" aria-hidden="true"></div>
 
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6">
         <div className="py-12 md:py-20">
           {/* Section header */}
           <div className="max-w-3xl mx-auto text-center pb-12">
-            <h2 className="h2 text-slate-800 mb-4">Built exclusively for you</h2>
-            <p className="text-xl text-slate-768">
+            <h2 className="h2 text-gray-800 mb-4">Built exclusively for you</h2>
+            <p className="text-xl text-gray-768">
               Excepteur s474 occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum — semper quis lectus nulla
               at volutpat diam ut venenatis.
             </p>
@@ -52,7 +52,7 @@ function FeaturesHome() {
                       <path fillOpacity=".64" fill="#5091EE" d="M29 20h3v16h-3zM35 20h1v16h-1z" />
                     </svg>
                   </div>
-                  <div className="md:text-lg leading-tight font-semibold text-slate-800">Internal Feedback</div>
+                  <div className="md:text-lg leading-tight font-semibold text-gray-800">Internal Feedback</div>
                 </div>
               </button>
               <button
@@ -69,7 +69,7 @@ function FeaturesHome() {
                       <path fill="#2174EA" d="M20 25h11v11H20z" />
                     </svg>
                   </div>
-                  <div className="md:text-lg leading-tight font-semibold text-slate-800">Internal Feedback</div>
+                  <div className="md:text-lg leading-tight font-semibold text-gray-800">Internal Feedback</div>
                 </div>
               </button>
               <button
@@ -88,7 +88,7 @@ function FeaturesHome() {
                       <path fill="#2174EA" d="M27 36l-7-7v7z" />
                     </svg>
                   </div>
-                  <div className="md:text-lg leading-tight font-semibold text-slate-800">Internal Feedback</div>
+                  <div className="md:text-lg leading-tight font-semibold text-gray-800">Internal Feedback</div>
                 </div>
               </button>
               <button
@@ -105,7 +105,7 @@ function FeaturesHome() {
                       <path d="M35 21h-8c-.6 0-1 .4-1 1v11c0 .7-.2 1.4-.6 2H33c1.7 0 3-1.3 3-3V22c0-.6-.4-1-1-1z" fill="#2174EA" />
                     </svg>
                   </div>
-                  <div className="md:text-lg leading-tight font-semibold text-slate-800">Internal Feedback</div>
+                  <div className="md:text-lg leading-tight font-semibold text-gray-800">Internal Feedback</div>
                 </div>
               </button>
             </div>

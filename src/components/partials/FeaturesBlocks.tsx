@@ -12,10 +12,10 @@ function FeaturesBlocks() {
           >
             {/* Lines decoration */}
             <div className="absolute inset-0 -my-8 md:-my-12 pointer-events-none hidden md:flex" aria-hidden="true">
-              <div className="h-full w-full border-l last:border-r odd:hidden lg:odd:block border-slate-100"></div>
-              <div className="h-full w-full border-l last:border-r odd:hidden lg:odd:block border-slate-100"></div>
-              <div className="h-full w-full border-l last:border-r odd:hidden lg:odd:block border-slate-100"></div>
-              <div className="h-full w-full border-l last:border-r odd:hidden lg:odd:block border-slate-100"></div>
+              <div className="h-full w-full border-l last:border-r odd:hidden lg:odd:block border-gray-50"></div>
+              <div className="h-full w-full border-l last:border-r odd:hidden lg:odd:block border-gray-50"></div>
+              <div className="h-full w-full border-l last:border-r odd:hidden lg:odd:block border-gray-50"></div>
+              <div className="h-full w-full border-l last:border-r odd:hidden lg:odd:block border-gray-50"></div>
             </div>
 
             {/* 1st item */}
@@ -47,7 +47,7 @@ function FeaturesBlocks() {
                 <use fillOpacity=".64" fill="#E2EEFF" xlinkHref="#fb1-e" />
               </svg>
               <h3 className="h4 mb-2">Robust Workflow</h3>
-              <p className="text-lg text-slate-500">
+              <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p>
             </div>
@@ -92,7 +92,7 @@ function FeaturesBlocks() {
                 <path d="M32.5 36a3.5 3.5 0 110-7 3.5 3.5 0 010 7z" fillOpacity=".64" fill="#5091EE" />
               </svg>
               <h3 className="h4 mb-2">Robust Workflow</h3>
-              <p className="text-lg text-slate-500">
+              <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p>
             </div>
@@ -129,7 +129,7 @@ function FeaturesBlocks() {
                 <use fill="url(#fb3-e)" xlinkHref="#fb3-d" />
               </svg>
               <h3 className="h4 mb-2">Robust Workflow</h3>
-              <p className="text-lg text-slate-500">
+              <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p>
             </div>
@@ -169,7 +169,7 @@ function FeaturesBlocks() {
                 <use fillOpacity=".64" fill="#E2EEFF" xlinkHref="#fb4-e" />
               </svg>
               <h3 className="h4 mb-2">Robust Workflow</h3>
-              <p className="text-lg text-slate-500">
+              <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p>
             </div>
@@ -203,7 +203,7 @@ function FeaturesBlocks() {
                 <use fill="url(#fb5-e)" xlinkHref="#fb5-d" />
               </svg>
               <h3 className="h4 mb-2">Robust Workflow</h3>
-              <p className="text-lg text-slate-500">
+              <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p>
             </div>
@@ -240,7 +240,7 @@ function FeaturesBlocks() {
                 <use fillOpacity=".64" fill="#E2EEFF" xlinkHref="#fb6-e" />
               </svg>
               <h3 className="h4 mb-2">Robust Workflow</h3>
-              <p className="text-lg text-slate-500">
+              <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p>
             </div>

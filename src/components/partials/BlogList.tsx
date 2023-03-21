@@ -38,7 +38,7 @@ function BlogList() {
                 />
                 <div className="absolute top-6 right-6">
                   <svg className="w-8 h-8" viewBox="0 0 32 32">
-                    <circle className="fill-slate-900" fillOpacity=".48" cx="16" cy="16" r="16" />
+                    <circle className="fill-gray-900" fillOpacity=".48" cx="16" cy="16" r="16" />
                     <path
                       className="fill-yellow-500"
                       d="M21.954 14.29A.5.5 0 0 0 21.5 14h-5.36l.845-3.38a.5.5 0 0 0-.864-.446l-6 7A.5.5 0 0 0 10.5 18h5.359l-.844 3.38a.5.5 0 0 0 .864.445l6-7a.5.5 0 0 0 .075-.534Z"
@@ -50,22 +50,22 @@ function BlogList() {
               <div className="md:w-1/2" data-aos="fade-up">
                 <header>
                   <h2 className="h4 md:text-4xl lg:text-5xl mb-3">
-                    <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                    <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
                       How startups can sell more using smart channels
                     </Link>
                   </h2>
                 </header>
-                <p className="text-lg text-slate-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
+                <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                 <footer className="flex items-center mt-4">
                   <Link to="#0">
                     <img className="rounded-full shrink-0 mr-3" src={AuthorImage01} width="32" height="32" alt="Author 01" />
                   </Link>
                   <div>
-                    <Link className="font-medium text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                    <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                       Patricia Williams
                     </Link>
-                    <span className="text-slate-300"> · </span>
-                    <span className="text-slate-500">Sep 24, 2021</span>
+                    <span className="text-gray-300"> · </span>
+                    <span className="text-gray-500">Sep 24, 2021</span>
                   </div>
                 </footer>
               </div>
@@ -75,7 +75,7 @@ function BlogList() {
       </section>
 
       {/* All articles */}
-      <section className="bg-slate-50">
+      <section className="bg-gray-50">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <div className="py-8 md:py-16 space-y-16">
             {/* Latest */}
@@ -100,22 +100,22 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
                           A sneak peek of the new Tidy Web Portal
                         </Link>
                       </h3>
                     </header>
-                    <p className="text-lg text-slate-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
+                    <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
                       <Link to="#0">
                         <img className="rounded-full shrink-0 mr-3" src={AuthorImage02} width="32" height="32" alt="Author 02" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                           Knut Mayer
                         </Link>
-                        <span className="text-slate-300"> · </span>
-                        <span className="text-slate-500">Sep 24, 2021</span>
+                        <span className="text-gray-300"> · </span>
+                        <span className="text-gray-500">Sep 24, 2021</span>
                       </div>
                     </footer>
                   </div>
@@ -137,22 +137,22 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
                           40+ creative content ideas to post on your blog
                         </Link>
                       </h3>
                     </header>
-                    <p className="text-lg text-slate-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
+                    <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
                       <Link to="#0">
                         <img className="rounded-full shrink-0 mr-3" src={AuthorImage03} width="32" height="32" alt="Author 03" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                           Samuel Regan
                         </Link>
-                        <span className="text-slate-300"> · </span>
-                        <span className="text-slate-500">Sep 24, 2021</span>
+                        <span className="text-gray-300"> · </span>
+                        <span className="text-gray-500">Sep 24, 2021</span>
                       </div>
                     </footer>
                   </div>
@@ -174,22 +174,22 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
                           The best marketing channels to promote your products
                         </Link>
                       </h3>
                     </header>
-                    <p className="text-lg text-slate-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
+                    <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
                       <Link to="#0">
                         <img className="rounded-full shrink-0 mr-3" src={AuthorImage03} width="32" height="32" alt="Author 03" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                           Fabian Centero
                         </Link>
-                        <span className="text-slate-300"> · </span>
-                        <span className="text-slate-500">Sep 22, 2021</span>
+                        <span className="text-gray-300"> · </span>
+                        <span className="text-gray-500">Sep 22, 2021</span>
                       </div>
                     </footer>
                   </div>
@@ -219,22 +219,22 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
                           Where to Post Remote Jobs for Developers for Free
                         </Link>
                       </h3>
                     </header>
-                    <p className="text-lg text-slate-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
+                    <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
                       <Link to="#0">
                         <img className="rounded-full shrink-0 mr-3" src={AuthorImage02} width="32" height="32" alt="Author 02" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                           Knut Mayer
                         </Link>
-                        <span className="text-slate-300"> · </span>
-                        <span className="text-slate-500">Sep 1, 2021</span>
+                        <span className="text-gray-300"> · </span>
+                        <span className="text-gray-500">Sep 1, 2021</span>
                       </div>
                     </footer>
                   </div>
@@ -256,22 +256,22 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
                           4 Must-Know Skill to Be an Effective Leader
                         </Link>
                       </h3>
                     </header>
-                    <p className="text-lg text-slate-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
+                    <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
                       <Link to="#0">
                         <img className="rounded-full shrink-0 mr-3" src={AuthorImage05} width="32" height="32" alt="Author 05" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                           Christina Brill
                         </Link>
-                        <span className="text-slate-300"> · </span>
-                        <span className="text-slate-500">Jul 29, 2021</span>
+                        <span className="text-gray-300"> · </span>
+                        <span className="text-gray-500">Jul 29, 2021</span>
                       </div>
                     </footer>
                   </div>
@@ -293,22 +293,22 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
                           Remote founder stand-up with Mark Muller
                         </Link>
                       </h3>
                     </header>
-                    <p className="text-lg text-slate-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
+                    <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
                       <Link to="#0">
                         <img className="rounded-full shrink-0 mr-3" src={AuthorImage06} width="32" height="32" alt="Author 06" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                           Alicia Muller
                         </Link>
-                        <span className="text-slate-300"> · </span>
-                        <span className="text-slate-500">Jul 4, 2021</span>
+                        <span className="text-gray-300"> · </span>
+                        <span className="text-gray-500">Jul 4, 2021</span>
                       </div>
                     </footer>
                   </div>
@@ -318,7 +318,7 @@ function BlogList() {
 
             {/* CTA box */}
             <div data-aos="fade-up">
-              <div className="relative bg-slate-900 rounded-sm py-10 px-8 md:p-10 md:mt-24">
+              <div className="relative bg-gray-900 rounded-sm py-10 px-8 md:p-10 md:mt-24">
                 {/* Background illustration */}
                 <div className="absolute right-0 bottom-0 pointer-events-none hidden lg:block" aria-hidden="true">
                   <img src={CtaImage} width="456" height="337" alt="Free trial" />
@@ -327,7 +327,7 @@ function BlogList() {
                 <div className="relative flex flex-col lg:flex-row justify-between items-center">
                   {/* CTA content */}
                   <div className="text-center lg:text-left lg:max-w-xl">
-                    <h3 className="h3 text-slate-100 mb-8">
+                    <h3 className="h3 text-gray-50 mb-8">
                       Say goodbye to long queues, big updates, and <span className="text-emerald-500">confusion</span>.
                     </h3>
                     <div className="mb-3">
@@ -338,7 +338,7 @@ function BlogList() {
                         </span>
                       </Link>
                     </div>
-                    <div className="text-sm italic text-slate-500">No credit card required. Cancel anytime!</div>
+                    <div className="text-sm italic text-gray-500">No credit card required. Cancel anytime!</div>
                   </div>
                 </div>
               </div>
@@ -366,22 +366,22 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
                           How to level up your marketing strategy with Tidy Pro
                         </Link>
                       </h3>
                     </header>
-                    <p className="text-lg text-slate-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
+                    <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
                       <Link to="#0">
                         <img className="rounded-full shrink-0 mr-3" src={AuthorImage07} width="32" height="32" alt="Author 07" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                           Alice Rossi
                         </Link>
-                        <span className="text-slate-300"> · </span>
-                        <span className="text-slate-500">May 17, 2021</span>
+                        <span className="text-gray-300"> · </span>
+                        <span className="text-gray-500">May 17, 2021</span>
                       </div>
                     </footer>
                   </div>
@@ -403,22 +403,22 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
                           Introducing the Tidy mentor Network
                         </Link>
                       </h3>
                     </header>
-                    <p className="text-lg text-slate-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
+                    <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
                       <Link to="#0">
                         <img className="rounded-full shrink-0 mr-3" src={AuthorImage02} width="32" height="32" alt="Author 02" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                           Knut Mayer
                         </Link>
-                        <span className="text-slate-300"> · </span>
-                        <span className="text-slate-500">Apr 14, 2021</span>
+                        <span className="text-gray-300"> · </span>
+                        <span className="text-gray-500">Apr 14, 2021</span>
                       </div>
                     </footer>
                   </div>
@@ -440,22 +440,22 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-slate-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
                           Elevating collaboration with Tidy and Google Workspace
                         </Link>
                       </h3>
                     </header>
-                    <p className="text-lg text-slate-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
+                    <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
                       <Link to="#0">
                         <img className="rounded-full shrink-0 mr-3" src={AuthorImage05} width="32" height="32" alt="Author 05" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                           Christina Brill
                         </Link>
-                        <span className="text-slate-300"> · </span>
-                        <span className="text-slate-500">Mar 4, 2021</span>
+                        <span className="text-gray-300"> · </span>
+                        <span className="text-gray-500">Mar 4, 2021</span>
                       </div>
                     </footer>
                   </div>

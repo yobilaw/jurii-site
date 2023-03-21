@@ -22,10 +22,10 @@ function HeroHome() {
           <div className="max-w-xl mx-auto md:max-w-none md:flex md:items-center md:space-x-8 lg:space-x-16 xl:space-x-20 space-y-16 md:space-y-0">
             {/* Content */}
             <div className="text-center md:text-left md:min-w-[30rem]" data-aos="fade-right">
-              <h1 className="h1 text-slate-100 mb-4">
+              <h1 className="h1 text-gray-50 mb-4">
                 Connect, Choose <br />& Collaborate
               </h1>
-              <p className="text-xl text-slate-400 mb-8">
+              <p className="text-xl text-gray-400 mb-8">
                 A new faster way to working with the right lawyers. Join Our Global Legal Network and Start Building Stronger Relationships Today
               </p>
               <div className="max-w-xs mx-auto sm:max-w-none sm:flex sm:justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4">

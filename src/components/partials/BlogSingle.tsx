@@ -12,7 +12,7 @@ function BlogSingle() {
       <header className="relative">
         {/* Dark background */}
         <div
-          className="absolute inset-0 bg-slate-900 pointer-events-none -z-10 mb-36 lg:mb-0 lg:h-[48rem] [clip-path:polygon(0_0,_5760px_0,_5760px_calc(100%_-_352px),_0_100%)]"
+          className="absolute inset-0 bg-gray-900 pointer-events-none -z-10 mb-36 lg:mb-0 lg:h-[48rem] [clip-path:polygon(0_0,_5760px_0,_5760px_calc(100%_-_352px),_0_100%)]"
           aria-hidden="true"
         ></div>
 
@@ -32,7 +32,7 @@ function BlogSingle() {
                     </span>{' '}
                     Back to Blog
                   </Link>
-                  <h1 className="h2 text-slate-100 mb-6">Introducing the Market Builder Tool</h1>
+                  <h1 className="h2 text-gray-50 mb-6">Introducing the Market Builder Tool</h1>
                 </div>
                 {/* Article meta */}
                 <div className="md:flex md:items-center md:justify-between mt-3" data-aos="fade-up">
@@ -42,11 +42,11 @@ function BlogSingle() {
                       <img className="rounded-full shrink-0 mr-3" src={AuthorImage} width="32" height="32" alt="Author 01" />
                     </Link>
                     <div>
-                      <Link className="font-medium text-slate-200 hover:text-slate-100 transition duration-150 ease-in-out" to="#0">
+                      <Link className="font-medium text-gray-200 hover:text-gray-50 transition duration-150 ease-in-out" to="#0">
                         Patricia Williams
                       </Link>
-                      <span className="text-slate-600"> · </span>
-                      <span className="text-slate-400">Sep 24, 2021</span>
+                      <span className="text-gray-600"> · </span>
+                      <span className="text-gray-400">Sep 24, 2021</span>
                     </div>
                   </div>
                   {/* Social links */}
@@ -90,17 +90,17 @@ function BlogSingle() {
       {/* Article content */}
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6">
         <div className="max-w-3xl mx-auto">
-          <div className="text-lg text-slate-500">
+          <div className="text-lg text-gray-500">
             <p className="mb-8">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis enim
               lobortis scelerisque fermentum. Neque sodales ut etiam sit amet{' '}
-              <strong className="font-medium text-slate-800">how to manage anything malesuada</strong> proin libero nunc consequat interdum varius.
+              <strong className="font-medium text-gray-800">how to manage anything malesuada</strong> proin libero nunc consequat interdum varius.
               Quam pellentesque nec nam aliquam sem{' '}
               <Link className="font-medium text-blue-600 hover:underline" to="#0">
                 et tortor consequat
               </Link>
               . Pellentesque adipiscing commodo elit at imperdiet. Semper auctor neque vitae tempus quam pellentesque nec. Amet dictum sit amet justo
-              donec enim diam. <strong className="font-medium text-slate-800">Varius sit amet mattis vulputate enim</strong> nulla aliquet porttitor.
+              donec enim diam. <strong className="font-medium text-gray-800">Varius sit amet mattis vulputate enim</strong> nulla aliquet porttitor.
               Odio pellentesque diam volutpat commodo sed. Elit sed vulputate mi sit amet mauris commodo quis imperdiet.
             </p>
             <p className="mb-8">
@@ -108,13 +108,13 @@ function BlogSingle() {
               vestibulum morbi blandit cursus risus.
             </p>
             <div className="flex justify-center mb-8" aria-hidden="true">
-              <svg className="fill-slate-400" height="4" width="36">
+              <svg className="fill-gray-400" height="4" width="36">
                 <circle cx="18" cy="2" r="2" />
                 <circle cx="2" cy="2" r="2" />
                 <circle cx="34" cy="2" r="2" />
               </svg>
             </div>
-            <h2 className="h3 text-slate-800 mb-4">1 / Adaptation of the mobile version</h2>
+            <h2 className="h3 text-gray-800 mb-4">1 / Adaptation of the mobile version</h2>
             <p className="mb-8">
               Aenean sed adipiscing diam donec adipiscing tristique risus nec feugiat auctor urna nunc id cursus metus aliquam eleifend, arcu dictum
               varius duis at consectetur lorem donec massa sapien, sed risus ultricies tristique nulla aliquet.
@@ -122,20 +122,20 @@ function BlogSingle() {
             <figure className="mb-8 lg:-ml-32 lg:-mr-32">
               <img className="w-full" src={NewsInnerImage} width="1024" height="576" alt="News inner" />
             </figure>
-            <h3 className="h4 text-slate-800 mb-4">Why this change seems mostly visual</h3>
+            <h3 className="h4 text-gray-800 mb-4">Why this change seems mostly visual</h3>
             <p className="mb-8">
               Et leo duis ut diam quam nulla porttitor porttitor lacus luctus accumsan tortor, lorem dolor sed viverra ipsum nunc aliquet bibendum
               enim eu augue ut lectus arcu bibendum at. Non sodales neque sodales ut etiam sit. Venenatis urna cursus eget nunc scelerisque viverra
               mauris in aliquam.
             </p>
             <div className="flex justify-center mb-8" aria-hidden="true">
-              <svg className="fill-slate-400" height="4" width="36">
+              <svg className="fill-gray-400" height="4" width="36">
                 <circle cx="18" cy="2" r="2" />
                 <circle cx="2" cy="2" r="2" />
                 <circle cx="34" cy="2" r="2" />
               </svg>
             </div>
-            <h2 className="h3 text-slate-800 mb-4">2 / Streamline the experience with custom flows</h2>
+            <h2 className="h3 text-gray-800 mb-4">2 / Streamline the experience with custom flows</h2>
             <p className="mb-8">
               Aenean sed adipiscing diam donec adipiscing tristique risus nec feugiat auctor urna nunc id cursus metus aliquam eleifend, arcu dictum
               varius duis at consectetur lorem donec massa sapien, sed risus ultricies tristique nulla aliquet. Morbi tristique senectus et netus et,
@@ -144,23 +144,23 @@ function BlogSingle() {
             <p className="mb-8">
               Aenean sed adipiscing diam donec adipiscing tristique risus nec feugiat auctor urna nunc id cursus metus aliquam eleifend:
             </p>
-            <p className="mb-8 border-l-2 border-slate-800 pl-3 lg:-ml-3.5">
-              <strong className="font-medium text-slate-800">Example:</strong> Adipiscing diams - 2px, feugiat auctor - 3px;
+            <p className="mb-8 border-l-2 border-gray-800 pl-3 lg:-ml-3.5">
+              <strong className="font-medium text-gray-800">Example:</strong> Adipiscing diams - 2px, feugiat auctor - 3px;
             </p>
             <div className="flex justify-center mb-8" aria-hidden="true">
-              <svg className="fill-slate-400" height="4" width="36">
+              <svg className="fill-gray-400" height="4" width="36">
                 <circle cx="18" cy="2" r="2" />
                 <circle cx="2" cy="2" r="2" />
                 <circle cx="34" cy="2" r="2" />
               </svg>
             </div>
-            <h2 className="h3 text-slate-800 mb-4">3 / Simplified navigation flow</h2>
+            <h2 className="h3 text-gray-800 mb-4">3 / Simplified navigation flow</h2>
             <p className="mb-8">Arcu dictum varius duis at consectetur lorem donec massa sapien, sed risus ultricies tristique nulla aliquet.</p>
             <figure className="mb-8">
               <img className="w-full" src={NewsInnerImage} width="768" height="432" alt="News inner 02" />
             </figure>
-            <p className="mb-8 border-l-2 border-slate-800 pl-3 lg:-ml-3.5">
-              <strong className="font-medium text-slate-800">
+            <p className="mb-8 border-l-2 border-gray-800 pl-3 lg:-ml-3.5">
+              <strong className="font-medium text-gray-800">
                 <em className="italic">
                   Morbi tristique senectus et netus et, nibh nisl condimentum id venenatis a condimentum vitae sapien risus nec feugiat auctor urna
                   nunc.
@@ -168,32 +168,32 @@ function BlogSingle() {
               </strong>
             </p>
             <div className="flex justify-center mb-8" aria-hidden="true">
-              <svg className="fill-slate-400" height="4" width="36">
+              <svg className="fill-gray-400" height="4" width="36">
                 <circle cx="18" cy="2" r="2" />
                 <circle cx="2" cy="2" r="2" />
                 <circle cx="34" cy="2" r="2" />
               </svg>
             </div>
-            <h2 className="h3 text-slate-800 mb-4">Handy tools</h2>
+            <h2 className="h3 text-gray-800 mb-4">Handy tools</h2>
             <p className="mb-8">Arcu dictum varius duis at consectetur lorem donec massa sapien, sed risus ultricies tristique nulla aliquet:</p>
             <ul className="list-disc list-inside mb-8">
               <li>
-                <Link className="font-medium text-slate-800 underline hover:no-underline" to="#0">
+                <Link className="font-medium text-gray-800 underline hover:no-underline" to="#0">
                   Designing Better Symbols
                 </Link>
               </li>
               <li>
-                <Link className="font-medium text-slate-800 underline hover:no-underline" to="#0">
+                <Link className="font-medium text-gray-800 underline hover:no-underline" to="#0">
                   Upgrading Smart Objects
                 </Link>
               </li>
               <li>
-                <Link className="font-medium text-slate-800 underline hover:no-underline" to="#0">
+                <Link className="font-medium text-gray-800 underline hover:no-underline" to="#0">
                   Designing Vs Coding
                 </Link>
               </li>
               <li>
-                <Link className="font-medium text-slate-800 underline hover:no-underline" to="#0">
+                <Link className="font-medium text-gray-800 underline hover:no-underline" to="#0">
                   Understanding Smart Layouts
                 </Link>
               </li>

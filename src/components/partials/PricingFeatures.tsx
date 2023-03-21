@@ -2,12 +2,12 @@ import React from 'react';
 
 function PricingFeatures() {
   return (
-    <section className="bg-slate-100">
+    <section className="bg-gray-50">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="py-12 md:py-20">
           {/* Section header */}
           <div className="max-w-3xl mx-auto lg:mx-0 text-center lg:text-left pb-12 md:pb-20">
-            <h2 className="h2 text-slate-800">It's easy to add extra benefits to all of our plans.</h2>
+            <h2 className="h2 text-gray-800">It's easy to add extra benefits to all of our plans.</h2>
           </div>
 
           {/* Items */}
@@ -64,10 +64,10 @@ function PricingFeatures() {
                 <use fill="url(#fbp1-g)" xlinkHref="#fbp1-i" />
               </svg>
               <h3 className="h4 mb-2">Workers' Wallet</h3>
-              <p className="text-lg text-slate-500 mb-3">
+              <p className="text-lg text-gray-500 mb-3">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p>
-              <div className="font-medium text-slate-800">From $6/mo per participant. No setup fee</div>
+              <div className="font-medium text-gray-800">From $6/mo per participant. No setup fee</div>
             </div>
 
             {/* 2nd item */}
@@ -111,10 +111,10 @@ function PricingFeatures() {
                 <use fill="url(#fbp2-g)" xlinkHref="#fbp2-f" />
               </svg>
               <h3 className="h4 mb-2">Workers' Wallet</h3>
-              <p className="text-lg text-slate-500 mb-3">
+              <p className="text-lg text-gray-500 mb-3">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p>
-              <div className="font-medium text-slate-800">From $6/mo per participant. No setup fee</div>
+              <div className="font-medium text-gray-800">From $6/mo per participant. No setup fee</div>
             </div>
 
             {/* 3rd item */}
@@ -167,10 +167,10 @@ function PricingFeatures() {
                 <use fillOpacity=".64" fill="#BFDBFE" xlinkHref="#fbp3-i" />
               </svg>
               <h3 className="h4 mb-2">Workers' Wallet</h3>
-              <p className="text-lg text-slate-500 mb-3">
+              <p className="text-lg text-gray-500 mb-3">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p>
-              <div className="font-medium text-slate-800">From $6/mo per participant. No setup fee</div>
+              <div className="font-medium text-gray-800">From $6/mo per participant. No setup fee</div>
             </div>
           </div>
         </div>

@@ -7,7 +7,7 @@ const HomeWho = () => {
         <div className="py-12 md:py-20">
           <div className="mx-auto text-center pb-12">
             <h2 className="h2 mb-4">What is Jurii ?</h2>
-            <p className="text-xl text-slate-500">
+            <p className="text-xl text-gray-500">
               At Jurii we don’t discriminate on who can use the platform, everyone is vetted to make sure they are who they say they are, and are
               capable of taking cases on and meet our high quality standards of practice. Whatever your area of law our platform is there for you.
             </p>
@@ -46,7 +46,7 @@ const HomeWho = () => {
                 <use fillOpacity=".64" fill="#E2EEFF" xlinkHref="#fb1-e" />
               </svg>
               <h3 className="h4 mb-2">Administrative Law</h3>
-              {/* <p className="text-lg text-slate-500">
+              {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
             </div>
@@ -91,7 +91,7 @@ const HomeWho = () => {
                 <path d="M32.5 36a3.5 3.5 0 110-7 3.5 3.5 0 010 7z" fillOpacity=".64" fill="#5091EE" />
               </svg>
               <h3 className="h4 mb-2">Administrative Law</h3>
-              {/* <p className="text-lg text-slate-500">
+              {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
             </div>
@@ -128,7 +128,7 @@ const HomeWho = () => {
                 <use fill="url(#fb3-e)" xlinkHref="#fb3-d" />
               </svg>
               <h3 className="h4 mb-2">Administrative Law</h3>
-              {/* <p className="text-lg text-slate-500">
+              {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
             </div>
@@ -168,7 +168,7 @@ const HomeWho = () => {
                 <use fillOpacity=".64" fill="#E2EEFF" xlinkHref="#fb4-e" />
               </svg>
               <h3 className="h4 mb-2">Administrative Law</h3>
-              {/* <p className="text-lg text-slate-500">
+              {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
             </div>
@@ -202,7 +202,7 @@ const HomeWho = () => {
                 <use fill="url(#fb5-e)" xlinkHref="#fb5-d" />
               </svg>
               <h3 className="h4 mb-2">Administrative Law</h3>
-              {/* <p className="text-lg text-slate-500">
+              {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
             </div>
@@ -239,7 +239,7 @@ const HomeWho = () => {
                 <use fillOpacity=".64" fill="#E2EEFF" xlinkHref="#fb6-e" />
               </svg>
               <h3 className="h4 mb-2">Administrative Law</h3>
-              {/* <p className="text-lg text-slate-500">
+              {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
             </div>
@@ -279,7 +279,7 @@ const HomeWho = () => {
                 <use fillOpacity=".64" fill="#E2EEFF" xlinkHref="#fb4-e" />
               </svg>
               <h3 className="h4 mb-2">Administrative Law</h3>
-              {/* <p className="text-lg text-slate-500">
+              {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
             </div>
@@ -313,7 +313,7 @@ const HomeWho = () => {
                 <use fill="url(#fb5-e)" xlinkHref="#fb5-d" />
               </svg>
               <h3 className="h4 mb-2">Administrative Law</h3>
-              {/* <p className="text-lg text-slate-500">
+              {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
             </div>
@@ -350,13 +350,13 @@ const HomeWho = () => {
                 <use fillOpacity=".64" fill="#E2EEFF" xlinkHref="#fb6-e" />
               </svg>
               <h3 className="h4 mb-2">Administrative Law</h3>
-              {/* <p className="text-lg text-slate-500">
+              {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
             </div>
           </div>
           <div className="flex flex-col items-center pt-12">
-            <p className="text-xl text-center text-slate-500 pb-6">
+            <p className="text-xl text-center text-gray-500 pb-6">
               With so many areas and so many Law Firms in so many countries, are advanced search system makes it eaiser and faster than before. Begin
               your journey and find the right law firm for you.
             </p>

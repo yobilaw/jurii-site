@@ -19,8 +19,8 @@ const HomeHow = () => {
         <div className="py-12 md:py-20">
           {/* Section header */}
           <div className="max-w-3xl mx-auto text-center pb-10 md:pb-18">
-            <h2 className="h2 text-slate-100 mb-4">How to join Jurii ?</h2>
-            <p className="text-xl text-slate-100">Joining Jurii whether your a company or a Law Firm or a self employed Lawyer is quick and easy.</p>
+            <h2 className="h2 text-gray-50 mb-4">How to join Jurii ?</h2>
+            <p className="text-xl text-gray-50">Joining Jurii whether your a company or a Law Firm or a self employed Lawyer is quick and easy.</p>
           </div>
 
           {/* Section content */}
@@ -51,11 +51,11 @@ const HomeHow = () => {
                 </div>
               </Link>
               <h3 className="h4 mb-2">
-                <Link className="text-slate-800 hover:underline hover:decoration-blue-100" href="#0">
+                <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="#0">
                   Registration
                 </Link>
               </h3>
-              <p className="text-lg text-slate-500">Complete the registration form to kick off the process</p>
+              <p className="text-lg text-gray-500">Complete the registration form to kick off the process</p>
             </article>
 
             {/* 2nd article */}
@@ -84,11 +84,11 @@ const HomeHow = () => {
                 </div>
               </Link>
               <h3 className="h4 mb-2">
-                <Link className="text-slate-800 hover:underline hover:decoration-blue-100" href="#0">
+                <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="#0">
                   Jurii Verification
                 </Link>
               </h3>
-              <p className="text-lg text-slate-500">Our verification team will review your application and asses your eligibility.</p>
+              <p className="text-lg text-gray-500">Our verification team will review your application and asses your eligibility.</p>
             </article>
 
             {/* 3rd article */}
@@ -117,11 +117,11 @@ const HomeHow = () => {
                 </div>
               </Link>
               <h3 className="h4 mb-2">
-                <Link className="text-slate-800 hover:underline hover:decoration-blue-100" href="#0">
+                <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="#0">
                   Start Your Journey
                 </Link>
               </h3>
-              <p className="text-lg text-slate-500">
+              <p className="text-lg text-gray-500">
                 Once verified you will receive a welcome kit, and you can start your journey and building your bridges/network.
               </p>
             </article>

@@ -28,7 +28,7 @@ function Accordion({ children, tag = 'li', title, active }) {
       </button>
       <div
         ref={accordion}
-        className="text-slate-500 overflow-hidden transition-all duration-300 ease-in-out"
+        className="text-gray-500 overflow-hidden transition-all duration-300 ease-in-out"
         style={accordionOpen ? { maxHeight: accordion.current.scrollHeight, opacity: 1 } : { maxHeight: 0, opacity: 0 }}
       >
         <p className="pb-5">{children}</p>

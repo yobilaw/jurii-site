@@ -9,17 +9,17 @@ function FeaturesTable() {
         <div className="py-12 md:py-20">
           {/* Section header */}
           <div className="max-w-3xl mx-auto text-center pb-12 md:pb-20">
-            <h2 className="h2 text-slate-800">Compare plans by features</h2>
+            <h2 className="h2 text-gray-800">Compare plans by features</h2>
           </div>
 
           {/* Tables */}
           <div className="space-y-4 mb-12">
             {/* Table (Tidy Essential) */}
             <div className="overflow-x-auto" data-aos="fade-up">
-              <table className="table-auto w-full border-b border-slate-200">
+              <table className="table-auto w-full border-b border-gray-200">
                 {/* Table header */}
                 <thead>
-                  <tr className="text-base sm:text-lg text-slate-800">
+                  <tr className="text-base sm:text-lg text-gray-800">
                     <th className="text-xl md:text-2xl whitespace-nowrap font-bold text-left pr-2 py-4 min-w-[10rem] md:min-w-[24rem]">
                       Tidy Essential
                     </th>
@@ -31,28 +31,28 @@ function FeaturesTable() {
                 {/* Table body */}
                 <tbody>
                   {/* Row */}
-                  <tr className="border-t first:border-t-2 border-slate-200">
-                    <td className="text-sm sm:text-base font-medium text-slate-800 pr-2 py-4">
+                  <tr className="border-t first:border-t-2 border-gray-200">
+                    <td className="text-sm sm:text-base font-medium text-gray-800 pr-2 py-4">
                       <div className="flex items-center justify-between max-w-xs">
                         <div>Monthly fees</div>
                         {/* Tooltip */}
                         <Tooltip>
-                          <div className="text-xs text-slate-100">Keep team shipping simple and take control of your company.</div>
+                          <div className="text-xs text-gray-50">Keep team shipping simple and take control of your company.</div>
                         </Tooltip>
                       </div>
                     </td>
-                    <td className="text-sm px-2 py-4 text-center italic text-slate-800">$49/mo</td>
-                    <td className="text-sm px-2 py-4 text-center italic text-slate-800">$79/mo</td>
-                    <td className="text-sm px-2 py-4 text-center italic text-slate-800">$129/mo</td>
+                    <td className="text-sm px-2 py-4 text-center italic text-gray-800">$49/mo</td>
+                    <td className="text-sm px-2 py-4 text-center italic text-gray-800">$79/mo</td>
+                    <td className="text-sm px-2 py-4 text-center italic text-gray-800">$129/mo</td>
                   </tr>
                   {/* Row */}
-                  <tr className="border-t first:border-t-2 border-slate-200">
-                    <td className="text-sm sm:text-base font-medium text-slate-800 pr-2 py-4">
+                  <tr className="border-t first:border-t-2 border-gray-200">
+                    <td className="text-sm sm:text-base font-medium text-gray-800 pr-2 py-4">
                       <div className="flex items-center justify-between max-w-xs">
                         <div>Free trial</div>
                         {/* Tooltip */}
                         <Tooltip>
-                          <div className="text-xs text-slate-100">Keep team shipping simple and take control of your company.</div>
+                          <div className="text-xs text-gray-50">Keep team shipping simple and take control of your company.</div>
                         </Tooltip>
                       </div>
                     </td>
@@ -73,13 +73,13 @@ function FeaturesTable() {
                     </td>
                   </tr>
                   {/* Row */}
-                  <tr className="border-t first:border-t-2 border-slate-200">
-                    <td className="text-sm sm:text-base font-medium text-slate-800 pr-2 py-4">
+                  <tr className="border-t first:border-t-2 border-gray-200">
+                    <td className="text-sm sm:text-base font-medium text-gray-800 pr-2 py-4">
                       <div className="flex items-center justify-between max-w-xs">
                         <div>Startup Plan</div>
                         {/* Tooltip */}
                         <Tooltip>
-                          <div className="text-xs text-slate-100">Keep team shipping simple and take control of your company.</div>
+                          <div className="text-xs text-gray-50">Keep team shipping simple and take control of your company.</div>
                         </Tooltip>
                       </div>
                     </td>
@@ -100,28 +100,28 @@ function FeaturesTable() {
                     </td>
                   </tr>
                   {/* Row */}
-                  <tr className="border-t first:border-t-2 border-slate-200">
-                    <td className="text-sm sm:text-base font-medium text-slate-800 pr-2 py-4">
+                  <tr className="border-t first:border-t-2 border-gray-200">
+                    <td className="text-sm sm:text-base font-medium text-gray-800 pr-2 py-4">
                       <div className="flex items-center justify-between max-w-xs">
                         <div>Contributors</div>
                         {/* Tooltip */}
                         <Tooltip>
-                          <div className="text-xs text-slate-100">Keep team shipping simple and take control of your company.</div>
+                          <div className="text-xs text-gray-50">Keep team shipping simple and take control of your company.</div>
                         </Tooltip>
                       </div>
                     </td>
-                    <td className="text-sm px-2 py-4 text-center italic text-slate-800">Up to 2</td>
-                    <td className="text-sm px-2 py-4 text-center italic text-slate-800">Up to 10</td>
-                    <td className="text-sm px-2 py-4 text-center italic text-slate-800">Unlimited</td>
+                    <td className="text-sm px-2 py-4 text-center italic text-gray-800">Up to 2</td>
+                    <td className="text-sm px-2 py-4 text-center italic text-gray-800">Up to 10</td>
+                    <td className="text-sm px-2 py-4 text-center italic text-gray-800">Unlimited</td>
                   </tr>
                   {/* Row */}
-                  <tr className="border-t first:border-t-2 border-slate-200">
-                    <td className="text-sm sm:text-base font-medium text-slate-800 pr-2 py-4">
+                  <tr className="border-t first:border-t-2 border-gray-200">
+                    <td className="text-sm sm:text-base font-medium text-gray-800 pr-2 py-4">
                       <div className="flex items-center justify-between max-w-xs">
                         <div>Virtual Desk</div>
                         {/* Tooltip */}
                         <Tooltip>
-                          <div className="text-xs text-slate-100">Keep team shipping simple and take control of your company.</div>
+                          <div className="text-xs text-gray-50">Keep team shipping simple and take control of your company.</div>
                         </Tooltip>
                       </div>
                     </td>
@@ -138,28 +138,28 @@ function FeaturesTable() {
                     </td>
                   </tr>
                   {/* Row */}
-                  <tr className="border-t first:border-t-2 border-slate-200">
-                    <td className="text-sm sm:text-base font-medium text-slate-800 pr-2 py-4">
+                  <tr className="border-t first:border-t-2 border-gray-200">
+                    <td className="text-sm sm:text-base font-medium text-gray-800 pr-2 py-4">
                       <div className="flex items-center justify-between max-w-xs">
                         <div>Incoming Transfers</div>
                         {/* Tooltip */}
                         <Tooltip>
-                          <div className="text-xs text-slate-100">Keep team shipping simple and take control of your company.</div>
+                          <div className="text-xs text-gray-50">Keep team shipping simple and take control of your company.</div>
                         </Tooltip>
                       </div>
                     </td>
-                    <td className="text-sm px-2 py-4 text-center italic text-slate-800">20</td>
-                    <td className="text-sm px-2 py-4 text-center italic text-slate-800">50</td>
-                    <td className="text-sm px-2 py-4 text-center italic text-slate-800">Unlimited</td>
+                    <td className="text-sm px-2 py-4 text-center italic text-gray-800">20</td>
+                    <td className="text-sm px-2 py-4 text-center italic text-gray-800">50</td>
+                    <td className="text-sm px-2 py-4 text-center italic text-gray-800">Unlimited</td>
                   </tr>
                   {/* Row */}
-                  <tr className="border-t first:border-t-2 border-slate-200">
-                    <td className="text-sm sm:text-base font-medium text-slate-800 pr-2 py-4">
+                  <tr className="border-t first:border-t-2 border-gray-200">
+                    <td className="text-sm sm:text-base font-medium text-gray-800 pr-2 py-4">
                       <div className="flex items-center justify-between max-w-xs">
                         <div>Automate Tasks</div>
                         {/* Tooltip */}
                         <Tooltip>
-                          <div className="text-xs text-slate-100">Keep team shipping simple and take control of your company.</div>
+                          <div className="text-xs text-gray-50">Keep team shipping simple and take control of your company.</div>
                         </Tooltip>
                       </div>
                     </td>
@@ -172,8 +172,8 @@ function FeaturesTable() {
                     </td>
                   </tr>
                   {/* Row */}
-                  <tr className="border-t first:border-t-2 border-slate-200">
-                    <td className="text-sm sm:text-base font-medium text-slate-800 pr-2 py-4">
+                  <tr className="border-t first:border-t-2 border-gray-200">
+                    <td className="text-sm sm:text-base font-medium text-gray-800 pr-2 py-4">
                       <div className="flex items-center justify-between max-w-xs">
                         <div className="flex items-center space-x-2">
                           <div>Analytics</div>
@@ -181,7 +181,7 @@ function FeaturesTable() {
                         </div>
                         {/* Tooltip */}
                         <Tooltip>
-                          <div className="text-xs text-slate-100">Keep team shipping simple and take control of your company.</div>
+                          <div className="text-xs text-gray-50">Keep team shipping simple and take control of your company.</div>
                         </Tooltip>
                       </div>
                     </td>
@@ -201,10 +201,10 @@ function FeaturesTable() {
 
             {/* Table (Tidy Advanced) */}
             <div className="overflow-x-auto" data-aos="fade-up">
-              <table className="table-auto w-full border-b border-slate-200">
+              <table className="table-auto w-full border-b border-gray-200">
                 {/* Table header */}
                 <thead>
-                  <tr className="text-base sm:text-lg text-slate-800">
+                  <tr className="text-base sm:text-lg text-gray-800">
                     <th className="text-xl md:text-2xl whitespace-nowrap font-bold text-left pr-2 py-4 min-w-[10rem] md:min-w-[24rem]">
                       Tidy Advanced
                     </th>
@@ -216,13 +216,13 @@ function FeaturesTable() {
                 {/* Table body */}
                 <tbody>
                   {/* Row */}
-                  <tr className="border-t first:border-t-2 border-slate-200">
-                    <td className="text-sm sm:text-base font-medium text-slate-800 pr-2 py-4">
+                  <tr className="border-t first:border-t-2 border-gray-200">
+                    <td className="text-sm sm:text-base font-medium text-gray-800 pr-2 py-4">
                       <div className="flex items-center justify-between max-w-xs">
                         <div>Custom Labels</div>
                         {/* Tooltip */}
                         <Tooltip>
-                          <div className="text-xs text-slate-100">Keep team shipping simple and take control of your company.</div>
+                          <div className="text-xs text-gray-50">Keep team shipping simple and take control of your company.</div>
                         </Tooltip>
                       </div>
                     </td>
@@ -243,13 +243,13 @@ function FeaturesTable() {
                     </td>
                   </tr>
                   {/* Row */}
-                  <tr className="border-t first:border-t-2 border-slate-200">
-                    <td className="text-sm sm:text-base font-medium text-slate-800 pr-2 py-4">
+                  <tr className="border-t first:border-t-2 border-gray-200">
+                    <td className="text-sm sm:text-base font-medium text-gray-800 pr-2 py-4">
                       <div className="flex items-center justify-between max-w-xs">
                         <div>Visitor Access</div>
                         {/* Tooltip */}
                         <Tooltip>
-                          <div className="text-xs text-slate-100">Keep team shipping simple and take control of your company.</div>
+                          <div className="text-xs text-gray-50">Keep team shipping simple and take control of your company.</div>
                         </Tooltip>
                       </div>
                     </td>
@@ -266,13 +266,13 @@ function FeaturesTable() {
                     </td>
                   </tr>
                   {/* Row */}
-                  <tr className="border-t first:border-t-2 border-slate-200">
-                    <td className="text-sm sm:text-base font-medium text-slate-800 pr-2 py-4">
+                  <tr className="border-t first:border-t-2 border-gray-200">
+                    <td className="text-sm sm:text-base font-medium text-gray-800 pr-2 py-4">
                       <div className="flex items-center justify-between max-w-xs">
                         <div>Traffic Tracking</div>
                         {/* Tooltip */}
                         <Tooltip>
-                          <div className="text-xs text-slate-100">Keep team shipping simple and take control of your company.</div>
+                          <div className="text-xs text-gray-50">Keep team shipping simple and take control of your company.</div>
                         </Tooltip>
                       </div>
                     </td>

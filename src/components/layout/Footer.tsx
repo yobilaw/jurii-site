@@ -30,17 +30,17 @@ const FooterLayout = () => {
                 <h6 className="text-gray-200 font-medium mb-1">Yobii:</h6>
                 <ul>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-100 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
                       About
                     </Link>
                   </li>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-100 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
                       Contact
                     </Link>
                   </li>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-100 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
                       Careers
                     </Link>
                   </li>
@@ -52,17 +52,17 @@ const FooterLayout = () => {
                 <h6 className="text-gray-200 font-medium mb-1">Resources</h6>
                 <ul>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-100 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
                       Press
                     </Link>
                   </li>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-100 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
                       Partnerships
                     </Link>
                   </li>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-100 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
                       Investments
                     </Link>
                   </li>
@@ -74,17 +74,17 @@ const FooterLayout = () => {
                 <h6 className="text-gray-200 font-medium mb-1">Legals</h6>
                 <ul>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-100 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
                       Web Terms of Use
                     </Link>
                   </li>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-100 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
                       Web Privacy Policy
                     </Link>
                   </li>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-100 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
                       Modern Slavery Statement
                     </Link>
                   </li>

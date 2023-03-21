@@ -10,7 +10,7 @@ function WofHero() {
     <section className="relative">
       {/* Dark background */}
       <div
-        className="absolute inset-0 bg-slate-900 pointer-events-none -z-10 mb-36 lg:mb-0 lg:h-[48rem] [clip-path:polygon(0_0,_5760px_0,_5760px_calc(100%_-_352px),_0_100%)]"
+        className="absolute inset-0 bg-gray-900 pointer-events-none -z-10 mb-36 lg:mb-0 lg:h-[48rem] [clip-path:polygon(0_0,_5760px_0,_5760px_calc(100%_-_352px),_0_100%)]"
         aria-hidden="true"
       ></div>
 
@@ -18,8 +18,8 @@ function WofHero() {
         <div className="pt-32 md:pt-40">
           {/* Section header */}
           <div className="max-w-3xl mx-auto text-center pb-16">
-            <h1 className="h1 text-slate-100 mb-4">Join 70K+ companies and investors</h1>
-            <p className="text-xl text-slate-400">We're proud to have played a part in these amazing journeys.</p>
+            <h1 className="h1 text-gray-50 mb-4">Join 70K+ companies and investors</h1>
+            <p className="text-xl text-gray-400">We're proud to have played a part in these amazing journeys.</p>
           </div>
 
           {/* Hero image */}

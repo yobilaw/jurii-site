@@ -7,12 +7,12 @@ import Testimonial03 from '../images/testimonial-03.jpg';
 
 function RelatedStories() {
   return (
-    <aside className="bg-slate-900">
+    <aside className="bg-gray-900">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="py-12 md:py-16">
           {/* Section header */}
           <div className="max-w-3xl mx-auto mb-12">
-            <h2 className="h3 text-slate-100">Related stories you might like:</h2>
+            <h2 className="h3 text-gray-50">Related stories you might like:</h2>
           </div>
           {/* Stories container */}
           <div className="max-w-sm mx-auto sm:max-w-none grid gap-12 sm:grid-cols-2 md:grid-cols-3 sm:gap-x-6 sm:gap-y-8 items-start">
@@ -39,14 +39,14 @@ function RelatedStories() {
                 </div>
               </header>
               <div className="grow mb-3">
-                <p className="text-slate-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
+                <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                   Patrick Hills
                 </Link>
-                <span className="text-slate-300"> · </span>
-                <span className="text-slate-500">CEO, Acme Inc.</span>
+                <span className="text-gray-300"> · </span>
+                <span className="text-gray-500">CEO, Acme Inc.</span>
               </footer>
               <div className="text-right">
                 <Link className="inline-flex font-semibold text-blue-600 hover:underline mt-5 group" to="#0">
@@ -80,14 +80,14 @@ function RelatedStories() {
                 </div>
               </header>
               <div className="grow mb-3">
-                <p className="text-slate-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
+                <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                   Jeff Wong
                 </Link>
-                <span className="text-slate-300"> · </span>
-                <span className="text-slate-500">CEO, Acme Inc.</span>
+                <span className="text-gray-300"> · </span>
+                <span className="text-gray-500">CEO, Acme Inc.</span>
               </footer>
               <div className="text-right">
                 <Link className="inline-flex font-semibold text-blue-600 hover:underline mt-5 group" to="#0">
@@ -121,14 +121,14 @@ function RelatedStories() {
                 </div>
               </header>
               <div className="grow mb-3">
-                <p className="text-slate-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
+                <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                   Amy Tolinski
                 </Link>
-                <span className="text-slate-300"> · </span>
-                <span className="text-slate-500">CEO, Acme Inc.</span>
+                <span className="text-gray-300"> · </span>
+                <span className="text-gray-500">CEO, Acme Inc.</span>
               </footer>
               <div className="text-right">
                 <Link className="inline-flex font-semibold text-blue-600 hover:underline mt-5 group" to="#0">

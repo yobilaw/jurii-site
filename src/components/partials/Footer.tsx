@@ -5,10 +5,8 @@ function Footer() {
   return (
     <footer>
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-
         {/* Top area: Blocks */}
         <div className="grid sm:grid-cols-12 gap-8 py-8 md:py-12">
-
           {/* 1st block */}
           <div className="sm:col-span-12 lg:col-span-4 lg:max-w-xs">
             <div className="mb-2">
@@ -19,81 +17,105 @@ function Footer() {
                 </svg>
               </Link>
             </div>
-            <div className="text-lg font-bold text-slate-800">The smarter way to start your next idea.</div>
+            <div className="text-lg font-bold text-gray-800">The smarter way to start your next idea.</div>
           </div>
 
           {/* 2nd block */}
           <div className="sm:col-span-6 md:col-span-3 lg:col-span-2">
-            <h6 className="text-sm text-slate-800 font-semibold mb-2">How it works</h6>
+            <h6 className="text-sm text-gray-800 font-semibold mb-2">How it works</h6>
             <ul className="text-sm font-medium space-y-2">
               <li>
-                <Link to="#" className="text-slate-500 hover:text-blue-600 transition duration-150 ease-in-out">Overview</Link>
+                <Link to="#" className="text-gray-500 hover:text-blue-600 transition duration-150 ease-in-out">
+                  Overview
+                </Link>
               </li>
               <li>
-                <Link to="#" className="text-slate-500 hover:text-blue-600 transition duration-150 ease-in-out">Pricing</Link>
+                <Link to="#" className="text-gray-500 hover:text-blue-600 transition duration-150 ease-in-out">
+                  Pricing
+                </Link>
               </li>
               <li>
-                <Link to="#" className="text-slate-500 hover:text-blue-600 transition duration-150 ease-in-out">Service Areas</Link>
-              </li>                         
+                <Link to="#" className="text-gray-500 hover:text-blue-600 transition duration-150 ease-in-out">
+                  Service Areas
+                </Link>
+              </li>
             </ul>
           </div>
 
           {/* 3rd block */}
           <div className="sm:col-span-6 md:col-span-3 lg:col-span-2">
-            <h6 className="text-sm text-slate-800 font-semibold mb-2">Resources</h6>
+            <h6 className="text-sm text-gray-800 font-semibold mb-2">Resources</h6>
             <ul className="text-sm font-medium space-y-2">
               <li>
-                <Link to="#" className="text-slate-500 hover:text-blue-600 transition duration-150 ease-in-out">Customer Stories</Link>
+                <Link to="#" className="text-gray-500 hover:text-blue-600 transition duration-150 ease-in-out">
+                  Customer Stories
+                </Link>
               </li>
               <li>
-                <Link to="#" className="text-slate-500 hover:text-blue-600 transition duration-150 ease-in-out">Knowledge Base</Link>
+                <Link to="#" className="text-gray-500 hover:text-blue-600 transition duration-150 ease-in-out">
+                  Knowledge Base
+                </Link>
               </li>
               <li>
-                <Link to="#" className="text-slate-500 hover:text-blue-600 transition duration-150 ease-in-out">Contact Us</Link>
+                <Link to="#" className="text-gray-500 hover:text-blue-600 transition duration-150 ease-in-out">
+                  Contact Us
+                </Link>
               </li>
             </ul>
           </div>
 
           {/* 4th block */}
           <div className="sm:col-span-6 md:col-span-3 lg:col-span-2">
-            <h6 className="text-sm text-slate-800 font-semibold mb-2">Products</h6>
+            <h6 className="text-sm text-gray-800 font-semibold mb-2">Products</h6>
             <ul className="text-sm font-medium space-y-2">
               <li>
-                <Link to="#" className="text-slate-500 hover:text-blue-600 transition duration-150 ease-in-out">Corporate Partners</Link>
+                <Link to="#" className="text-gray-500 hover:text-blue-600 transition duration-150 ease-in-out">
+                  Corporate Partners
+                </Link>
               </li>
               <li>
-                <Link to="#" className="text-slate-500 hover:text-blue-600 transition duration-150 ease-in-out">Secure Identity</Link>
+                <Link to="#" className="text-gray-500 hover:text-blue-600 transition duration-150 ease-in-out">
+                  Secure Identity
+                </Link>
               </li>
               <li>
-                <Link to="#" className="text-slate-500 hover:text-blue-600 transition duration-150 ease-in-out">Legal Help</Link>
+                <Link to="#" className="text-gray-500 hover:text-blue-600 transition duration-150 ease-in-out">
+                  Legal Help
+                </Link>
               </li>
               <li>
-                <Link to="#" className="text-slate-500 hover:text-blue-600 transition duration-150 ease-in-out">First Capital</Link>
+                <Link to="#" className="text-gray-500 hover:text-blue-600 transition duration-150 ease-in-out">
+                  First Capital
+                </Link>
               </li>
             </ul>
           </div>
 
           {/* 5th block */}
           <div className="sm:col-span-6 md:col-span-3 lg:col-span-2">
-            <h6 className="text-sm text-slate-800 font-semibold mb-2">Company</h6>
+            <h6 className="text-sm text-gray-800 font-semibold mb-2">Company</h6>
             <ul className="text-sm font-medium space-y-2">
               <li>
-                <Link to="#" className="text-slate-500 hover:text-blue-600 transition duration-150 ease-in-out">About Us</Link>
+                <Link to="#" className="text-gray-500 hover:text-blue-600 transition duration-150 ease-in-out">
+                  About Us
+                </Link>
               </li>
               <li>
-                <Link to="#" className="text-slate-500 hover:text-blue-600 transition duration-150 ease-in-out">Careers</Link>
+                <Link to="#" className="text-gray-500 hover:text-blue-600 transition duration-150 ease-in-out">
+                  Careers
+                </Link>
               </li>
               <li>
-                <Link to="#" className="text-slate-500 hover:text-blue-600 transition duration-150 ease-in-out">Terms of Use</Link>
+                <Link to="#" className="text-gray-500 hover:text-blue-600 transition duration-150 ease-in-out">
+                  Terms of Use
+                </Link>
               </li>
             </ul>
-          </div>          
-
+          </div>
         </div>
 
         {/* Bottom area */}
-        <div className="md:flex md:items-center md:justify-between py-6 md:py-8 border-t border-slate-200">
-
+        <div className="md:flex md:items-center md:justify-between py-6 md:py-8 border-t border-gray-200">
           {/* Social links */}
           <ul className="flex space-x-6 mb-4 md:order-1 md:ml-4 md:mb-0">
             <li>
@@ -127,10 +149,8 @@ function Footer() {
           </ul>
 
           {/* Copyrights note */}
-          <div className="text-sm text-slate-500 mr-4">© Cruip.com. All rights reserved.</div>
-
+          <div className="text-sm text-gray-500 mr-4">© Cruip.com. All rights reserved.</div>
         </div>
-
       </div>
     </footer>
   );

@@ -10,12 +10,12 @@ import TestimonialImage06 from '../images/testimonial-06.jpg';
 
 function Testimonials() {
   return (
-    <section className="bg-slate-50">
+    <section className="bg-gray-50">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="py-12 md:py-20">
           {/* Section header */}
           <div className="max-w-3xl mx-auto text-center pb-12 md:pb-20">
-            <h2 className="h2 text-slate-800">What our customers are saying about us</h2>
+            <h2 className="h2 text-gray-800">What our customers are saying about us</h2>
           </div>
           {/* Testimonials container */}
           <div
@@ -45,14 +45,14 @@ function Testimonials() {
                 </div>
               </header>
               <div className="grow mb-3">
-                <p className="text-slate-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
+                <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                   Patrick Hills
                 </Link>
-                <span className="text-slate-300"> · </span>
-                <span className="text-slate-500">CEO, Acme Inc.</span>
+                <span className="text-gray-300"> · </span>
+                <span className="text-gray-500">CEO, Acme Inc.</span>
               </footer>
             </article>
             {/* 2nd Testimonial */}
@@ -83,14 +83,14 @@ function Testimonials() {
                 </div>
               </header>
               <div className="grow mb-3">
-                <p className="text-slate-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
+                <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                   Jeff Wong
                 </Link>
-                <span className="text-slate-300"> · </span>
-                <span className="text-slate-500">CEO, Acme Inc.</span>
+                <span className="text-gray-300"> · </span>
+                <span className="text-gray-500">CEO, Acme Inc.</span>
               </footer>
             </article>
             {/* 3rd Testimonial */}
@@ -121,14 +121,14 @@ function Testimonials() {
                 </div>
               </header>
               <div className="grow mb-3">
-                <p className="text-slate-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
+                <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                   Amy Tolinski
                 </Link>
-                <span className="text-slate-300"> · </span>
-                <span className="text-slate-500">CEO, Acme Inc.</span>
+                <span className="text-gray-300"> · </span>
+                <span className="text-gray-500">CEO, Acme Inc.</span>
               </footer>
             </article>
             {/* 4th Testimonial */}
@@ -159,14 +159,14 @@ function Testimonials() {
                 </div>
               </header>
               <div className="grow mb-3">
-                <p className="text-slate-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
+                <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                   Chris Mallard
                 </Link>
-                <span className="text-slate-300"> · </span>
-                <span className="text-slate-500">CEO, Acme Inc.</span>
+                <span className="text-gray-300"> · </span>
+                <span className="text-gray-500">CEO, Acme Inc.</span>
               </footer>
             </article>
             {/* 5th Testimonial */}
@@ -197,14 +197,14 @@ function Testimonials() {
                 </div>
               </header>
               <div className="grow mb-3">
-                <p className="text-slate-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
+                <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                   Cathie Wood
                 </Link>
-                <span className="text-slate-300"> · </span>
-                <span className="text-slate-500">CEO, Acme Inc.</span>
+                <span className="text-gray-300"> · </span>
+                <span className="text-gray-500">CEO, Acme Inc.</span>
               </footer>
             </article>
             {/* 6th Testimonial */}
@@ -235,14 +235,14 @@ function Testimonials() {
                 </div>
               </header>
               <div className="grow mb-3">
-                <p className="text-slate-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
+                <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-slate-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
                   Mary Duncan
                 </Link>
-                <span className="text-slate-300"> · </span>
-                <span className="text-slate-500">CEO, Acme Inc.</span>
+                <span className="text-gray-300"> · </span>
+                <span className="text-gray-500">CEO, Acme Inc.</span>
               </footer>
             </article>
           </div>
