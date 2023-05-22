@@ -26,8 +26,8 @@ const HomeWhy = () => {
 
   return (
     <section>
-      <div className="container mx-auto">
-        <div className="py-12 md:py-20 border-t border-gray-100">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+        <div className="py-12 md:py-20">
           {/* Section header */}
           <div className="max-w-3xl mx-auto text-center pb-12 md:pb-20">
             <h2 className="h2 text-gray-800">Why Jurii ?</h2>
@@ -200,7 +200,7 @@ const HomeWhy = () => {
 
           <div className="max-w-xl mx-auto md:max-w-none flex flex-col md:flex-row md:items-start md:space-x-8 lg:space-x-16 xl:space-x-18 space-y-8 space-y-reverse md:space-y-0 pt-12">
             {/* Tabs items (images) */}
-            <div className="md:rtl md:w-5/12 lg:w-1/2 order-2" data-aos="fade-down" ref={groupBTabs}>
+            <div className="md:rtl md:w-5/12 lg:w-1/2 order-1" data-aos="fade-down" ref={groupBTabs}>
               <div className="relative flex flex-col">
                 {/* Item 1 */}
                 <Transition
