@@ -12,8 +12,8 @@ const AboutStats02 = () => {
                 <div className="text-xs sm:text-sm md:text-base font-medium">Paying Customers</div>
               </li>
               <li className="relative w-1/3 px-1 text-center after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:translate-x-px after:w-0.5 after:h-16 after:bg-accent after:hidden sm:after:block last:after:hidden">
-                <div className="text-4xl md:text-5xl font-bold mb-2">$50M</div>
-                <div className="text-xs sm:text-sm md:text-base font-medium">Capital Raised</div>
+                <div className="text-4xl md:text-5xl font-bold mb-2">$902B</div>
+                <div className="text-xs sm:text-sm md:text-base font-medium">Global Market Size</div>
               </li>
               <li className="relative w-1/3 px-1 text-center after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:translate-x-px after:w-0.5 after:h-16 after:bg-sccent after:hidden sm:after:block last:after:hidden">
                 <div className="text-4xl md:text-5xl font-bold mb-2">140</div>
