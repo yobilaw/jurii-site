@@ -18,8 +18,10 @@ const FooterLayout = () => {
                 </Link>
               </div>
               <div className="text-gray-400">
-                <p>“Money is no good unless it contributes something to the community, unless it builds a bridge to a better life.”</p>
-                <p>- A. G. Gaston</p>
+                <p>
+                  Embrace the future: a faster, smarter way to connect with the right lawyers, empowering you with efficient legal solutions at your
+                  fingertips.
+                </p>
               </div>
             </div>
 
@@ -27,20 +29,20 @@ const FooterLayout = () => {
             <div className="md:col-span-8 lg:col-span-7 grid sm:grid-cols-3 gap-8">
               {/* 2nd block */}
               <div className="text-sm">
-                <h6 className="text-gray-200 font-medium mb-1">Yobii:</h6>
+                <h6 className="text-primary font-medium mb-1">Yobii:</h6>
                 <ul>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-primary transition duration-150 ease-in-out">
                       About
                     </Link>
                   </li>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-primary transition duration-150 ease-in-out">
                       Contact
                     </Link>
                   </li>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-primary transition duration-150 ease-in-out">
                       Careers
                     </Link>
                   </li>
@@ -49,20 +51,20 @@ const FooterLayout = () => {
 
               {/* 3rd block */}
               <div className="text-sm">
-                <h6 className="text-gray-200 font-medium mb-1">Resources</h6>
+                <h6 className="text-primary font-medium mb-1">Resources</h6>
                 <ul>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-primary transition duration-150 ease-in-out">
                       Press
                     </Link>
                   </li>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-primary transition duration-150 ease-in-out">
                       Partnerships
                     </Link>
                   </li>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-primary transition duration-150 ease-in-out">
                       Investments
                     </Link>
                   </li>
@@ -71,20 +73,20 @@ const FooterLayout = () => {
 
               {/* 4th block */}
               <div className="text-sm">
-                <h6 className="text-gray-200 font-medium mb-1">Legals</h6>
+                <h6 className="text-primary font-medium mb-1">Legals</h6>
                 <ul>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-primary transition duration-150 ease-in-out">
                       Web Terms of Use
                     </Link>
                   </li>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-primary transition duration-150 ease-in-out">
                       Web Privacy Policy
                     </Link>
                   </li>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-gray-50 transition duration-150 ease-in-out">
+                    <Link href="#" className="text-gray-400 hover:text-primary transition duration-150 ease-in-out">
                       Modern Slavery Statement
                     </Link>
                   </li>

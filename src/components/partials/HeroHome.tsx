@@ -26,7 +26,8 @@ function HeroHome() {
                 Connect, Choose <br />& Collaborate
               </h1>
               <p className="text-xl text-gray-400 mb-8">
-                A new faster way to working with the right lawyers. Join Our Global Legal Network and Start Building Stronger Relationships Today
+                Embrace the future: a faster, smarter way to connect with the right lawyers. Join Our Global Legal Network and Start Building Stronger
+                Relationships Today
               </p>
               <div className="max-w-xs mx-auto sm:max-w-none sm:flex sm:justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4">
                 <div>
