@@ -53,7 +53,7 @@ function HeroHome() {
                   ></div>
                   <Image className="mx-auto md:max-w-none" src={HeroImage} width="540" height="405" alt="Hero" />
                 </div>
-                <button
+                {/* <button
                   className="absolute group"
                   onClick={(e) => {
                     e.preventDefault();
@@ -69,15 +69,15 @@ function HeroHome() {
                       d="M52 44a.999.999 0 00-.427-.82l-10-7A1 1 0 0040 37V51a.999.999 0 001.573.82l10-7A.995.995 0 0052 44V44c0 .001 0 .001 0 0z"
                     />
                   </svg>
-                </button>
+                </button> */}
               </div>
 
               {/* Modal */}
-              <Modal id="modal" ariaLabel="modal-headline" show={videoModalOpen} handleClose={() => setVideoModalOpen(false)}>
+              {/* <Modal id="modal" ariaLabel="modal-headline" show={videoModalOpen} handleClose={() => setVideoModalOpen(false)}>
                 <div className="relative pb-9/16">
                   <iframe className="w-full aspect-video" src="https://player.vimeo.com/video/174002812" title="Video" allowFullScreen></iframe>
                 </div>
-              </Modal>
+              </Modal> */}
             </div>
           </div>
         </div>

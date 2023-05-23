@@ -61,7 +61,7 @@ const HomeWhat = () => {
                 </ul>
 
                 <div className="card-actions justify-end pt-3">
-                  <button className="btn btn-primary w-full">Buy Now</button>
+                  <button className="btn btn-primary w-full">Join the Early Bird Program</button>
                 </div>
               </div>
             </div>
@@ -111,7 +111,7 @@ const HomeWhat = () => {
                 </ul>
 
                 <div className="card-actions justify-end pt-3">
-                  <button className="btn btn-primary w-full">Buy Now</button>
+                  <button className="btn btn-primary w-full">Join the Early Bird Program</button>
                 </div>
               </div>
             </div>
