@@ -48,26 +48,10 @@ const Header = () => {
             <ul className="flex justify-end flex-wrap items-center pr-4">
               <li>
                 <Link
-                  href="/features"
-                  className="text-neutral-content hover:text-primary px-4 py-2 flex items-center transition duration-150 ease-in-out"
-                >
-                  Features
-                </Link>
-              </li>
-              <li>
-                <Link
                   href="/about"
                   className="text-neutral-content hover:text-primary px-4 py-2 flex items-center transition duration-150 ease-in-out"
                 >
                   About
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/resources"
-                  className="text-neutral-content hover:text-primary px-4 py-2 flex items-center transition duration-150 ease-in-out"
-                >
-                  Resources
                 </Link>
               </li>
               <li>
@@ -136,18 +120,8 @@ const Header = () => {
             >
               <ul className="bg-neutral px-4 py-2">
                 <li>
-                  <Link href="/features" className="flex text-neutral-content hover:text-primary py-2">
-                    Features
-                  </Link>
-                </li>
-                <li>
                   <Link href="/about" className="flex text-neutral-content hover:text-primary py-2">
                     About
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/resources" className="flex text-neutral-content hover:text-primary py-2">
-                    Resources
                   </Link>
                 </li>
                 <li>

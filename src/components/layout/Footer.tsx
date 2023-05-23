@@ -32,12 +32,12 @@ const FooterLayout = () => {
                 <h6 className="text-primary font-medium mb-1">Yobii:</h6>
                 <ul>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-primary transition duration-150 ease-in-out">
+                    <Link href="/about" className="text-gray-400 hover:text-primary transition duration-150 ease-in-out">
                       About
                     </Link>
                   </li>
                   <li className="mb-1">
-                    <Link href="#" className="text-gray-400 hover:text-primary transition duration-150 ease-in-out">
+                    <Link href="/contact" className="text-gray-400 hover:text-primary transition duration-150 ease-in-out">
                       Contact
                     </Link>
                   </li>
