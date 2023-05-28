@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import Transition from '../utils/Transition';
 
 import FeaturesImage from '../images/features-home-01.jpg';
+import Image from 'next/image';
 
 function FeaturesHome() {
   const [tab, setTab] = useState(1);
@@ -9,9 +10,9 @@ function FeaturesHome() {
   const tabs = useRef(null);
 
   const heightFix = () => {
-    if (tabs.current.children[tab - 1]) {
-      tabs.current.style.height = tabs.current.children[tab - 1].offsetHeight + 'px';
-    }
+    // if (tabs.current.children[tab - 1]) {
+    //   tabs.current.style.height = tabs.current.children[tab - 1].offsetHeight + 'px';
+    // }
   };
 
   useEffect(() => {
@@ -124,7 +125,7 @@ function FeaturesHome() {
                 leaveStart="opacity-100 translate-y-0"
                 leaveEnd="opacity-0 -translate-y-16"
               >
-                <img className="mx-auto shadow-2xl" src={FeaturesImage} width="768" height="474" alt="Features home 01" />
+                <Image className="mx-auto shadow-2xl" src={FeaturesImage} width="768" height="474" alt="Features home 01" />
               </Transition>
               {/* Item 2 */}
               <Transition
@@ -138,7 +139,7 @@ function FeaturesHome() {
                 leaveStart="opacity-100 translate-y-0"
                 leaveEnd="opacity-0 -translate-y-16"
               >
-                <img className="mx-auto shadow-2xl" src={FeaturesImage} width="768" height="474" alt="Features home 02" />
+                <Image className="mx-auto shadow-2xl" src={FeaturesImage} width="768" height="474" alt="Features home 02" />
               </Transition>
               {/* Item 3 */}
               <Transition
@@ -152,7 +153,7 @@ function FeaturesHome() {
                 leaveStart="opacity-100 translate-y-0"
                 leaveEnd="opacity-0 -translate-y-16"
               >
-                <img className="mx-auto shadow-2xl" src={FeaturesImage} width="768" height="474" alt="Features home 03" />
+                <Image className="mx-auto shadow-2xl" src={FeaturesImage} width="768" height="474" alt="Features home 03" />
               </Transition>
               {/* Item 4 */}
               <Transition
@@ -166,7 +167,7 @@ function FeaturesHome() {
                 leaveStart="opacity-100 translate-y-0"
                 leaveEnd="opacity-0 -translate-y-16"
               >
-                <img className="mx-auto shadow-2xl" src={FeaturesImage} width="768" height="474" alt="Features home 04" />
+                <Image className="mx-auto shadow-2xl" src={FeaturesImage} width="768" height="474" alt="Features home 04" />
               </Transition>
             </div>
           </div>

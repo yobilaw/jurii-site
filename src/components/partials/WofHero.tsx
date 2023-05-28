@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import Modal from '../utils/Modal';
 
 import PageHero from '../images/wof-hero.jpg';
+import Image from 'next/image';
 
 function WofHero() {
   const [videoModalOpen, setVideoModalOpen] = useState(false);
@@ -25,7 +26,7 @@ function WofHero() {
           {/* Hero image */}
           <div className="max-w-3xl mx-auto" data-aos="fade-up">
             <div className="relative flex justify-center items-center">
-              <img className="mx-auto" src={PageHero} width="768" height="432" alt="Wof hero" />
+              <Image className="mx-auto" src={PageHero} width="768" height="432" alt="Wof hero" />
               <button
                 className="absolute group"
                 onClick={(e) => {

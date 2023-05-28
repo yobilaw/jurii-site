@@ -1,9 +1,10 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 
 import Testimonial01 from '../images/testimonial-01.jpg';
 import Testimonial02 from '../images/testimonial-02.jpg';
 import Testimonial03 from '../images/testimonial-03.jpg';
+import { Link } from 'react-daisyui';
+import Image from 'next/image';
 
 function RelatedStories() {
   return (
@@ -21,7 +22,7 @@ function RelatedStories() {
               <header>
                 <div className="flex items-center mb-4">
                   <div className="relative mr-5">
-                    <img className="rounded-full shrink-0" src={Testimonial01} width="48" height="48" alt="Testimonial 01" />
+                    <Image className="rounded-full shrink-0" src={Testimonial01} width="48" height="48" alt="Testimonial 01" />
                     <div className="absolute top-0 right-0 -mr-2" aria-hidden="true">
                       <svg className="fill-blue-600" width="20" height="16" viewBox="0 0 20 16">
                         <path d="M2.76 16c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.613-2.272-1.748-2.272s-2.27.726-3.283 1.64C3.16 6.439 5.613 3.346 9.571.885L9.233 0C3.466 2.903 0 7.732 0 12.213 0 14.517.828 16 2.76 16Zm10.43 0c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.614-2.272-1.749-2.272-1.135 0-2.27.726-3.282 1.64.276-2.934 2.73-6.027 6.687-8.488L19.663 0c-5.767 2.903-9.234 7.732-9.234 12.213 0 2.304.829 3.787 2.761 3.787Z" />
@@ -42,14 +43,14 @@ function RelatedStories() {
                 <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                   Patrick Hills
                 </Link>
                 <span className="text-gray-300"> · </span>
                 <span className="text-gray-500">CEO, Acme Inc.</span>
               </footer>
               <div className="text-right">
-                <Link className="inline-flex font-semibold text-blue-600 hover:underline mt-5 group" to="#0">
+                <Link className="inline-flex font-semibold text-blue-600 hover:underline mt-5 group" href="#0">
                   Read Story{' '}
                   <span className="tracking-normal text-blue-600 group-hover:translate-x-0.5 transition-transform duration-150 ease-in-out ml-1">
                     -&gt;
@@ -62,7 +63,7 @@ function RelatedStories() {
               <header>
                 <div className="flex items-center mb-4">
                   <div className="relative mr-5">
-                    <img className="rounded-full shrink-0" src={Testimonial02} width="48" height="48" alt="Testimonial 02" />
+                    <Image className="rounded-full shrink-0" src={Testimonial02} width="48" height="48" alt="Testimonial 02" />
                     <div className="absolute top-0 right-0 -mr-2" aria-hidden="true">
                       <svg className="fill-blue-600" width="20" height="16" viewBox="0 0 20 16">
                         <path d="M2.76 16c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.613-2.272-1.748-2.272s-2.27.726-3.283 1.64C3.16 6.439 5.613 3.346 9.571.885L9.233 0C3.466 2.903 0 7.732 0 12.213 0 14.517.828 16 2.76 16Zm10.43 0c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.614-2.272-1.749-2.272-1.135 0-2.27.726-3.282 1.64.276-2.934 2.73-6.027 6.687-8.488L19.663 0c-5.767 2.903-9.234 7.732-9.234 12.213 0 2.304.829 3.787 2.761 3.787Z" />
@@ -83,14 +84,14 @@ function RelatedStories() {
                 <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                   Jeff Wong
                 </Link>
                 <span className="text-gray-300"> · </span>
                 <span className="text-gray-500">CEO, Acme Inc.</span>
               </footer>
               <div className="text-right">
-                <Link className="inline-flex font-semibold text-blue-600 hover:underline mt-5 group" to="#0">
+                <Link className="inline-flex font-semibold text-blue-600 hover:underline mt-5 group" href="#0">
                   Read Story{' '}
                   <span className="tracking-normal text-blue-600 group-hover:translate-x-0.5 transition-transform duration-150 ease-in-out ml-1">
                     -&gt;
@@ -103,7 +104,7 @@ function RelatedStories() {
               <header>
                 <div className="flex items-center mb-4">
                   <div className="relative mr-5">
-                    <img className="rounded-full shrink-0" src={Testimonial03} width="48" height="48" alt="Testimonial 03" />
+                    <Image className="rounded-full shrink-0" src={Testimonial03} width="48" height="48" alt="Testimonial 03" />
                     <div className="absolute top-0 right-0 -mr-2" aria-hidden="true">
                       <svg className="fill-blue-600" width="20" height="16" viewBox="0 0 20 16">
                         <path d="M2.76 16c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.613-2.272-1.748-2.272s-2.27.726-3.283 1.64C3.16 6.439 5.613 3.346 9.571.885L9.233 0C3.466 2.903 0 7.732 0 12.213 0 14.517.828 16 2.76 16Zm10.43 0c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.614-2.272-1.749-2.272-1.135 0-2.27.726-3.282 1.64.276-2.934 2.73-6.027 6.687-8.488L19.663 0c-5.767 2.903-9.234 7.732-9.234 12.213 0 2.304.829 3.787 2.761 3.787Z" />
@@ -124,14 +125,14 @@ function RelatedStories() {
                 <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                   Amy Tolinski
                 </Link>
                 <span className="text-gray-300"> · </span>
                 <span className="text-gray-500">CEO, Acme Inc.</span>
               </footer>
               <div className="text-right">
-                <Link className="inline-flex font-semibold text-blue-600 hover:underline mt-5 group" to="#0">
+                <Link className="inline-flex font-semibold text-blue-600 hover:underline mt-5 group" href="#0">
                   Read Story{' '}
                   <span className="tracking-normal text-blue-600 group-hover:translate-x-0.5 transition-transform duration-150 ease-in-out ml-1">
                     -&gt;

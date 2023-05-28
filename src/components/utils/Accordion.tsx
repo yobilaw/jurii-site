@@ -1,9 +1,9 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useRef, useEffect, RefObject } from 'react';
 import PropTypes from 'prop-types';
 
-function Accordion({ children, tag = 'li', title, active }) {
+function Accordion({ children, tag = 'li', title, active }: any) {
   const [accordionOpen, setAccordionOpen] = useState(false);
-  const accordion = useRef(null);
+  const accordion: RefObject<HTMLDivElement> = useRef<HTMLDivElement>(null);
   const Component = tag;
 
   useEffect(() => {
@@ -29,7 +29,7 @@ function Accordion({ children, tag = 'li', title, active }) {
       <div
         ref={accordion}
         className="text-gray-500 overflow-hidden transition-all duration-300 ease-in-out"
-        style={accordionOpen ? { maxHeight: accordion.current.scrollHeight, opacity: 1 } : { maxHeight: 0, opacity: 0 }}
+        style={accordionOpen ? { maxHeight: accordion.current?.scrollHeight, opacity: 1 } : { maxHeight: 0, opacity: 0 }}
       >
         <p className="pb-5">{children}</p>
       </div>

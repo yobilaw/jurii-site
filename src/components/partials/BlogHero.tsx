@@ -23,9 +23,7 @@ function BlogHero() {
                   placeholder="Your email"
                   aria-label="Your email…"
                 />
-                <button className="btn text-white bg-blue-600 hover:bg-blue-700" href="#0">
-                  Subscribe
-                </button>
+                <button className="btn text-white bg-blue-600 hover:bg-blue-700">Subscribe</button>
               </div>
               {/* Success message */}
               {/* <p class="text-xs text-gray-500 mt-3 italic">Thanks for subscribing!</p> */}

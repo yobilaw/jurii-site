@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import Transition from '../utils/Transition';
 
-function Tooltip({ children, className, position }) {
+function Tooltip({ children, className, position }: any) {
   const [tooltipOpen, setTooltipOpen] = useState(false);
 
-  const positionOuterClasses = (position) => {
+  const positionOuterClasses = (position: any) => {
     switch (position) {
       case 'right':
         return 'left-full top-1/2 transform -translate-y-1/2';
@@ -17,7 +17,7 @@ function Tooltip({ children, className, position }) {
     }
   };
 
-  const positionInnerClasses = (position) => {
+  const positionInnerClasses = (position: any) => {
     switch (position) {
       case 'right':
         return 'ml-2';

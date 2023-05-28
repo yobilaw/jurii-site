@@ -1,5 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 
 import PostImage01 from '../images/blog-post-01.jpg';
 import PostImage02 from '../images/blog-post-02.jpg';
@@ -18,6 +17,8 @@ import AuthorImage05 from '../images/news-author-05.jpg';
 import AuthorImage06 from '../images/news-author-06.jpg';
 import AuthorImage07 from '../images/news-author-07.jpg';
 import CtaImage from '../images/cta-image.png';
+import { Link } from 'react-daisyui';
+import Image from 'next/image';
 
 function BlogList() {
   return (
@@ -28,8 +29,8 @@ function BlogList() {
           <div className="py-8 md:py-16">
             <article className="max-w-sm mx-auto space-y-5 md:max-w-none md:flex md:items-center md:space-y-0 md:space-x-8 lg:space-x-16">
               {/* Image */}
-              <Link className="relative block group overflow-hidden md:w-1/2" to="/blog-post" data-aos="fade-down">
-                <img
+              <Link className="relative block group overflow-hidden md:w-1/2" href="/blog-post" data-aos="fade-down">
+                <Image
                   className="w-full aspect-[16/9] md:aspect-[27/17] object-cover group-hover:scale-105 transition duration-700 ease-out"
                   src={PostImage01}
                   width="540"
@@ -50,18 +51,18 @@ function BlogList() {
               <div className="md:w-1/2" data-aos="fade-up">
                 <header>
                   <h2 className="h4 md:text-4xl lg:text-5xl mb-3">
-                    <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                    <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="/blog-post">
                       How startups can sell more using smart channels
                     </Link>
                   </h2>
                 </header>
                 <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                 <footer className="flex items-center mt-4">
-                  <Link to="#0">
-                    <img className="rounded-full shrink-0 mr-3" src={AuthorImage01} width="32" height="32" alt="Author 01" />
+                  <Link href="#0">
+                    <Image className="rounded-full shrink-0 mr-3" src={AuthorImage01} width="32" height="32" alt="Author 01" />
                   </Link>
                   <div>
-                    <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                    <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                       Patricia Williams
                     </Link>
                     <span className="text-gray-300"> · </span>
@@ -87,8 +88,8 @@ function BlogList() {
                 {/* 1st Article */}
                 <article className="h-full flex flex-col space-y-5" data-aos="fade-up">
                   {/* Image */}
-                  <Link className="block group overflow-hidden" to="/blog-post">
-                    <img
+                  <Link className="block group overflow-hidden" href="/blog-post">
+                    <Image
                       className="w-full aspect-[16/9] md:aspect-[27/17] object-cover group-hover:scale-105 transition duration-700 ease-out"
                       src={PostImage02}
                       width="540"
@@ -100,18 +101,18 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="/blog-post">
                           A sneak peek of the new Tidy Web Portal
                         </Link>
                       </h3>
                     </header>
                     <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
-                      <Link to="#0">
-                        <img className="rounded-full shrink-0 mr-3" src={AuthorImage02} width="32" height="32" alt="Author 02" />
+                      <Link href="#0">
+                        <Image className="rounded-full shrink-0 mr-3" src={AuthorImage02} width="32" height="32" alt="Author 02" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                           Knut Mayer
                         </Link>
                         <span className="text-gray-300"> · </span>
@@ -124,8 +125,8 @@ function BlogList() {
                 {/* 2nd Article */}
                 <article className="h-full flex flex-col space-y-5" data-aos="fade-up" data-aos-delay="100">
                   {/* Image */}
-                  <Link className="block group overflow-hidden" to="/blog-post">
-                    <img
+                  <Link className="block group overflow-hidden" href="/blog-post">
+                    <Image
                       className="w-full aspect-[16/9] md:aspect-[27/17] object-cover group-hover:scale-105 transition duration-700 ease-out"
                       src={PostImage03}
                       width="540"
@@ -137,18 +138,18 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="/blog-post">
                           40+ creative content ideas to post on your blog
                         </Link>
                       </h3>
                     </header>
                     <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
-                      <Link to="#0">
-                        <img className="rounded-full shrink-0 mr-3" src={AuthorImage03} width="32" height="32" alt="Author 03" />
+                      <Link href="#0">
+                        <Image className="rounded-full shrink-0 mr-3" src={AuthorImage03} width="32" height="32" alt="Author 03" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                           Samuel Regan
                         </Link>
                         <span className="text-gray-300"> · </span>
@@ -161,8 +162,8 @@ function BlogList() {
                 {/* 3rd Article */}
                 <article className="h-full flex flex-col space-y-5" data-aos="fade-up" data-aos-delay="200">
                   {/* Image */}
-                  <Link className="block group overflow-hidden" to="/blog-post">
-                    <img
+                  <Link className="block group overflow-hidden" href="/blog-post">
+                    <Image
                       className="w-full aspect-[16/9] md:aspect-[27/17] object-cover group-hover:scale-105 transition duration-700 ease-out"
                       src={PostImage04}
                       width="540"
@@ -174,18 +175,18 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="/blog-post">
                           The best marketing channels to promote your products
                         </Link>
                       </h3>
                     </header>
                     <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
-                      <Link to="#0">
-                        <img className="rounded-full shrink-0 mr-3" src={AuthorImage03} width="32" height="32" alt="Author 03" />
+                      <Link href="#0">
+                        <Image className="rounded-full shrink-0 mr-3" src={AuthorImage03} width="32" height="32" alt="Author 03" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                           Fabian Centero
                         </Link>
                         <span className="text-gray-300"> · </span>
@@ -206,8 +207,8 @@ function BlogList() {
                 {/* 1st Article */}
                 <article className="h-full flex flex-col space-y-5" data-aos="fade-up">
                   {/* Image */}
-                  <Link className="block group overflow-hidden" to="/blog-post">
-                    <img
+                  <Link className="block group overflow-hidden" href="/blog-post">
+                    <Image
                       className="w-full aspect-[16/9] md:aspect-[27/17] object-cover group-hover:scale-105 transition duration-700 ease-out"
                       src={PostImage05}
                       width="540"
@@ -219,18 +220,18 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="/blog-post">
                           Where to Post Remote Jobs for Developers for Free
                         </Link>
                       </h3>
                     </header>
                     <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
-                      <Link to="#0">
-                        <img className="rounded-full shrink-0 mr-3" src={AuthorImage02} width="32" height="32" alt="Author 02" />
+                      <Link href="#0">
+                        <Image className="rounded-full shrink-0 mr-3" src={AuthorImage02} width="32" height="32" alt="Author 02" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                           Knut Mayer
                         </Link>
                         <span className="text-gray-300"> · </span>
@@ -243,8 +244,8 @@ function BlogList() {
                 {/* 2nd Article */}
                 <article className="h-full flex flex-col space-y-5" data-aos="fade-up" data-aos-delay="100">
                   {/* Image */}
-                  <Link className="block group overflow-hidden" to="/blog-post">
-                    <img
+                  <Link className="block group overflow-hidden" href="/blog-post">
+                    <Image
                       className="w-full aspect-[16/9] md:aspect-[27/17] object-cover group-hover:scale-105 transition duration-700 ease-out"
                       src={PostImage06}
                       width="540"
@@ -256,18 +257,18 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="/blog-post">
                           4 Must-Know Skill to Be an Effective Leader
                         </Link>
                       </h3>
                     </header>
                     <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
-                      <Link to="#0">
-                        <img className="rounded-full shrink-0 mr-3" src={AuthorImage05} width="32" height="32" alt="Author 05" />
+                      <Link href="#0">
+                        <Image className="rounded-full shrink-0 mr-3" src={AuthorImage05} width="32" height="32" alt="Author 05" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                           Christina Brill
                         </Link>
                         <span className="text-gray-300"> · </span>
@@ -280,8 +281,8 @@ function BlogList() {
                 {/* 3rd Article */}
                 <article className="h-full flex flex-col space-y-5" data-aos="fade-up" data-aos-delay="200">
                   {/* Image */}
-                  <Link className="block group overflow-hidden" to="/blog-post">
-                    <img
+                  <Link className="block group overflow-hidden" href="/blog-post">
+                    <Image
                       className="w-full aspect-[16/9] md:aspect-[27/17] object-cover group-hover:scale-105 transition duration-700 ease-out"
                       src={PostImage07}
                       width="540"
@@ -293,18 +294,18 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="/blog-post">
                           Remote founder stand-up with Mark Muller
                         </Link>
                       </h3>
                     </header>
                     <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
-                      <Link to="#0">
-                        <img className="rounded-full shrink-0 mr-3" src={AuthorImage06} width="32" height="32" alt="Author 06" />
+                      <Link href="#0">
+                        <Image className="rounded-full shrink-0 mr-3" src={AuthorImage06} width="32" height="32" alt="Author 06" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                           Alicia Muller
                         </Link>
                         <span className="text-gray-300"> · </span>
@@ -321,7 +322,7 @@ function BlogList() {
               <div className="relative bg-gray-900 rounded-sm py-10 px-8 md:p-10 md:mt-24">
                 {/* Background illustration */}
                 <div className="absolute right-0 bottom-0 pointer-events-none hidden lg:block" aria-hidden="true">
-                  <img src={CtaImage} width="456" height="337" alt="Free trial" />
+                  <Image src={CtaImage} width="456" height="337" alt="Free trial" />
                 </div>
 
                 <div className="relative flex flex-col lg:flex-row justify-between items-center">
@@ -331,7 +332,7 @@ function BlogList() {
                       Say goodbye to long queues, big updates, and <span className="text-emerald-500">confusion</span>.
                     </h3>
                     <div className="mb-3">
-                      <Link className="btn text-white bg-blue-600 hover:bg-blue-700 group" to="#0">
+                      <Link className="btn text-white bg-blue-600 hover:bg-blue-700 group" href="#0">
                         Start free trial{' '}
                         <span className="tracking-normal text-blue-300 group-hover:translate-x-0.5 transition-transform duration-150 ease-in-out ml-1">
                           -&gt;
@@ -353,8 +354,8 @@ function BlogList() {
                 {/* 1st Article */}
                 <article className="h-full flex flex-col space-y-5" data-aos="fade-up">
                   {/* Image */}
-                  <Link className="block group overflow-hidden" to="/blog-post">
-                    <img
+                  <Link className="block group overflow-hidden" href="/blog-post">
+                    <Image
                       className="w-full aspect-[16/9] md:aspect-[27/17] object-cover group-hover:scale-105 transition duration-700 ease-out"
                       src={PostImage08}
                       width="540"
@@ -366,18 +367,18 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="/blog-post">
                           How to level up your marketing strategy with Tidy Pro
                         </Link>
                       </h3>
                     </header>
                     <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
-                      <Link to="#0">
-                        <img className="rounded-full shrink-0 mr-3" src={AuthorImage07} width="32" height="32" alt="Author 07" />
+                      <Link href="#0">
+                        <Image className="rounded-full shrink-0 mr-3" src={AuthorImage07} width="32" height="32" alt="Author 07" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                           Alice Rossi
                         </Link>
                         <span className="text-gray-300"> · </span>
@@ -390,8 +391,8 @@ function BlogList() {
                 {/* 2nd Article */}
                 <article className="h-full flex flex-col space-y-5" data-aos="fade-up" data-aos-delay="100">
                   {/* Image */}
-                  <Link className="block group overflow-hidden" to="/blog-post">
-                    <img
+                  <Link className="block group overflow-hidden" href="/blog-post">
+                    <Image
                       className="w-full aspect-[16/9] md:aspect-[27/17] object-cover group-hover:scale-105 transition duration-700 ease-out"
                       src={PostImage09}
                       width="540"
@@ -403,18 +404,18 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="/blog-post">
                           Introducing the Tidy mentor Network
                         </Link>
                       </h3>
                     </header>
                     <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
-                      <Link to="#0">
-                        <img className="rounded-full shrink-0 mr-3" src={AuthorImage02} width="32" height="32" alt="Author 02" />
+                      <Link href="#0">
+                        <Image className="rounded-full shrink-0 mr-3" src={AuthorImage02} width="32" height="32" alt="Author 02" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                           Knut Mayer
                         </Link>
                         <span className="text-gray-300"> · </span>
@@ -427,8 +428,8 @@ function BlogList() {
                 {/* 3rd Article */}
                 <article className="h-full flex flex-col space-y-5" data-aos="fade-up" data-aos-delay="200">
                   {/* Image */}
-                  <Link className="block group overflow-hidden" to="/blog-post">
-                    <img
+                  <Link className="block group overflow-hidden" href="/blog-post">
+                    <Image
                       className="w-full aspect-[16/9] md:aspect-[27/17] object-cover group-hover:scale-105 transition duration-700 ease-out"
                       src={PostImage10}
                       width="540"
@@ -440,18 +441,18 @@ function BlogList() {
                   <div className="grow flex flex-col">
                     <header>
                       <h3 className="h4 mb-3">
-                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/blog-post">
+                        <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="/blog-post">
                           Elevating collaboration with Tidy and Google Workspace
                         </Link>
                       </h3>
                     </header>
                     <p className="text-lg text-gray-500 grow">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt.</p>
                     <footer className="flex items-center mt-4">
-                      <Link to="#0">
-                        <img className="rounded-full shrink-0 mr-3" src={AuthorImage05} width="32" height="32" alt="Author 05" />
+                      <Link href="#0">
+                        <Image className="rounded-full shrink-0 mr-3" src={AuthorImage05} width="32" height="32" alt="Author 05" />
                       </Link>
                       <div>
-                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                        <Link className="font-medium text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                           Christina Brill
                         </Link>
                         <span className="text-gray-300"> · </span>

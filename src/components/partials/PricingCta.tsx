@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-daisyui';
 
 function PricingCta() {
   return (
@@ -15,7 +15,7 @@ function PricingCta() {
             </div>
             <div className="h4 text-center lg:text-left mb-4 lg:mb-0">Launched a business making less than $100K in revenue?</div>
             <div className="p-3 rounded bg-gray-50">
-              <Link className="btn-sm text-white bg-blue-600 hover:bg-blue-700 group" to="#0">
+              <Link className="btn-sm text-white bg-blue-600 hover:bg-blue-700 group" href="#0">
                 Contact Us{' '}
                 <span className="tracking-normal text-blue-300 group-hover:translate-x-0.5 transition-transform duration-150 ease-in-out ml-1">
                   -&gt;

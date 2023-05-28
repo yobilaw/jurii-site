@@ -1,9 +1,10 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 
 import FeaturesImage01 from '../images/features-home-3-01.jpg';
 import FeaturesImage02 from '../images/features-home-3-02.jpg';
 import FeaturesImage03 from '../images/features-home-3-03.jpg';
+import { Link } from 'react-daisyui';
+import Image from 'next/image';
 
 function FeaturesHome03() {
   return (
@@ -25,13 +26,13 @@ function FeaturesHome03() {
           <div className="max-w-sm mx-auto md:max-w-none grid gap-12 md:grid-cols-3 md:gap-x-10 md:gap-y-10 items-start">
             {/* 1st article */}
             <article data-aos="fade-up">
-              <Link className="relative block group mt-8 mb-4" to="#0">
+              <Link className="relative block group mt-8 mb-4" href="#0">
                 <div
                   className="absolute inset-0 pointer-events-none border-2 border-gray-500 opacity-20 translate-x-4 -translate-y-4 group-hover:translate-x-0 group-hover:translate-y-0 transition duration-300 ease-out -z-10"
                   aria-hidden="true"
                 ></div>
                 <div className="overflow-hidden">
-                  <img
+                  <Image
                     className="w-full aspect-square object-cover group-hover:scale-105 transition duration-700 ease-out"
                     src={FeaturesImage01}
                     width="342"
@@ -49,7 +50,7 @@ function FeaturesHome03() {
                 </div>
               </Link>
               <h3 className="h4 mb-2">
-                <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="#0">
+                <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="#0">
                   Advanced Features
                 </Link>
               </h3>
@@ -60,13 +61,13 @@ function FeaturesHome03() {
 
             {/* 2nd article */}
             <article data-aos="fade-up" data-aos-delay="100">
-              <Link className="relative block group mt-8 mb-4" to="#0">
+              <Link className="relative block group mt-8 mb-4" href="#0">
                 <div
                   className="absolute inset-0 pointer-events-none border-2 border-gray-500 opacity-20 translate-x-4 -translate-y-4 group-hover:translate-x-0 group-hover:translate-y-0 transition duration-300 ease-out -z-10"
                   aria-hidden="true"
                 ></div>
                 <div className="overflow-hidden">
-                  <img
+                  <Image
                     className="w-full aspect-square object-cover group-hover:scale-105 transition duration-700 ease-out"
                     src={FeaturesImage02}
                     width="342"
@@ -84,7 +85,7 @@ function FeaturesHome03() {
                 </div>
               </Link>
               <h3 className="h4 mb-2">
-                <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="#0">
+                <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="#0">
                   Advanced Features
                 </Link>
               </h3>
@@ -95,13 +96,13 @@ function FeaturesHome03() {
 
             {/* 3rd article */}
             <article data-aos="fade-up" data-aos-delay="200">
-              <Link className="relative block group mt-8 mb-4" to="#0">
+              <Link className="relative block group mt-8 mb-4" href="#0">
                 <div
                   className="absolute inset-0 pointer-events-none border-2 border-gray-500 opacity-20 translate-x-4 -translate-y-4 group-hover:translate-x-0 group-hover:translate-y-0 transition duration-300 ease-out -z-10"
                   aria-hidden="true"
                 ></div>
                 <div className="overflow-hidden">
-                  <img
+                  <Image
                     className="w-full aspect-square object-cover group-hover:scale-105 transition duration-700 ease-out"
                     src={FeaturesImage03}
                     width="342"
@@ -119,7 +120,7 @@ function FeaturesHome03() {
                 </div>
               </Link>
               <h3 className="h4 mb-2">
-                <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="#0">
+                <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="#0">
                   Advanced Features
                 </Link>
               </h3>

@@ -3,6 +3,7 @@ import React from 'react';
 import TeamImage01 from '../images/team-01.jpg';
 import TeamImage02 from '../images/team-02.jpg';
 import TeamImage03 from '../images/team-03.jpg';
+import Image from 'next/image';
 
 function Team() {
   return (
@@ -20,14 +21,14 @@ function Team() {
       <div className="-ml-28 -mr-28 mb-8 md:mb-16">
         <div className="max-w-[1652px] mx-auto flex items-center space-x-2 md:space-x-4">
           <div className="relative w-1/3" data-aos="fade-right">
-            <img className="aspect-[3/2] object-cover" src={TeamImage01} width="540" height="360" alt="Team 01" />
+            <Image className="aspect-[3/2] object-cover" src={TeamImage01} width="540" height="360" alt="Team 01" />
             <div className="absolute inset-0 bg-gradient-to-r from-gray-50" aria-hidden="true"></div>
           </div>
           <div className="relative w-1/3" data-aos="fade">
-            <img className="aspect-[3/2] object-cover" src={TeamImage02} width="540" height="360" alt="Team 02" />
+            <Image className="aspect-[3/2] object-cover" src={TeamImage02} width="540" height="360" alt="Team 02" />
           </div>
           <div className="relative w-1/3" data-aos="fade-left">
-            <img className="aspect-[3/2] object-cover" src={TeamImage03} width="540" height="360" alt="Team 03" />
+            <Image className="aspect-[3/2] object-cover" src={TeamImage03} width="540" height="360" alt="Team 03" />
             <div className="absolute inset-0 bg-gradient-to-l from-gray-50" aria-hidden="true"></div>
           </div>
         </div>

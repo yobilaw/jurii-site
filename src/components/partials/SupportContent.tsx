@@ -1,5 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 
 import AvatarImage01 from '../images/support-avatar-01.jpg';
 import AvatarImage02 from '../images/support-avatar-02.jpg';
@@ -7,6 +6,8 @@ import AvatarImage03 from '../images/support-avatar-03.jpg';
 import AvatarImage04 from '../images/support-avatar-04.jpg';
 import AvatarImage05 from '../images/support-avatar-05.jpg';
 import AvatarImage06 from '../images/support-avatar-06.jpg';
+import { Link } from 'react-daisyui';
+import Image from 'next/image';
 
 function SupportContent() {
   return (
@@ -28,24 +29,24 @@ function SupportContent() {
                 <div className="grow">
                   <header>
                     <h2 className="h4 mb-2">
-                      <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="#0">
+                      <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="#0">
                         Getting Started with Tidy
                       </Link>
                     </h2>
                   </header>
-                  <p className="text-gray-500 mb-4">New to Tidy or feeling a little lost? Start here ;)</p>
+                  <p className="text-gray-500 mb-4">New to Tidy or feeling a little lost? Start here</p>
                   <footer className="flex items-center">
                     <div className="flex shrink-0 -space-x-3 -ml-0.5 mr-3">
-                      <img className="rounded-full border-2 border-white box-content" src={AvatarImage01} width="32" height="32" alt="Avatar 01" />
-                      <img className="rounded-full border-2 border-white box-content" src={AvatarImage02} width="32" height="32" alt="Avatar 02" />
-                      <img className="rounded-full border-2 border-white box-content" src={AvatarImage03} width="32" height="32" alt="Avatar 03" />
+                      <Image className="rounded-full border-2 border-white box-content" src={AvatarImage01} width="32" height="32" alt="Avatar 01" />
+                      <Image className="rounded-full border-2 border-white box-content" src={AvatarImage02} width="32" height="32" alt="Avatar 02" />
+                      <Image className="rounded-full border-2 border-white box-content" src={AvatarImage03} width="32" height="32" alt="Avatar 03" />
                     </div>
                     <div className="grow text-sm font-medium text-gray-600">
-                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                         4 Articles
                       </Link>{' '}
                       written by{' '}
-                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                         Anna L.
                       </Link>
                       , and 2 others
@@ -68,7 +69,7 @@ function SupportContent() {
                 <div className="grow">
                   <header>
                     <h2 className="h4 mb-2">
-                      <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="#0">
+                      <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="#0">
                         Account Access and Billing
                       </Link>
                     </h2>
@@ -76,16 +77,16 @@ function SupportContent() {
                   <p className="text-gray-500 mb-4">Managing your account; upgrading, downgrading and cancellations, payments, etc.</p>
                   <footer className="flex items-center">
                     <div className="flex shrink-0 -space-x-3 -ml-0.5 mr-3">
-                      <img className="rounded-full border-2 border-white box-content" src={AvatarImage01} width="32" height="32" alt="Avatar 01" />
-                      <img className="rounded-full border-2 border-white box-content" src={AvatarImage04} width="32" height="32" alt="Avatar 04" />
-                      <img className="rounded-full border-2 border-white box-content" src={AvatarImage05} width="32" height="32" alt="Avatar 05" />
+                      <Image className="rounded-full border-2 border-white box-content" src={AvatarImage01} width="32" height="32" alt="Avatar 01" />
+                      <Image className="rounded-full border-2 border-white box-content" src={AvatarImage04} width="32" height="32" alt="Avatar 04" />
+                      <Image className="rounded-full border-2 border-white box-content" src={AvatarImage05} width="32" height="32" alt="Avatar 05" />
                     </div>
                     <div className="grow text-sm font-medium text-gray-600">
-                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                         7 Articles
                       </Link>{' '}
                       written by{' '}
-                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                         Anna L.
                       </Link>
                       , and 2 others
@@ -108,7 +109,7 @@ function SupportContent() {
                 <div className="grow">
                   <header>
                     <h2 className="h4 mb-2">
-                      <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="#0">
+                      <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="#0">
                         Best Practices
                       </Link>
                     </h2>
@@ -116,16 +117,16 @@ function SupportContent() {
                   <p className="text-gray-500 mb-4">Practical platform tips and recommendations.</p>
                   <footer className="flex items-center">
                     <div className="flex shrink-0 -space-x-3 -ml-0.5 mr-3">
-                      <img className="rounded-full border-2 border-white box-content" src={AvatarImage06} width="32" height="32" alt="Avatar 06" />
-                      <img className="rounded-full border-2 border-white box-content" src={AvatarImage02} width="32" height="32" alt="Avatar 02" />
-                      <img className="rounded-full border-2 border-white box-content" src={AvatarImage03} width="32" height="32" alt="Avatar 03" />
+                      <Image className="rounded-full border-2 border-white box-content" src={AvatarImage06} width="32" height="32" alt="Avatar 06" />
+                      <Image className="rounded-full border-2 border-white box-content" src={AvatarImage02} width="32" height="32" alt="Avatar 02" />
+                      <Image className="rounded-full border-2 border-white box-content" src={AvatarImage03} width="32" height="32" alt="Avatar 03" />
                     </div>
                     <div className="grow text-sm font-medium text-gray-600">
-                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                         2 Articles
                       </Link>{' '}
                       written by{' '}
-                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                         Kevin P.
                       </Link>
                       , and 2 others
@@ -148,7 +149,7 @@ function SupportContent() {
                 <div className="grow">
                   <header>
                     <h2 className="h4 mb-2">
-                      <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="#0">
+                      <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="#0">
                         API
                       </Link>
                     </h2>
@@ -156,14 +157,14 @@ function SupportContent() {
                   <p className="text-gray-500 mb-4">Find the most commonly asked questions about Tidy's API</p>
                   <footer className="flex items-center">
                     <div className="flex shrink-0 -space-x-3 -ml-0.5 mr-3">
-                      <img className="rounded-full border-2 border-white box-content" src={AvatarImage01} width="32" height="32" alt="Avatar 01" />
+                      <Image className="rounded-full border-2 border-white box-content" src={AvatarImage01} width="32" height="32" alt="Avatar 01" />
                     </div>
                     <div className="grow text-sm font-medium text-gray-600">
-                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                         2 Articles
                       </Link>{' '}
                       written by{' '}
-                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                         Anna L.
                       </Link>
                     </div>
@@ -185,7 +186,7 @@ function SupportContent() {
                 <div className="grow">
                   <header>
                     <h2 className="h4 mb-2">
-                      <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="#0">
+                      <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="#0">
                         Other Tools
                       </Link>
                     </h2>
@@ -193,16 +194,16 @@ function SupportContent() {
                   <p className="text-gray-500 mb-4">Tutorials, FAQs and best practices with tools like Tidy Pro, Tidy Tracker, and more.</p>
                   <footer className="flex items-center">
                     <div className="flex shrink-0 -space-x-3 -ml-0.5 mr-3">
-                      <img className="rounded-full border-2 border-white box-content" src={AvatarImage01} width="32" height="32" alt="Avatar 01" />
-                      <img className="rounded-full border-2 border-white box-content" src={AvatarImage04} width="32" height="32" alt="Avatar 04" />
-                      <img className="rounded-full border-2 border-white box-content" src={AvatarImage05} width="32" height="32" alt="Avatar 05" />
+                      <Image className="rounded-full border-2 border-white box-content" src={AvatarImage01} width="32" height="32" alt="Avatar 01" />
+                      <Image className="rounded-full border-2 border-white box-content" src={AvatarImage04} width="32" height="32" alt="Avatar 04" />
+                      <Image className="rounded-full border-2 border-white box-content" src={AvatarImage05} width="32" height="32" alt="Avatar 05" />
                     </div>
                     <div className="grow text-sm font-medium text-gray-600">
-                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                         5 Articles
                       </Link>{' '}
                       written by{' '}
-                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                      <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                         Anna L.
                       </Link>
                       , and 2 others

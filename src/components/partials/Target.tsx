@@ -1,6 +1,7 @@
 import React from 'react';
 
 import TargetImage from '../images/target.png';
+import Image from 'next/image';
 
 function Target() {
   return (
@@ -59,7 +60,7 @@ function Target() {
 
             {/* Image */}
             <div className="md:w-5/12 lg:w-1/2" data-aos="fade-left">
-              <img className="mx-auto md:max-w-none" src={TargetImage} width="540" height="540" alt="Target" />
+              <Image className="mx-auto md:max-w-none" src={TargetImage} width="540" height="540" alt="Target" />
             </div>
           </div>
         </div>

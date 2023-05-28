@@ -1,7 +1,8 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 
 import PageHero from '../images/wof-single-hero.jpg';
+import Image from 'next/image';
+import { Link } from 'react-daisyui';
 
 function WofSingleHero() {
   return (
@@ -9,7 +10,7 @@ function WofSingleHero() {
       {/* Dark background */}
       <div className="absolute inset-0 bg-gray-900 pointer-events-none -z-10" aria-hidden="true">
         <div className="w-full h-full" data-aos="fade">
-          <img className="opacity-10 w-full h-full object-cover" src={PageHero} width="1440" height="497" alt="Hero" />
+          <Image className="opacity-10 w-full h-full object-cover" src={PageHero} width="1440" height="497" alt="Hero" />
         </div>
       </div>
 
@@ -20,7 +21,7 @@ function WofSingleHero() {
             <div className="text-center">
               <Link
                 className="inline-flex font-semibold text-blue-600 hover:text-blue-500 transition duration-150 ease-in-out group mb-2"
-                to="/wall-of-love"
+                href="/wall-of-love"
                 data-aos="fade-down"
               >
                 <span className="tracking-normal text-blue-600 group-hover:-translate-x-0.5 transition-transform duration-150 ease-in-out mr-1">

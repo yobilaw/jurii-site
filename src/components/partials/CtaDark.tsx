@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-daisyui';
 
 function CtaDark() {
   return (
@@ -22,7 +22,7 @@ function CtaDark() {
                 nulla at volutpat diam ut venenatis.
               </p>
               <div>
-                <Link className="btn text-white bg-blue-600 hover:bg-blue-700 group" to="/request-demo">
+                <Link className="btn text-white bg-blue-600 hover:bg-blue-700 group" href="/request-demo">
                   Request Demo{' '}
                   <span className="tracking-normal text-blue-300 group-hover:translate-x-0.5 transition-transform duration-150 ease-in-out ml-1">
                     -&gt;

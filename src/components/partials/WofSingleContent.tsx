@@ -1,6 +1,7 @@
 import React from 'react';
 
 import SingleImage from '../images/wof-single.jpg';
+import Image from 'next/image';
 
 function WofSingleContent() {
   return (
@@ -67,7 +68,7 @@ function WofSingleContent() {
                 et, nibh nisl condimentum id venenatis a condimentum vitae sapien
               </p>
               <figure className="mb-8">
-                <img className="w-full" src={SingleImage} width="768" height="432" alt="Wall of Love single" />
+                <Image className="w-full" src={SingleImage} width="768" height="432" alt="Wall of Love single" />
               </figure>
               <h3 className="flex h4 text-gray-800 mb-4 lg:-ml-10">
                 <div className="mr-5 mt-2">

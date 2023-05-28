@@ -1,5 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 
 import CustomerAvatar01 from '../images/customer-avatar-01.jpg';
 import CustomerAvatar02 from '../images/customer-avatar-02.jpg';
@@ -7,6 +6,8 @@ import CustomerAvatar03 from '../images/customer-avatar-03.jpg';
 import Customers01 from '../images/customers-01.jpg';
 import Customers02 from '../images/customers-02.jpg';
 import Customers03 from '../images/customers-03.jpg';
+import { Link } from 'react-daisyui';
+import Image from 'next/image';
 
 function Customers() {
   return (
@@ -23,7 +24,7 @@ function Customers() {
               {/* Content */}
               <div className="md:min-w-[30rem]" data-aos="fade-left">
                 <h2 className="h3 md:text-4xl mb-4">
-                  <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/wall-of-love-single">
+                  <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="/wall-of-love-single">
                     Black Inc.
                   </Link>
                 </h2>
@@ -41,11 +42,11 @@ function Customers() {
                   </blockquote>
                 </div>
                 <div className="flex items-center mt-4">
-                  <Link to="#0">
-                    <img className="rounded-full shrink-0 mr-3" src={CustomerAvatar01} width="32" height="32" alt="Customer Avatar 01" />
+                  <Link href="#0">
+                    <Image className="rounded-full shrink-0 mr-3" src={CustomerAvatar01} width="32" height="32" alt="Customer Avatar 01" />
                   </Link>
                   <div className="font-medium">
-                    <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                    <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                       Christine Duck
                     </Link>
                     <span className="text-gray-300"> · </span>
@@ -61,7 +62,7 @@ function Customers() {
                     className="absolute inset-0 pointer-events-none border-2 border-gray-200 -translate-x-4 -translate-y-4 -z-10"
                     aria-hidden="true"
                   ></div>
-                  <img className="mx-auto md:max-w-none" src={Customers01} width="540" height="405" alt="Customer 01" />
+                  <Image className="mx-auto md:max-w-none" src={Customers01} width="540" height="405" alt="Customer 01" />
                 </div>
                 <button className="absolute group">
                   <svg className="w-16 h-16 fill-current sm:w-20 sm:h-20 group" viewBox="0 0 88 88" xmlns="http://www.w3.org/2000/svg">
@@ -80,7 +81,7 @@ function Customers() {
               {/* Content */}
               <div className="md:min-w-[30rem]" data-aos="fade-left">
                 <h2 className="h3 md:text-4xl mb-4">
-                  <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/wall-of-love-single">
+                  <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="/wall-of-love-single">
                     Leon Fibre S.r.l.
                   </Link>
                 </h2>
@@ -98,11 +99,11 @@ function Customers() {
                   </blockquote>
                 </div>
                 <div className="flex items-center mt-4">
-                  <Link to="#0">
-                    <img className="rounded-full shrink-0 mr-3" src={CustomerAvatar02} width="32" height="32" alt="Customer Avatar 02" />
+                  <Link href="#0">
+                    <Image className="rounded-full shrink-0 mr-3" src={CustomerAvatar02} width="32" height="32" alt="Customer Avatar 02" />
                   </Link>
                   <div className="font-medium">
-                    <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                    <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                       Marco Tancredi
                     </Link>
                     <span className="text-gray-300"> · </span>
@@ -118,7 +119,7 @@ function Customers() {
                     className="absolute inset-0 pointer-events-none border-2 border-gray-200 translate-x-4 -translate-y-4 -z-10"
                     aria-hidden="true"
                   ></div>
-                  <img className="mx-auto md:max-w-none" src={Customers02} width="540" height="405" alt="Customer 02" />
+                  <Image className="mx-auto md:max-w-none" src={Customers02} width="540" height="405" alt="Customer 02" />
                 </div>
                 <button className="absolute group">
                   <svg className="w-16 h-16 fill-current sm:w-20 sm:h-20 group" viewBox="0 0 88 88" xmlns="http://www.w3.org/2000/svg">
@@ -137,7 +138,7 @@ function Customers() {
               {/* Content */}
               <div className="md:min-w-[30rem]" data-aos="fade-left">
                 <h2 className="h3 md:text-4xl mb-4">
-                  <Link className="text-gray-800 hover:underline hover:decoration-blue-100" to="/wall-of-love-single">
+                  <Link className="text-gray-800 hover:underline hover:decoration-blue-100" href="/wall-of-love-single">
                     CD International
                   </Link>
                 </h2>
@@ -155,11 +156,11 @@ function Customers() {
                   </blockquote>
                 </div>
                 <div className="flex items-center mt-4">
-                  <Link to="#0">
-                    <img className="rounded-full shrink-0 mr-3" src={CustomerAvatar03} width="32" height="32" alt="Customer Avatar 03" />
+                  <Link href="#0">
+                    <Image className="rounded-full shrink-0 mr-3" src={CustomerAvatar03} width="32" height="32" alt="Customer Avatar 03" />
                   </Link>
                   <div className="font-medium">
-                    <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                    <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                       Štefan Štefančík
                     </Link>
                     <span className="text-gray-300"> · </span>
@@ -175,7 +176,7 @@ function Customers() {
                     className="absolute inset-0 pointer-events-none border-2 border-gray-200 -translate-x-4 -translate-y-4 -z-10"
                     aria-hidden="true"
                   ></div>
-                  <img className="mx-auto md:max-w-none" src={Customers03} width="540" height="405" alt="Customer 03" />
+                  <Image className="mx-auto md:max-w-none" src={Customers03} width="540" height="405" alt="Customer 03" />
                 </div>
                 <button className="absolute group">
                   <svg className="w-16 h-16 fill-current sm:w-20 sm:h-20 group" viewBox="0 0 88 88" xmlns="http://www.w3.org/2000/svg">

@@ -10,7 +10,7 @@ import GlobalMarketImage from '../../../assets/images/stock/istockphoto-13866724
 
 import ComfortOfficeImage from '../../../assets/images/stock/istockphoto-939031194-540px.jpg';
 import SupportImage from '../../../assets/images/stock/istockphoto-1067351778-540px.jpg';
-import SecurePaymentsImage from '../../../assets/images/stock/istockphoto-1353222468-540px.jpg';
+import SecurePaymentsImage from '../../../assets/images/stock/istockphoto-1391883596-540px.jpg';
 import OpenMarketImage from '../../../assets/images/stock/istockphoto-1191330443-540px.jpg';
 
 import Image from 'next/image';

@@ -1,5 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 
 import TestimonialImage01 from '../images/testimonial-01.jpg';
 import TestimonialImage02 from '../images/testimonial-02.jpg';
@@ -7,6 +6,8 @@ import TestimonialImage03 from '../images/testimonial-03.jpg';
 import TestimonialImage04 from '../images/testimonial-04.jpg';
 import TestimonialImage05 from '../images/testimonial-05.jpg';
 import TestimonialImage06 from '../images/testimonial-06.jpg';
+import Image from 'next/image';
+import { Link } from 'react-daisyui';
 
 function Testimonials() {
   return (
@@ -27,7 +28,7 @@ function Testimonials() {
               <header>
                 <div className="flex items-center mb-4">
                   <div className="relative mr-5">
-                    <img className="rounded-full shrink-0" src={TestimonialImage01} width="48" height="48" alt="Testimonial 01" />
+                    <Image className="rounded-full shrink-0" src={TestimonialImage01} width="48" height="48" alt="Testimonial 01" />
                     <div className="absolute top-0 right-0 -mr-2" aria-hidden="true">
                       <svg className="fill-blue-600" width="20" height="16" viewBox="0 0 20 16">
                         <path d="M2.76 16c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.613-2.272-1.748-2.272s-2.27.726-3.283 1.64C3.16 6.439 5.613 3.346 9.571.885L9.233 0C3.466 2.903 0 7.732 0 12.213 0 14.517.828 16 2.76 16Zm10.43 0c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.614-2.272-1.749-2.272-1.135 0-2.27.726-3.282 1.64.276-2.934 2.73-6.027 6.687-8.488L19.663 0c-5.767 2.903-9.234 7.732-9.234 12.213 0 2.304.829 3.787 2.761 3.787Z" />
@@ -48,7 +49,7 @@ function Testimonials() {
                 <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                   Patrick Hills
                 </Link>
                 <span className="text-gray-300"> · </span>
@@ -65,7 +66,7 @@ function Testimonials() {
               <header>
                 <div className="flex items-center mb-4">
                   <div className="relative mr-5">
-                    <img className="rounded-full shrink-0" src={TestimonialImage02} width="48" height="48" alt="Testimonial 02" />
+                    <Image className="rounded-full shrink-0" src={TestimonialImage02} width="48" height="48" alt="Testimonial 02" />
                     <div className="absolute top-0 right-0 -mr-2" aria-hidden="true">
                       <svg className="fill-blue-600" width="20" height="16" viewBox="0 0 20 16">
                         <path d="M2.76 16c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.613-2.272-1.748-2.272s-2.27.726-3.283 1.64C3.16 6.439 5.613 3.346 9.571.885L9.233 0C3.466 2.903 0 7.732 0 12.213 0 14.517.828 16 2.76 16Zm10.43 0c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.614-2.272-1.749-2.272-1.135 0-2.27.726-3.282 1.64.276-2.934 2.73-6.027 6.687-8.488L19.663 0c-5.767 2.903-9.234 7.732-9.234 12.213 0 2.304.829 3.787 2.761 3.787Z" />
@@ -86,7 +87,7 @@ function Testimonials() {
                 <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                   Jeff Wong
                 </Link>
                 <span className="text-gray-300"> · </span>
@@ -103,7 +104,7 @@ function Testimonials() {
               <header>
                 <div className="flex items-center mb-4">
                   <div className="relative mr-5">
-                    <img className="rounded-full shrink-0" src={TestimonialImage03} width="48" height="48" alt="Testimonial 03" />
+                    <Image className="rounded-full shrink-0" src={TestimonialImage03} width="48" height="48" alt="Testimonial 03" />
                     <div className="absolute top-0 right-0 -mr-2" aria-hidden="true">
                       <svg className="fill-blue-600" width="20" height="16" viewBox="0 0 20 16">
                         <path d="M2.76 16c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.613-2.272-1.748-2.272s-2.27.726-3.283 1.64C3.16 6.439 5.613 3.346 9.571.885L9.233 0C3.466 2.903 0 7.732 0 12.213 0 14.517.828 16 2.76 16Zm10.43 0c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.614-2.272-1.749-2.272-1.135 0-2.27.726-3.282 1.64.276-2.934 2.73-6.027 6.687-8.488L19.663 0c-5.767 2.903-9.234 7.732-9.234 12.213 0 2.304.829 3.787 2.761 3.787Z" />
@@ -124,7 +125,7 @@ function Testimonials() {
                 <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                   Amy Tolinski
                 </Link>
                 <span className="text-gray-300"> · </span>
@@ -141,7 +142,7 @@ function Testimonials() {
               <header>
                 <div className="flex items-center mb-4">
                   <div className="relative mr-5">
-                    <img className="rounded-full shrink-0" src={TestimonialImage04} width="48" height="48" alt="Testimonial 04" />
+                    <Image className="rounded-full shrink-0" src={TestimonialImage04} width="48" height="48" alt="Testimonial 04" />
                     <div className="absolute top-0 right-0 -mr-2" aria-hidden="true">
                       <svg className="fill-blue-600" width="20" height="16" viewBox="0 0 20 16">
                         <path d="M2.76 16c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.613-2.272-1.748-2.272s-2.27.726-3.283 1.64C3.16 6.439 5.613 3.346 9.571.885L9.233 0C3.466 2.903 0 7.732 0 12.213 0 14.517.828 16 2.76 16Zm10.43 0c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.614-2.272-1.749-2.272-1.135 0-2.27.726-3.282 1.64.276-2.934 2.73-6.027 6.687-8.488L19.663 0c-5.767 2.903-9.234 7.732-9.234 12.213 0 2.304.829 3.787 2.761 3.787Z" />
@@ -162,7 +163,7 @@ function Testimonials() {
                 <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                   Chris Mallard
                 </Link>
                 <span className="text-gray-300"> · </span>
@@ -179,7 +180,7 @@ function Testimonials() {
               <header>
                 <div className="flex items-center mb-4">
                   <div className="relative mr-5">
-                    <img className="rounded-full shrink-0" src={TestimonialImage05} width="48" height="48" alt="Testimonial 05" />
+                    <Image className="rounded-full shrink-0" src={TestimonialImage05} width="48" height="48" alt="Testimonial 05" />
                     <div className="absolute top-0 right-0 -mr-2" aria-hidden="true">
                       <svg className="fill-blue-600" width="20" height="16" viewBox="0 0 20 16">
                         <path d="M2.76 16c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.613-2.272-1.748-2.272s-2.27.726-3.283 1.64C3.16 6.439 5.613 3.346 9.571.885L9.233 0C3.466 2.903 0 7.732 0 12.213 0 14.517.828 16 2.76 16Zm10.43 0c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.614-2.272-1.749-2.272-1.135 0-2.27.726-3.282 1.64.276-2.934 2.73-6.027 6.687-8.488L19.663 0c-5.767 2.903-9.234 7.732-9.234 12.213 0 2.304.829 3.787 2.761 3.787Z" />
@@ -200,7 +201,7 @@ function Testimonials() {
                 <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                   Cathie Wood
                 </Link>
                 <span className="text-gray-300"> · </span>
@@ -217,7 +218,7 @@ function Testimonials() {
               <header>
                 <div className="flex items-center mb-4">
                   <div className="relative mr-5">
-                    <img className="rounded-full shrink-0" src={TestimonialImage06} width="48" height="48" alt="Testimonial 06" />
+                    <Image className="rounded-full shrink-0" src={TestimonialImage06} width="48" height="48" alt="Testimonial 06" />
                     <div className="absolute top-0 right-0 -mr-2" aria-hidden="true">
                       <svg className="fill-blue-600" width="20" height="16" viewBox="0 0 20 16">
                         <path d="M2.76 16c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.613-2.272-1.748-2.272s-2.27.726-3.283 1.64C3.16 6.439 5.613 3.346 9.571.885L9.233 0C3.466 2.903 0 7.732 0 12.213 0 14.517.828 16 2.76 16Zm10.43 0c2.577 0 5.154-3.219 5.154-5.996 0-1.357-.614-2.272-1.749-2.272-1.135 0-2.27.726-3.282 1.64.276-2.934 2.73-6.027 6.687-8.488L19.663 0c-5.767 2.903-9.234 7.732-9.234 12.213 0 2.304.829 3.787 2.761 3.787Z" />
@@ -238,7 +239,7 @@ function Testimonials() {
                 <p className="text-gray-500 italic">Tidy has been the system to drive change in collaboration on content for our organisation.</p>
               </div>
               <footer className="text-sm font-medium">
-                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" to="#0">
+                <Link className="text-gray-800 hover:text-blue-600 transition duration-150 ease-in-out" href="#0">
                   Mary Duncan
                 </Link>
                 <span className="text-gray-300"> · </span>

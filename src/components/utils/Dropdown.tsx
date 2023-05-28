@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import PropTypes from 'prop-types';
 import Transition from '../utils/Transition';
 
-function Dropdown({ children, title }) {
+function Dropdown({ children, title }: any) {
   const [dropdownOpen, setDropdownOpen] = useState(false);
 
   return (

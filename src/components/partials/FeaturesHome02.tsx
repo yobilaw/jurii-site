@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import Transition from '../utils/Transition';
 
 import FeaturesImage from '../images/features-home-02.png';
+import Image from 'next/image';
 
 function FeaturesHome02() {
   const [tab, setTab] = useState(1);
@@ -9,9 +10,9 @@ function FeaturesHome02() {
   const tabs = useRef(null);
 
   const heightFix = () => {
-    if (tabs.current.children[tab - 1]) {
-      tabs.current.style.height = tabs.current.children[tab - 1].offsetHeight + 'px';
-    }
+    // if (tabs.current.children[tab - 1]) {
+    //   tabs.current.style.height = tabs.current.children[tab - 1].offsetHeight + 'px';
+    // }
   };
 
   useEffect(() => {
@@ -46,7 +47,7 @@ function FeaturesHome02() {
                   leaveEnd="opacity-0 -translate-y-16"
                 >
                   <div className="relative inline-flex flex-col">
-                    <img className="md:max-w-none mx-auto rounded" src={FeaturesImage} width="540" height="620" alt="Features home 2 01" />
+                    <Image className="md:max-w-none mx-auto rounded" src={FeaturesImage} width="540" height="620" alt="Features home 2 01" />
                   </div>
                 </Transition>
                 {/* Item 2 */}
@@ -62,7 +63,7 @@ function FeaturesHome02() {
                   leaveEnd="opacity-0 -translate-y-16"
                 >
                   <div className="relative inline-flex flex-col">
-                    <img className="md:max-w-none mx-auto rounded" src={FeaturesImage} width="540" height="620" alt="Features home 2 02" />
+                    <Image className="md:max-w-none mx-auto rounded" src={FeaturesImage} width="540" height="620" alt="Features home 2 02" />
                   </div>
                 </Transition>
                 {/* Item 3 */}
@@ -78,7 +79,7 @@ function FeaturesHome02() {
                   leaveEnd="opacity-0 -translate-y-16"
                 >
                   <div className="relative inline-flex flex-col">
-                    <img className="md:max-w-none mx-auto rounded" src={FeaturesImage} width="540" height="620" alt="Features home 2 03" />
+                    <Image className="md:max-w-none mx-auto rounded" src={FeaturesImage} width="540" height="620" alt="Features home 2 03" />
                   </div>
                 </Transition>
               </div>

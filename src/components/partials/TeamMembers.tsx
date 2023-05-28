@@ -8,6 +8,7 @@ import TeamMemberImage05 from '../images/team-member-05.jpg';
 import TeamMemberImage06 from '../images/team-member-06.jpg';
 import TeamMemberImage07 from '../images/team-member-07.jpg';
 import TeamMemberImage08 from '../images/team-member-08.jpg';
+import Image from 'next/image';
 
 function TeamMembers() {
   return (
@@ -27,7 +28,7 @@ function TeamMembers() {
             {/* 1st member */}
             <div className="text-center" data-aos="fade-up" data-aos-anchor="[data-aos-id-team]">
               <div className="inline-flex mb-4">
-                <img className="rounded-full" src={TeamMemberImage01} width="120" height="120" alt="Member 01" />
+                <Image className="rounded-full" src={TeamMemberImage01} width="120" height="120" alt="Member 01" />
               </div>
               <h4 className="h4 text-gray-800 mb-2">Mark Lamprecht</h4>
               <div className="font-medium text-blue-600">CEO &amp; Co-founder</div>
@@ -36,7 +37,7 @@ function TeamMembers() {
             {/* 2nd member */}
             <div className="text-center" data-aos="fade-up" data-aos-anchor="[data-aos-id-team]" data-aos-delay={100}>
               <div className="inline-flex mb-4">
-                <img className="rounded-full" src={TeamMemberImage02} width="120" height="120" alt="Member 02" />
+                <Image className="rounded-full" src={TeamMemberImage02} width="120" height="120" alt="Member 02" />
               </div>
               <h4 className="h4 text-gray-800 mb-2">Elisa Nguyen</h4>
               <div className="font-medium text-blue-600">Co-Founder, Lead Engineer</div>
@@ -45,7 +46,7 @@ function TeamMembers() {
             {/* 3rd member */}
             <div className="text-center" data-aos="fade-up" data-aos-anchor="[data-aos-id-team]" data-aos-delay={200}>
               <div className="inline-flex mb-4">
-                <img className="rounded-full" src={TeamMemberImage03} width="120" height="120" alt="Member 03" />
+                <Image className="rounded-full" src={TeamMemberImage03} width="120" height="120" alt="Member 03" />
               </div>
               <h4 className="h4 text-gray-800 mb-2">Travis Stephens</h4>
               <div className="font-medium text-blue-600">Senior Software Engineer</div>
@@ -54,7 +55,7 @@ function TeamMembers() {
             {/* 4th member */}
             <div className="text-center" data-aos="fade-up" data-aos-anchor="[data-aos-id-team]" data-aos-delay={300}>
               <div className="inline-flex mb-4">
-                <img className="rounded-full" src={TeamMemberImage04} width="120" height="120" alt="Member 04" />
+                <Image className="rounded-full" src={TeamMemberImage04} width="120" height="120" alt="Member 04" />
               </div>
               <h4 className="h4 text-gray-800 mb-2">Cameron Mckay</h4>
               <div className="font-medium text-blue-600">Senior UX/UI Designer</div>
@@ -63,7 +64,7 @@ function TeamMembers() {
             {/* 5th member */}
             <div className="text-center" data-aos="fade-up" data-aos-anchor="[data-aos-id-team]" data-aos-delay={400}>
               <div className="inline-flex mb-4">
-                <img className="rounded-full" src={TeamMemberImage05} width="120" height="120" alt="Member 05" />
+                <Image className="rounded-full" src={TeamMemberImage05} width="120" height="120" alt="Member 05" />
               </div>
               <h4 className="h4 text-gray-800 mb-2">Patricia Curnock</h4>
               <div className="font-medium text-blue-600">Software Engineer</div>
@@ -72,7 +73,7 @@ function TeamMembers() {
             {/* 6th member */}
             <div className="text-center" data-aos="fade-up" data-aos-anchor="[data-aos-id-team]" data-aos-delay={500}>
               <div className="inline-flex mb-4">
-                <img className="rounded-full" src={TeamMemberImage06} width="120" height="120" alt="Member 06" />
+                <Image className="rounded-full" src={TeamMemberImage06} width="120" height="120" alt="Member 06" />
               </div>
               <h4 className="h4 text-gray-800 mb-2">Amanda Danish</h4>
               <div className="font-medium text-blue-600">Business Development</div>
@@ -81,7 +82,7 @@ function TeamMembers() {
             {/* 7th member */}
             <div className="text-center" data-aos="fade-up" data-aos-anchor="[data-aos-id-team]" data-aos-delay={600}>
               <div className="inline-flex mb-4">
-                <img className="rounded-full" src={TeamMemberImage07} width="120" height="120" alt="Member 07" />
+                <Image className="rounded-full" src={TeamMemberImage07} width="120" height="120" alt="Member 07" />
               </div>
               <h4 className="h4 text-gray-800 mb-2">Zoltan Jackson</h4>
               <div className="font-medium text-blue-600">Marketing Manager</div>
@@ -90,7 +91,7 @@ function TeamMembers() {
             {/* 8th member */}
             <div className="text-center" data-aos="fade-up" data-aos-anchor="[data-aos-id-team]" data-aos-delay={700}>
               <div className="inline-flex mb-4">
-                <img className="rounded-full" src={TeamMemberImage08} width="120" height="120" alt="Member 08" />
+                <Image className="rounded-full" src={TeamMemberImage08} width="120" height="120" alt="Member 08" />
               </div>
               <h4 className="h4 text-gray-800 mb-2">Sara Tolinski</h4>
               <div className="font-medium text-blue-600">Community Manager</div>
