@@ -8,15 +8,25 @@ import AboutHero from '@/components/partials/AboutHero';
 import AboutStats02 from '@/components/partials/about/AboutStats02';
 import AboutContent from '@/components/partials/AboutContent';
 import AboutCta from '@/components/partials/about/AboutCta';
+import SeoGenerator from '@/components/utils/SeoGenerator';
+import AboutSeoImage from '../assets/images/stock/istockphoto-1363105030.jpg';
+import { useRouter } from 'next/router';
 
 export default function Home() {
+  const router = useRouter();
   return (
     <>
       <Head>
-        <title>Jurii: about</title>
+        <title>Jurii: About</title>
         <meta name="description" content="Jurii" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/favicon.ico" />
+        <SeoGenerator
+          title="Jurii: Connect, Choose & Collaborate"
+          description="Embrace the future: a faster, smarter way to connect with the right lawyers. Join Our Global Legal Network and Start Building Stronger Relationships Today"
+          url={router.pathname}
+          imageUrl={AboutSeoImage.src}
+        />
       </Head>
       <AboutHero />
       <AboutStats02 />
