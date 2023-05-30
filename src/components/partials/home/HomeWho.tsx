@@ -28,7 +28,7 @@ const HomeWho = () => {
           </div>
           {/* Items */}
           <div
-            className="relative max-w-sm mx-auto grid gap-16 md:grid-cols-2 lg:grid-cols-3 lg:gap-y-20 items-start md:max-w-2xl lg:max-w-none pb-12"
+            className="relative max-w-sm mx-auto grid gap-16 grid-cols-2 lg:grid-cols-3 lg:gap-y-20 items-start md:max-w-2xl lg:max-w-none pb-12"
             data-aos-id-blocks
           >
             {/* 1st item */}
@@ -37,7 +37,7 @@ const HomeWho = () => {
                 <FontAwesomeIcon icon={faCircle} className="text-secondary drop-shadow-md" transform="grow-3" />
                 <FontAwesomeIcon icon={faPlaneUp} transform="shrink-8" inverse />
               </span>
-              <h3 className="h4 mb-2">Aviation Law</h3>
+              <h3 className="h5 md:h4 mb-2 text-center">Aviation Law</h3>
               {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
@@ -49,7 +49,7 @@ const HomeWho = () => {
                 <FontAwesomeIcon icon={faCircle} className="text-secondary drop-shadow-md" transform="grow-3" />
                 <FontAwesomeIcon icon={faMoneyBill} transform="shrink-8" inverse />
               </span>
-              <h3 className="h4 mb-2">Bankruptcy Law</h3>
+              <h3 className="h5 md:h4 mb-2 text-center">Bankruptcy Law</h3>
               {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
@@ -61,7 +61,7 @@ const HomeWho = () => {
                 <FontAwesomeIcon icon={faCircle} className="text-secondary drop-shadow-md" transform="grow-3" />
                 <FontAwesomeIcon icon={faBriefcase} transform="shrink-8" inverse />
               </span>
-              <h3 className="h4 mb-2">Business Law</h3>
+              <h3 className="h5 md:h4 mb-2 text-center">Business Law</h3>
               {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
@@ -73,7 +73,7 @@ const HomeWho = () => {
                 <FontAwesomeIcon icon={faCircle} className="text-secondary drop-shadow-md" transform="grow-3" />
                 <FontAwesomeIcon icon={faTowerBroadcast} transform="shrink-8" inverse />
               </span>
-              <h3 className="h4 mb-2">Communications Law</h3>
+              <h3 className="h5 md:h4 mb-2 text-center">Communications Law</h3>
               {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
@@ -85,7 +85,7 @@ const HomeWho = () => {
                 <FontAwesomeIcon icon={faCircle} className="text-secondary drop-shadow-md" transform="grow-3" />
                 <FontAwesomeIcon icon={faFileContract} transform="shrink-8" inverse />
               </span>
-              <h3 className="h4 mb-2">Contract Law</h3>
+              <h3 className="h5 md:h4 mb-2 text-center">Contract Law</h3>
               {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
@@ -97,7 +97,7 @@ const HomeWho = () => {
                 <FontAwesomeIcon icon={faCircle} className="text-secondary drop-shadow-md" transform="grow-3" />
                 <FontAwesomeIcon icon={faBuilding} transform="shrink-8" inverse />
               </span>
-              <h3 className="h4 mb-2">Corporate Law</h3>
+              <h3 className="h5 md:h4 mb-2 text-center">Corporate Law</h3>
               {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
@@ -109,7 +109,7 @@ const HomeWho = () => {
                 <FontAwesomeIcon icon={faCircle} className="text-secondary drop-shadow-md" transform="grow-3" />
                 <FontAwesomeIcon icon={faBolt} transform="shrink-8" inverse />
               </span>
-              <h3 className="h4 mb-2">Energy Law</h3>
+              <h3 className="h5 md:h4 mb-2 text-center">Energy Law</h3>
               {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
@@ -121,7 +121,7 @@ const HomeWho = () => {
                 <FontAwesomeIcon icon={faCircle} className="text-secondary drop-shadow-md" transform="grow-3" />
                 <FontAwesomeIcon icon={faPhotoFilm} transform="shrink-8" inverse />
               </span>
-              <h3 className="h4 mb-2">Entertainment Law</h3>
+              <h3 className="h5 md:h4 mb-2 text-center">Entertainment Law</h3>
               {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
@@ -133,7 +133,7 @@ const HomeWho = () => {
                 <FontAwesomeIcon icon={faCircle} className="text-secondary drop-shadow-md" transform="grow-3" />
                 <FontAwesomeIcon icon={faGlobe} transform="shrink-8" inverse />
               </span>
-              <h3 className="h4 mb-2">International Law</h3>
+              <h3 className="h5 md:h4 mb-2 text-center">International Law</h3>
               {/* <p className="text-lg text-gray-500">
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p> */}
@@ -144,8 +144,8 @@ const HomeWho = () => {
               With so many areas and so many law firms in so many countries, our advanced search system makes it eaiser and faster than before. Begin
               your journey and find the right law firm for you.
             </p>
-            <div>
-              <button className="btn btn-primary">Join now</button>
+            <div className="w-full md:w-auto">
+              <button className="btn btn-primary w-full md:w-auto">Join now</button>
             </div>
           </div>
         </div>

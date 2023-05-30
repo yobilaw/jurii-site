@@ -145,12 +145,18 @@ const Header = () => {
                                     </ul>
                                 </li>*/}
                 <li>
-                  <Link href="/signin" className="flex font-medium w-full text-accent hover:text-primary py-3 justify-center">
+                  <Link
+                    href="/signin"
+                    className="btn btn-secondary btn-outline w-full inline-flex items-center justify-center transition duration-150 ease-in-out my-3"
+                  >
                     Sign in
                   </Link>
                 </li>
                 <li>
-                  <Link href="/signup" className="btn btn-primary w-full inline-flex items-center justify-center transition duration-150 ease-in-out">
+                  <Link
+                    href="/signup"
+                    className="btn btn-primary w-full inline-flex items-center justify-center transition duration-150 ease-in-out mb-3"
+                  >
                     Sign up
                   </Link>
                 </li>
