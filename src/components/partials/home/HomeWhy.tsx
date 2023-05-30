@@ -1,8 +1,6 @@
 import React, { useState, useRef, useEffect, RefObject } from 'react';
 import Transition from '../../utils/Transition';
 
-import FeaturesImage from '../../../assets/images/features-home-02.png';
-
 import ShakingHandsImage from '../../../assets/images/stock/istockphoto-530281633-540px.jpg';
 import ConflictResolveImage from '../../../assets/images/stock/istockphoto-1146054540-540px.jpg';
 import SmartContractsImage from '../../../assets/images/stock/istockphoto-1353222468-540px.jpg';
@@ -210,10 +208,10 @@ const HomeWhy = () => {
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         {/* Section header */}
         <div className="mb-10 text-center md:text-left">
-          <h3 className="h3 mb-4">For Law Firms</h3>
+          <h3 className="h3 mb-4">For law firms</h3>
           <p className="text-xl text-gray-500">
-            If your not a huge Legal500 Law Firm chances are your probably invisible to the rest of the world. Make that a thing of the past and join
-            now to expand your reach to a new global market.
+            If you are not a huge legal500 law firm chances are your probably invisible to the rest of the world. make that a thing of the past and
+            join now to expand your reach to a new global market.
           </p>
         </div>
 

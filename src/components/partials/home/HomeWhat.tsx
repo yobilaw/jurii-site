@@ -9,9 +9,9 @@ const HomeWhat = () => {
           <div className="mx-auto text-center pb-12">
             <h2 className="h2 mb-4">What is Jurii ?</h2>
             <p className="text-xl text-gray-500">
-              Jurii is a global legal collaboration platform that bridges the jurisdiction issue by allowing Law Firms to service their client
-              globally by finding and working with other Law Firms globally. We also allow companies to find Law Firms and work with them directly.
-              Jurii is built on transparency, security and trust without this there are no bridges to cross. Begin your journey and register now.
+              Jurii is a global legal collaboration platform that bridges the jurisdiction issue by allowing law firms to service their client
+              globally by finding and working with other law firms globally. we also allow companies to find law firms and work with them directly.
+              Jurii is built on transparency, security and trust without this there are no bridges to cross. begin your journey and register now.
             </p>
           </div>
 
@@ -21,7 +21,7 @@ const HomeWhat = () => {
                 <div className="mb-4 pb-4 border-b border-gray-100">
                   <h2 className="h3 mb-3">For Companies</h2>
                   <div className="text-gray-500">
-                    Connect your business with the right law firm and make your business go further. Find National or international law firms to suit
+                    Connect your business with the right law firm and make your business go further. Find national or international law firms to suit
                     your legal needs
                   </div>
                 </div>
@@ -38,7 +38,7 @@ const HomeWhat = () => {
                     <svg className="w-3 h-3 fill-current text-primary mr-3 shrink-0" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
                       <path d="M10.28 2.28L3.989 8.575 1.695 6.28A1 1 0 00.28 7.695l3 3a1 1 0 001.414 0l7-7A1 1 0 0010.28 2.28z" />
                     </svg>
-                    <span>High quality, Vetted Law Firms to choose</span>
+                    <span>High quality, vetted law firms to choose</span>
                   </li>
                   <li className="flex items-center">
                     <svg className="w-3 h-3 fill-current text-primary mr-3 shrink-0" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
@@ -69,9 +69,9 @@ const HomeWhat = () => {
             <div className="card mx-3 my-2 w-96 shadow-md rounded-none">
               <div className="card-body">
                 <div className="mb-4 pb-4 border-b border-gray-100">
-                  <h2 className="h3 mb-3">For Law Firms</h2>
+                  <h2 className="h3 mb-3">For law firms</h2>
                   <div className="text-gray-500">
-                    Take care of your clients and enhance your offerings to a global market, by collaborating with other Law Firms as well as opening
+                    Take care of your clients and enhance your offerings to a global market, by collaborating with other law firms as well as opening
                     up your firm to more opportunities.
                   </div>
                 </div>

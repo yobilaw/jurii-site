@@ -14,14 +14,14 @@ function AboutContent() {
                 state of injustice. We knew things needed to change for the better.
               </p>
               <p className="mb-8">
-                We started by developing a legal tech platform that would connect companies with law firms as well as allow for Law Firms to refer
-                their clients to other Law Firms in a more streamlined and efficient way. Our main concern was trust and security, which is why we
+                We started by developing a legal tech platform that would connect companies with law firms as well as allow for law firms to refer
+                their clients to other law firms in a more streamlined and efficient way. Our main concern was trust and security, which is why we
                 came up with a unique smart contract approach the locked payments and contracts together to allow for both parties to feel confident
                 that their efforts will be rewarded.
               </p>
               <p className="mb-8">
                 As we grow, we will continue to innovate and push the boundaries of technology to enhance the user experience. We look to integrating
-                cutting edge technology including AI and machine learning to make sure our platform becomes even more efficient and effective. We also
+                cutting edge technology including ai and machine learning to make sure our platform becomes even more efficient and effective. We also
                 look to expand our offerings to include a wider range of services to make our platform an integral part of our users workflow.
               </p>
               <p className="mb-8">

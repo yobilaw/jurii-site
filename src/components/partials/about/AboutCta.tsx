@@ -13,7 +13,7 @@ const AboutCta = () => {
                 We are always open to talk to great people who want to help us shape the future of work, and we have job openings all over the world.
               </p>
               <div>
-                <Link className="btn text-white btn-primary" href="#0">
+                <Link className="btn text-white btn-primary" href="https://yobii.io/careers">
                   See Open Positions
                 </Link>
               </div>

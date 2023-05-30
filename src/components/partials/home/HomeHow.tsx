@@ -22,7 +22,7 @@ const HomeHow = () => {
           {/* Section header */}
           <div className="max-w-3xl mx-auto text-center pb-10 md:pb-18">
             <h2 className="h2 text-gray-50 mb-4">How to join Jurii ?</h2>
-            <p className="text-xl text-gray-50">Joining Jurii whether your a company or a Law Firm or a self employed Lawyer is quick and easy.</p>
+            <p className="text-xl text-gray-50">Joining jurii whether your a company or a law firm or a self employed lawyer is quick and easy.</p>
           </div>
 
           {/* Section content */}
