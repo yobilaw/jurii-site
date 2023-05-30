@@ -21,7 +21,7 @@ const HomeWho = () => {
         <div className="py-12 md:py-20">
           <div className="mx-auto text-center pb-12">
             <h2 className="h2 mb-4">What is Jurii ?</h2>
-            <p className="text-xl text-gray-500">
+            <p className="text-xl text-gray-500 text-justify md:text-center">
               At jurii we don’t discriminate on who can use the platform, everyone is vetted to make sure they are who they say they are, and are
               capable of taking cases on and meet our high quality standards of practice. whatever your area of law our platform is there for you.
             </p>
@@ -140,7 +140,7 @@ const HomeWho = () => {
             </div>
           </div>
           <div className="flex flex-col items-center pt-12">
-            <p className="text-xl text-center text-gray-500 pb-6">
+            <p className="text-xl text-center text-gray-500 pb-6 text-justify md:text-center">
               With so many areas and so many law firms in so many countries, our advanced search system makes it eaiser and faster than before. Begin
               your journey and find the right law firm for you.
             </p>

@@ -16,7 +16,7 @@ function HeroHome() {
         aria-hidden="true"
       ></div>
 
-      <div className="relative container max-w-6xl mx-auto px-4 sm:px-6">
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6">
         <div className="pt-32 pb-20 md:pt-40 md:pb-44">
           {/* Hero content */}
           <div className="max-w-xl mx-auto md:max-w-none md:flex md:items-center md:space-x-8 lg:space-x-16 xl:space-x-20 space-y-16 md:space-y-0">
@@ -32,7 +32,7 @@ function HeroHome() {
               <div className="max-w-xs mx-auto sm:max-w-none sm:flex sm:justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4">
                 <div>
                   <Link className="btn btn-primary w-full group" href="/request-demo">
-                    Earl
+                    Register
                   </Link>
                 </div>
                 <div>

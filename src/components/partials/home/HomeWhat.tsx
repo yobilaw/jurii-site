@@ -8,15 +8,15 @@ const HomeWhat = () => {
           {/* Section header */}
           <div className="mx-auto text-center pb-12">
             <h2 className="h2 mb-4">What is Jurii ?</h2>
-            <p className="text-xl text-gray-500">
+            <p className="text-xl text-gray-500 text-justify md:text-center">
               Jurii is a global legal collaboration platform that bridges the jurisdiction issue by allowing law firms to service their client
               globally by finding and working with other law firms globally. we also allow companies to find law firms and work with them directly.
               Jurii is built on transparency, security and trust without this there are no bridges to cross. begin your journey and register now.
             </p>
           </div>
 
-          <div className="flex justify-center">
-            <div className="card mx-3 my-2 w-96 shadow-md rounded-none">
+          <div className="flex justify-center flex-col md:flex-row">
+            <div className="card mx-3 mt-2 mb-8 md:mb-2 md:w-96 shadow-md rounded-none">
               <div className="card-body">
                 <div className="mb-4 pb-4 border-b border-gray-100">
                   <h2 className="h3 mb-3">For Companies</h2>
@@ -66,7 +66,7 @@ const HomeWhat = () => {
               </div>
             </div>
 
-            <div className="card mx-3 my-2 w-96 shadow-md rounded-none">
+            <div className="card mx-3 mt-2 mb-8 md:mb-2 md:w-96 shadow-md rounded-none">
               <div className="card-body">
                 <div className="mb-4 pb-4 border-b border-gray-100">
                   <h2 className="h3 mb-3">For law firms</h2>
