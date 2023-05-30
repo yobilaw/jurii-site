@@ -42,7 +42,7 @@ const HomeWhy = () => {
         </div>
         <div className="mb-10 text-center md:text-left">
           <h3 className="h3 mb-4">For Companies</h3>
-          <p className="text-xl text-gray-500 text-justify md:text-center">
+          <p className="text-xl text-gray-500 text-justify md:text-left">
             Finding the right law firm for your needs is difficult locally, and near impossible internationally, we make things easier by bringing
             them to you, with advanced searching, and well vetted companies, finding the right law firm became a click away.
           </p>
@@ -209,7 +209,7 @@ const HomeWhy = () => {
         {/* Section header */}
         <div className="mb-10 text-center md:text-left">
           <h3 className="h3 mb-4">For law firms</h3>
-          <p className="text-xl text-gray-500 text-justify md:text-center">
+          <p className="text-xl text-gray-500 text-justify md:text-left">
             If you are not a huge legal500 law firm chances are your probably invisible to the rest of the world. make that a thing of the past and
             join now to expand your reach to a new global market.
           </p>
