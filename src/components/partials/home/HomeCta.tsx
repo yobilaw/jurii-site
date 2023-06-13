@@ -15,7 +15,10 @@ const HomeCta = () => {
                 Join our ever growing network, and start exposing your business to a global market for bigger bolder opportunities.
               </p>
               <div>
-                <Link className="btn text-white btn-primary group w-full md:w-auto" href="/request-demo">
+                <Link
+                  className="btn text-white btn-primary group w-full md:w-auto"
+                  href="https://auth.identii.io/account/register?returnUrl=jurii.io"
+                >
                   Join the Early Bird Program
                 </Link>
               </div>

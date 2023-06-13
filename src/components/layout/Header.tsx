@@ -77,12 +77,15 @@ const Header = () => {
 
             <ul className="flex  justify-end flex-wrap items-center">
               <li>
-                <Link href="/signin" className="btn btn-secondary btn-outline transition duration-150 ease-in-out">
+                <Link
+                  href="https://auth.identii.io/account/login?returnUrl=jurii.io"
+                  className="btn btn-secondary btn-outline transition duration-150 ease-in-out"
+                >
                   Sign in
                 </Link>
               </li>
               <li>
-                <Link href="/signup" className="btn btn-primary ml-3">
+                <Link href="#whatJurii" className="btn btn-primary ml-3">
                   Sign up
                 </Link>
               </li>
@@ -146,7 +149,7 @@ const Header = () => {
                                 </li>*/}
                 <li>
                   <Link
-                    href="/signin"
+                    href="https://auth.identii.io/account/login?returnUrl=jurii.io"
                     className="btn btn-secondary btn-outline w-full inline-flex items-center justify-center transition duration-150 ease-in-out my-3"
                   >
                     Sign in
@@ -154,7 +157,7 @@ const Header = () => {
                 </li>
                 <li>
                   <Link
-                    href="/signup"
+                    href="https://auth.identii.io/account/register?returnUrl=jurii.io"
                     className="btn btn-primary w-full inline-flex items-center justify-center transition duration-150 ease-in-out mb-3"
                   >
                     Sign up

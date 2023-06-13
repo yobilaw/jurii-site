@@ -13,6 +13,7 @@ import {
   faPhotoFilm,
   faGlobe,
 } from '@fortawesome/free-solid-svg-icons';
+import { Link } from 'react-daisyui';
 
 const HomeWho = () => {
   return (
@@ -145,7 +146,9 @@ const HomeWho = () => {
               your journey and find the right law firm for you.
             </p>
             <div className="w-full md:w-auto">
-              <button className="btn btn-primary w-full md:w-auto">Join now</button>
+              <Link href="https://auth.identii.io/account/register?returnUrl=jurii.io" className="btn btn-primary w-full md:w-auto">
+                Join now
+              </Link>
             </div>
           </div>
         </div>

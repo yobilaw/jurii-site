@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
+import { Link } from 'react-daisyui';
 
 const HomeWhat = () => {
   return (
-    <section>
+    <section id="whatJurii">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="py-12 md:py-20">
           {/* Section header */}
@@ -61,7 +62,9 @@ const HomeWhat = () => {
                 </ul>
 
                 <div className="card-actions justify-end pt-3">
-                  <button className="btn btn-primary w-full">Join the Early Bird Program</button>
+                  <Link href="https://auth.identii.io/account/register?returnUrl=jurii.io" className="btn btn-primary w-full">
+                    Join the Early Bird Program
+                  </Link>
                 </div>
               </div>
             </div>
@@ -111,7 +114,9 @@ const HomeWhat = () => {
                 </ul>
 
                 <div className="card-actions justify-end pt-3">
-                  <button className="btn btn-primary w-full">Join the Early Bird Program</button>
+                  <Link href="https://auth.identii.io/account/register/lawyer?returnUrl=jurii.io" className="btn btn-primary w-full">
+                    Join the Early Bird Program
+                  </Link>
                 </div>
               </div>
             </div>

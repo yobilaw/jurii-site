@@ -31,12 +31,12 @@ function HeroHome() {
               </p>
               <div className="max-w-xs mx-auto sm:max-w-none sm:flex sm:justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4">
                 <div>
-                  <Link className="btn btn-primary w-full group" href="/request-demo">
+                  <Link className="btn btn-primary w-full group" href="#whatJurii">
                     Register
                   </Link>
                 </div>
                 <div>
-                  <Link className="btn btn-secondary w-full" href="#0">
+                  <Link className="btn btn-secondary w-full" href="#whatJurii">
                     Explore product
                   </Link>
                 </div>
