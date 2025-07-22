@@ -1,7 +1,7 @@
 ﻿import Image from 'next/image';
 
-import LogoWhiteSvg from '../../assets/logos/JuriiText_White.svg';
-import LogoSvg from '../../assets/logos/JuriiText.svg';
+import LogoWhiteSvg from '../../assets/logos/juriilogo_light.svg';
+import LogoSvg from '../../assets/logos/juriilogo_dark.svg';
 
 export const Logo = () => {
   return (
