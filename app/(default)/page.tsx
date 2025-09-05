@@ -4,11 +4,13 @@ export const metadata = {
 };
 
 import HeroHome from "@/components/home/hero";
+import HomeWhatWeDoSection from "@/components/home/what-we-do";
 
 export default function Home() {
   return (
     <>
       <HeroHome />
+      <HomeWhatWeDoSection />
       {/*
       <PageIllustration />
       <Workflows />
