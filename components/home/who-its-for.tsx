@@ -1,5 +1,4 @@
 import Image from "next/image";
-import WorflowImg01 from "@/public/images/carousel-01.png";
 import Spotlight from "@/components/spotlight";
 
 const cards = [
@@ -20,7 +19,7 @@ const cards = [
   },
 ]
 
-export default function WhoItsForSection() {
+export default function HomeWhoItsForSection() {
   return (
     <section>
       <div className="mx-auto max-w-6xl px-4 sm:px-6">

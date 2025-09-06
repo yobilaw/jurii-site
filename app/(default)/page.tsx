@@ -1,6 +1,7 @@
 import HeroHome from "@/components/home/hero";
+import HomeHowItWorksSection from "@/components/home/how-it-works";
 import HomeWhatWeDoSection from "@/components/home/what-we-do";
-import WhoItsForSection from "@/components/home/who-its-for";
+import HomeWhoItsForSection from "@/components/home/who-its-for";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -13,7 +14,8 @@ export default function Home() {
     <>
       <HeroHome />
       <HomeWhatWeDoSection />
-      <WhoItsForSection />
+      <HomeWhoItsForSection />
+      <HomeHowItWorksSection />
       {/*
       <PageIllustration />
       <Workflows />
