@@ -41,7 +41,7 @@ export default function HomeWhatWeDoSection() {
                   What We Do
                 </span>
               </div>
-              <div className="relative mb-6 border-l [border-image:linear-gradient(to_bottom,transparent,--theme(--color-zinc-800/.25),transparent)1] after:absolute after:left-0 after:top-0 after:h-4 after:w-px after:origin-bottom after:-translate-y-full after:animate-shine after:bg-[linear-gradient(180deg,transparent,--theme(--color-zinc-500/.5)_25%,--theme(--color-zinc-500)_50%,--theme(--color-zinc-900/.5)_75%,transparent)] after:opacity-0">
+              <div className="relative mb-6">
                 <div className="mb-4">
                   <h2 className="pb-4 text-3xl font-semibold text-foreground md:text-4xl">
                     Simplify legal collaboration &amp; unlock new opportunities
@@ -59,16 +59,8 @@ export default function HomeWhatWeDoSection() {
                       <div
                         className='-mx-2 flex gap-2 p-2 text-left'
                       >
-                        <svg
-                          className={`shrink-0 fill-foreground`}
-                          xmlns="http://www.w3.org/2000/svg"
-                          width="16"
-                          height="16"
-                        >
-                          <path d="m14.092 5.207-8.207 8.207-3.592-3.591 1.414-1.415 2.178 2.178 6.793-6.793 1.414 1.414Z" />
-                        </svg>
                         <span>
-                          <span className="font-medium text-primary">
+                          <span className="font-semibold text-primary">
                             {tab.title}
                           </span>
                           <span className=""> - </span>

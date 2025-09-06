@@ -22,7 +22,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="light">
       <body
-        className={`${inter.variable} bg-background font-inter text-base antialiased`}
+        className={`${inter.className} bg-background text-base antialiased`}
       >
         <Header />
         {children}

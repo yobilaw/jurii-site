@@ -34,9 +34,9 @@
   --sidebar-accent-foreground: oklch(0.1693 0.0041 285.9513);
   --sidebar-border: oklch(0.2739 0.0055 286.0326);
   --sidebar-ring: oklch(0.4843 0.2971 278.1070);
-  --font-sans: var(--font-geist-sans);
-  --font-serif: var(--font-source-serif-4);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-inter);
+  --font-mono: var(--font-inter);
   --radius: 0.75rem;
   --shadow-2xs: 0px 2px 4px 0px hsl(0 0% 0% / 0.05);
   --shadow-xs: 0px 2px 4px 0px hsl(0 0% 0% / 0.05);
