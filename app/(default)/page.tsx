@@ -1,16 +1,19 @@
-export const metadata = {
+import HeroHome from "@/components/home/hero";
+import HomeWhatWeDoSection from "@/components/home/what-we-do";
+import WhoItsForSection from "@/components/home/who-its-for";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
   title: "Home - Open PRO",
   description: "Page description",
 };
-
-import HeroHome from "@/components/home/hero";
-import HomeWhatWeDoSection from "@/components/home/what-we-do";
 
 export default function Home() {
   return (
     <>
       <HeroHome />
       <HomeWhatWeDoSection />
+      <WhoItsForSection />
       {/*
       <PageIllustration />
       <Workflows />
