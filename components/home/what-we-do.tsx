@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import CarouselImg01 from "@/public/images/carousel-01.png";
+import { Dot } from "lucide-react";
 
 const tabs = [
   {
@@ -59,6 +60,7 @@ export default function HomeWhatWeDoSection() {
                       <div
                         className='-mx-2 flex gap-2 p-2 text-left'
                       >
+                        <Dot className="" size={32} />
                         <span>
                           <span className="font-semibold text-primary">
                             {tab.title}

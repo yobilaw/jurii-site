@@ -24,12 +24,7 @@ export default function HeroHome() {
                 <div data-aos="fade-up" data-aos-delay={400}>
                   <Button variant={'default'} size={'lg'} asChild>
                     <Link href="#0">
-                      <span className="relative inline-flex items-center">
-                        Register
-                        <span className="ml-1 tracking-normal text-white/50 transition-transform group-hover:translate-x-0.5">
-                          -&gt;
-                        </span>
-                      </span>
+                      Register
                     </Link>
                   </Button>
                 </div>
