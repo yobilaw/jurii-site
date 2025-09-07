@@ -58,7 +58,7 @@ function NavigationMenuBar() {
     <NavigationMenu viewport={false} className="z-999">
       <NavigationMenuList>
         <NavigationMenuItem>
-          <NavigationMenuTrigger className="bg-muted-foreground text-background">Home</NavigationMenuTrigger>
+          <NavigationMenuTrigger className="bg-accent-foreground text-background">Home</NavigationMenuTrigger>
           <NavigationMenuContent>
             <ul className="grid gap-2 md:w-[400px] lg:w-[500px] lg:grid-cols-[.75fr_1fr]">
               <li className="row-span-3">
@@ -70,7 +70,7 @@ function NavigationMenuBar() {
                     <div className="mt-4 mb-2 text-lg font-medium">
                       shadcn/ui
                     </div>
-                    <p className="text-muted-foreground text-sm leading-tight">
+                    <p className="text-accent-foreground text-sm leading-tight">
                       Beautifully designed components built with Tailwind CSS.
                     </p>
                   </a>
@@ -219,7 +219,7 @@ export default function Header() {
   return (
     <header className="z-30 mt-2 w-full md:mt-5">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="relative flex h-14 items-center justify-between gap-3 rounded-2xl bg-muted-foreground px-3 before:pointer-events-none before:absolute before:inset-0 before:rounded-[inherit]">
+        <div className="relative flex h-16 items-center justify-between gap-3 rounded-2xl bg-accent-foreground px-3 before:pointer-events-none before:absolute before:inset-0 before:rounded-[inherit]">
           <div className="flex flex-1 items-center text-background text-2xl font-bold">
             <LogoMenu />
           </div>
