@@ -1,3 +1,4 @@
+import Cta from "@/components/cta";
 import HomeFeatures from "@/components/home/features";
 import HeroHome from "@/components/home/hero";
 import HomeHowItWorksSection from "@/components/home/how-it-works";
@@ -18,6 +19,7 @@ export default function Home() {
       <HomeWhoItsForSection />
       <HomeHowItWorksSection />
       <HomeFeatures />
+      <Cta />
       {/*
       <PageIllustration />
       <Workflows />
