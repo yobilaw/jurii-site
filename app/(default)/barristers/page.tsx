@@ -105,28 +105,28 @@ const howItWorkCards = [
 
 const faqList: FaqListItem[] = [
   {
-    question: "What types of cases can I use Jurii for?",
-    answer: "Jurii supports a wide range of instructions — from commercial disputes and family matters to criminal cases. Our smart matching system helps connect you with the right barrister for your specific needs.",
+    question: "What types of instructions will I receive on Jurii?",
+    answer: "Jurii connects you with verified solicitors across multiple practice areas — from commercial disputes to family law and criminal cases. You’ll only receive instructions relevant to your expertise.",
   },
   {
-    question: "How quickly can I find a barrister?",
-    answer: "With Jurii’s intelligent matching, you can receive recommendations within minutes of submitting your instruction. No more waiting days for referrals.",
+    question: "How quickly can I start receiving instructions?",
+    answer: "Once your Jurii profile is set up, solicitors can find and match with you immediately. Verified instructions can arrive within hours — far faster than traditional referral processes.",
   },
   {
-    question: "Can I track the progress of my instruction?",
-    answer: "Yes. Every instruction comes with real-time tracking so you always know the current status, next steps, and deadlines.",
+    question: "Can I choose which instructions to accept?",
+    answer: "Yes. You remain in full control. Jurii gives you the details upfront so you can review the brief and accept the instructions that fit your practice.",
   },
   {
-    question: "Is my client’s data secure?",
-    answer: "Absolutely. All documents and communications are encrypted with bank-level security, giving you and your clients complete peace of mind.",
+    question: "How does Jurii handle payments?",
+    answer: "Payments are managed through Jurii’s secure escrow system. Funds are released as soon as the work is completed, ensuring you’re always paid on time.",
   },
   {
-    question: "How are payments handled?",
-    answer: "Jurii manages payments through a secure escrow system. Funds are released only once the work is completed, protecting both you and your barrister.",
+    question: "Is my data secure?",
+    answer: "Absolutely. All documents, profiles, and communications are encrypted with bank-level security, protecting your practice and your clients.",
   },
   {
-    question: "Can I invite my whole firm to use Jurii?",
-    answer: "Yes. Whether you’re a solo practitioner or part of a larger firm, Jurii is designed to scale with your practice.",
+    question: "Can I use Jurii as an individual or with chambers?",
+    answer: "Yes. Jurii is designed to work whether you’re a self-employed barrister or part of chambers, scaling with your practice as needed.",
   },
 ]
 
@@ -272,39 +272,42 @@ export default function BarristersHome() {
       </FourStepsPartial>
 
       <FeaturesSection
-        sectionTitle="Features for Solicitors"
-        title="Built to simplify your instruction process"
+        sectionTitle="Features for Barristers"
+        title="Grow your exposure and receive instructions faster"
         list={featuresList}
         thumb={"https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
         thumbAlt="solicitor-features"
         thumbWidth={1104}
         thumbHeight={384}
       >
-        Jurii gives solicitors the tools to quickly find the right barrister, manage cases securely, and deliver better results for clients — all in one streamlined platform.
+        Jurii gives barristers the platform to showcase their expertise, stand out to solicitors,
+        and receive quality instructions quickly. From verified briefs to secure payments, everything
+        is designed to help you focus on your practice — not chasing work.
       </FeaturesSection>
       <FaqSectionPartial
         sectionTitle="FAQs"
-        title="Frequently Asked Questions (Solicitors)"
+        title="Frequently Asked Questions (Barristers)"
         list={faqList}
       >
-        We know solicitors often have questions when adopting new technology.
-        That’s why we’ve made Jurii simple, transparent, and tailored to the way you work.
-        From security and payments to case tracking and firm-wide access, here are answers to the most common questions solicitors ask before getting started.
+        We know barristers value clear instructions, reliable payments, and better exposure.
+        That’s why we’ve built Jurii to make receiving and managing instructions simple, secure, and transparent.
+        Here are answers to the most common questions barristers ask before getting started.
       </FaqSectionPartial>
       <CtaSectionPartial>
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="pb-8 text-3xl font-semibold text-background md:text-4xl" data-aos="fade-up">
-            Ready to simplify your instructions?
+            Ready to grow your exposure and receive instructions faster?
           </h2>
           <p className="pb-8 text-background ">
-            Jurii makes it effortless to connect with the right barrister, manage your cases, and deliver results faster. Start your first instruction today and see the difference.
+            Jurii connects you directly with solicitors, giving you verified instructions, seamless collaboration,
+            and guaranteed payments — all in one secure platform. Create your profile today and start building stronger solicitor relationships.
           </p>
           <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center space-x-4">
             <div data-aos="fade-up" data-aos-delay={400}>
               <Button variant={'secondary'} size={'lg'} asChild>
                 <Link href="#0">
                   <span className="relative inline-flex items-center">
-                    Start Your First Instruction
+                    Create Your Profile
                   </span>
                 </Link>
               </Button>
