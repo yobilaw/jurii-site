@@ -5,17 +5,20 @@ const cards = [
   {
     title: "Solicitors",
     description: "Easily find and connect with the right barrister for every instruction. Share documents securely, track progress, and manage payments -all in one platform",
-    image: "https://images.unsplash.com/photo-1733348137479-2e726d326d9b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    image: "https://images.unsplash.com/photo-1733348137479-2e726d326d9b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    url: "/solicitors",
   },
   {
     title: "Barristers",
     description: "Receive verified instructions, showcase your expertise, and collaborate with solicitors through a secure and transparent system that ensures you get paid on time.",
-    image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    url: "/barristers",
   },
   {
     title: "Law Students",
     description: "Access resources, build your network, and gain practical exposure to real-world legal collaboration to give your career a head start.",
-    image: "https://images.unsplash.com/photo-1717654298160-d0a8f45df1fc?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    image: "https://images.unsplash.com/photo-1717654298160-d0a8f45df1fc?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    url: "/students",
   },
 ]
 
@@ -42,7 +45,7 @@ export default function HomeWhoItsForSection() {
             {cards.map((card, index) => (
               <a
                 className={`group/card relative h-full overflow-hidden rounded-2xl p-px before:pointer-events-none before:absolute before:-left-40 before:-top-40 before:z-10 before:h-80 before:w-80 before:translate-x-[var(--mouse-x)] before:translate-y-[var(--mouse-y)] before:rounded-full ${index % 2 == 0 ? "before:bg-secondary" : "before:bg-primary"} before:opacity-0 before:blur-3xl before:transition-opacity before:duration-500 after:pointer-events-none after:absolute after:-left-48 after:-top-48 after:z-30 after:h-64 after:w-64 after:translate-x-[var(--mouse-x)] after:translate-y-[var(--mouse-y)] after:rounded-full ${index % 2 == 0 ? "after:bg-secondary" : "after:bg-primary"} after:opacity-0 after:blur-3xl after:transition-opacity after:duration-500 hover:after:opacity-20 group-hover:before:opacity-100`}
-                href="#0"
+                href={card.url}
               >
                 <div className={`relative z-20 h-full overflow-hidden rounded-[inherit] ${index % 2 == 0 ? "bg-primary" : "bg-secondary"} after:absolute after:inset-0 after:bg-linear-to-br after:from-gray-500/50 after:via-gray-800/15 after:to-gray-500/50`}>
                   {/* Arrow */}
