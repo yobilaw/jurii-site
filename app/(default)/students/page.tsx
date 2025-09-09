@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Metadata } from "next";
 import Link from "next/link";
 import { FeatureListItem, FeaturesSection } from "@/components/partials/features";
-import { Dot, FileLockIcon, IdCardIcon, LayersIcon, ListCheckIcon, MessageSquareIcon, UserIcon } from "lucide-react";
+import { BookOpenIcon, Dot, IdCardIcon, MessageSquareIcon, ScaleIcon, TrendingUpIcon, UsersIcon } from "lucide-react";
 import { InfoSection1Partial } from "@/components/partials/info-section-1";
 import { FourStepsPartial } from "@/components/partials/four-steps";
 import { FaqListItem, FaqSectionPartial } from "@/components/partials/faq-section";
@@ -16,117 +16,120 @@ export const metadata: Metadata = {
 
 const featuresList: FeatureListItem[] = [
   {
-    title: "Smart Barrister Matching",
-    description: "Instantly connect with the most suitable barrister based on expertise, availability, and case type",
-    icon: <UserIcon />
+    title: "Learning Resources",
+    description: "Access case studies, insights, and practical guides to strengthen your legal knowledge.",
+    icon: <BookOpenIcon />
   },
   {
-    title: "Secure Document Sharing",
-    description: "Upload, manage, and share sensitive files with bank-level security and full control",
-    icon: <FileLockIcon />
+    title: "Mentorship & Networking",
+    description: "Connect with solicitors, barristers, and peers to gain guidance, mentorship, and build professional relationships",
+    icon: <UsersIcon />
   },
   {
-    title: "Professional Profiles",
-    description: "Showcase your expertise, experience, and achievements with a Jurii profile — your legal identity online, built for trust and collaboration.",
+    title: "Pro Bono Opportunities",
+    description: "Get involved in supervised pro bono work, giving you valuable experience while contributing to real cases",
+    icon: <ScaleIcon />
+  },
+  {
+    title: "Career Profiles",
+    description: "Showcase your background, interests, and aspirations with a Jurii student profile that grows with you",
     icon: <IdCardIcon />
   },
   {
-    title: "Instruction Tracking",
-    description: "Monitor progress at every stage with real-time updates and status visibility",
-    icon: <ListCheckIcon />
-  },
-  {
-    title: "Centralized Collaboration",
-    description: "Keep all case communication, messaging, and documents in one secure hub — no more scattered emails",
+    title: "Collaboration Hub",
+    description: "Learn how legal teams work by exploring secure, centralized communication and collaboration tools",
     icon: <MessageSquareIcon />
   },
   {
-    title: "Scalable for Your Practice",
-    description: "Whether you’re a solo solicitor or part of a growing firm, Jurii adapts to your workflow",
-    icon: <LayersIcon />
+    title: "Scalable for Your Journey",
+    description: "Whether you’re just starting law school or preparing for practice, Jurii adapts to support your next step.",
+    icon: <TrendingUpIcon />
   },
 ]
 
 const painTabs = [
+
+
+
   {
-    title: "Finding the Right Barrister",
+    title: "Limited Practical Experience",
     description:
-      "Searching through contacts or relying on word of mouth wastes valuable time",
+      "Classroom learning alone doesn’t prepare students for real-world legal collaboration.",
   },
   {
-    title: "Manual, Time-Consuming Workflows",
+    title: "Lack of Professional Connections",
     description:
-      "Endless emails, scattered documents, and phone calls make collaboration inefficient",
+      "Without strong networks, it’s difficult to access mentorship or future career opportunities.",
   },
   {
-    title: "Lack of Visibility",
+    title: "Unclear Career Pathways",
     description:
-      "Once an instruction is sent, tracking progress becomes difficult, leaving both solicitors and clients in the dark",
+      "Many students feel unsure how to transition from study into practice, leaving them unprepared for the demands of the profession.",
   },
 ];
 
 const solutionTabs = [
   {
-    title: "Smart Barrister Matching",
+    title: "Practical Exposure",
     description:
-      "Instantly connect with the right barrister based on expertise, availability, and case type",
+      "Gain hands-on experience through simulated and real-world collaboration opportunities.",
   },
   {
-    title: "Streamlined Collaboration",
+    title: "Build Your Network",
     description:
-      "Replace endless emails and phone calls with secure, centralized messaging and document sharing",
+      "Connect with solicitors, barristers, and other students to grow relationships that support your career.",
   },
   {
-    title: "Full Instruction Visibility",
+    title: "Career Readiness",
     description:
-      "Track every stage of the instruction with real-time updates, giving you and your clients peace of mind",
+      "Access resources, insights, and mentorship to prepare for life beyond university and stand out in a competitive field.",
   },
 ];
 
 const howItWorkCards = [
   {
-    title: "Submit Your Instruction",
-    description: "Easily create and send an instruction through Jurii. Share case details and upload documents securely, all in one place.",
+    title: "Create Your Student Profile",
+    description: "Set up your Jurii profile to showcase your background, interests, and career goals.",
   },
   {
-    title: "Get Matched with Barrister",
-    description: "Our smart matching system connects you instantly with the barrister best suited to your case, based on expertise and availability.",
+    title: "Access Resources",
+    description: "Explore learning materials, case studies, and insights designed to build real-world skills.",
   },
   {
-    title: "Collaborate Securely",
-    description: "Work with your barrister in a centralized hub. Share updates, manage documents, and track progress with full visibility at every stage.",
+    title: "Connect with Professionals",
+    description: "Network with solicitors, barristers, and peers to gain guidance and mentorship.",
   },
   {
-    title: "Deliver Results with Confidence",
-    description: "Receive work securely, manage payments through Jurii, and deliver better outcomes for your clients with less admin stress.",
+    title: "Build Career-Ready Skills",
+    description: "Participate in collaborative opportunities and gain practical exposure that gives you a head start in your legal career.",
   },
 ]
 
 
 const faqList: FaqListItem[] = [
   {
-    question: "What types of cases can I use Jurii for?",
-    answer: "Jurii supports a wide range of instructions — from commercial disputes and family matters to criminal cases. Our smart matching system helps connect you with the right barrister for your specific needs.",
+    question: "What can I use Jurii for as a student?",
+    answer: "Jurii helps students gain practical exposure through resources, pro bono opportunities, and networking with solicitors and barristers",
   },
   {
-    question: "How quickly can I find a barrister?",
-    answer: "With Jurii’s intelligent matching, you can receive recommendations within minutes of submitting your instruction. No more waiting days for referrals.",
+    question: "Can I get involved in real cases?",
+    answer: "Yes. While students don’t manage instructions directly, you can take part in supervised pro bono work and learning opportunities that give you real-world insight",
   },
   {
-    question: "Can I track the progress of my instruction?",
-    answer: "Yes. Every instruction comes with real-time tracking so you always know the current status, next steps, and deadlines.",
+    question: "How will Jurii help me prepare for my career?",
+    answer: "Jurii provides access to mentorship, professional networking, and tools that help you understand solicitor–barrister collaboration, making you career-ready.",
   },
   {
-    question: "Is my client’s data secure?",
-    answer: "Absolutely. All documents and communications are encrypted with bank-level security, giving you and your clients complete peace of mind.",
+    question: "Do I need experience to join Jurii?",
+    answer: "No prior experience is needed. Jurii is designed to support students at all stages — from first-year law students to those about to enter practice",
   },
   {
-    question: "How are payments handled?",
-    answer: "Jurii manages payments through a secure escrow system. Funds are released only once the work is completed, protecting both you and your barrister.",
+    question: "Will my data and activity be secure?",
+    answer: "Absolutely. All profiles, communications, and documents are protected with bank-level encryption, ensuring your privacy and security.",
   },
   {
-    question: "Can I invite my whole firm to use Jurii?",
-    answer: "Yes. Whether you’re a solo practitioner or part of a larger firm, Jurii is designed to scale with your practice.",
+    question: "Is Jurii free for students?",
+    answer: "Yes. Jurii offers free access to students so you can focus on building skills and connections without financial barriers",
   },
 ]
 
@@ -134,7 +137,7 @@ export default function StudentsHome() {
   return (
     <>
       <HeroSubpage
-        title="Secure, efficient collaboration with trusted barristers"
+        title="Learn, connect, and prepare for your legal career"
         thumb="https://images.unsplash.com/photo-1717654298160-d0a8f45df1fc?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
         thumbWidth={540}
         thumbHeight={520}
@@ -142,23 +145,23 @@ export default function StudentsHome() {
         video="/videos/video.mp4"
       >
         <p className="text-xl text-gray-400 mb-8">
-          Jurii takes the stress out of finding and working with barristers.
-          From smart matching and secure document sharing to built-in payments,
-          Jurii helps solicitors streamline instructions and focus on client success.
+          Jurii gives law students access to resources, mentoring opportunities, and real-world exposure
+          to solicitor–barrister collaboration. Build your network, gain practical experience,
+          and get a head start in your legal journey.
         </p>
 
         <div className="max-w-xs mx-auto sm:max-w-none sm:flex sm:justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4">
           <Button variant="default" size="lg" asChild>
-            <Link href="#0">Start Your First Instruction</Link>
+            <Link href="#0">Join as a Student</Link>
           </Button>
           <Button variant="secondary" size="lg" asChild>
-            <Link href="#0">Book A Demo</Link>
+            <Link href="#0">Explore Opportunities</Link>
           </Button>
         </div>
       </HeroSubpage>
       <InfoSection1Partial
         sectionTitle="Pains"
-        title="The Challenges Solicitors Face"
+        title="The Challenges Law Students Face"
         thumb={"https://images.unsplash.com/photo-1622743630729-8af8d81f197d?q=80&w=1048&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
         thumbAlt="solicitor-features"
         thumbWidth={540}
@@ -166,8 +169,9 @@ export default function StudentsHome() {
         switchOrder={true}
       >
         <p className="text-foreground pb-4">
-          For solicitors, every instruction comes with pressure: time, accuracy, and client expectations.
-          Yet the process of finding the right barrister and managing collaboration often slows everything down.
+          For law students, building a career is about more than lectures and textbooks —
+          it’s about gaining practical exposure, networking with professionals, and standing out in a
+          competitive field. Yet many students struggle to find the right opportunities to grow.
         </p>
 
         {/* Buttons */}
@@ -193,7 +197,7 @@ export default function StudentsHome() {
         </div>
         <div className="pt-4">
           <p className="mb-4">
-            “Before Jurii, I spent hours chasing updates and coordinating with barristers. Now, I have full visibility and more time for my clients.”
+            “Jurii gave me opportunities to connect with real legal professionals and gain practical insights I couldn’t get at university”
           </p>
           <div className="flex items-center gap-3">
             <div className="text-sm font-medium text-muted-foreground">
@@ -202,7 +206,7 @@ export default function StudentsHome() {
                 className="text-muted-foreground transition-colors hover:text-primary"
                 href="#0"
               >
-                Early Access Solicitor
+                Early Access Law Student
               </a>
             </div>
           </div>
@@ -211,15 +215,15 @@ export default function StudentsHome() {
 
       <InfoSection1Partial
         sectionTitle="Solution"
-        title="How Jurii Helps Solicitors"
+        title="How Jurii Helps Law Students"
         thumb={"https://images.unsplash.com/photo-1622743630729-8af8d81f197d?q=80&w=1048&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
         thumbAlt="solicitor-features"
         thumbWidth={540}
         thumbHeight={520}
       >
         <p className="text-foreground pb-4">
-          Jurii was built to remove the bottlenecks in solicitor–barrister collaboration.
-          From finding the right barrister to managing instructions securely, everything is simplified and streamlined in one platform.
+          Jurii was created to give law students the practical experience and connections they need to succeed.
+          By opening access to resources, mentors, and real-world collaboration, Jurii helps students bridge the gap between education and practice.
         </p>
 
         {/* Buttons */}
@@ -245,7 +249,7 @@ export default function StudentsHome() {
         </div>
         <div className="pt-4">
           <p className="mb-4">
-            “Jurii has completely changed the way I manage instructions. I save hours on admin and always know exactly where my cases stand.”
+            “Jurii gave me opportunities to connect with professionals and gain the kind of practical knowledge I’d never find in a classroom”
           </p>
           <div className="flex items-center gap-3">
             <div className="text-sm font-medium text-muted-foreground">
@@ -262,51 +266,52 @@ export default function StudentsHome() {
       </InfoSection1Partial>
 
       <FourStepsPartial
-        sectionTitle="How It Works for Solicitors"
-        title="From instruction to results — everything simplified."
+        sectionTitle="How It Works for Law Students"
+        title="From learning to networking — everything made easier."
         list={howItWorkCards}
       >
         <p className="text-lg">
-          Jurii takes the hassle out of managing instructions.
-          From creating a case to receiving results, everything is streamlined in one secure platform.
-          Save hours of admin and keep your focus where it matters — on your clients.
+          Jurii helps law students bridge the gap between university and practice.
+          From accessing resources to connecting with professionals, every step is
+          designed to give you practical exposure and career confidence.
         </p>
       </FourStepsPartial>
 
       <FeaturesSection
-        sectionTitle="Features for Solicitors"
-        title="Built to simplify your instruction process"
+        sectionTitle="Features for Law Students"
+        title="Built to give you experience, exposure, and a head start in your career"
         list={featuresList}
         thumb={"https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
         thumbAlt="solicitor-features"
         thumbWidth={1104}
         thumbHeight={384}
       >
-        Jurii gives solicitors the tools to quickly find the right barrister, manage cases securely, and deliver better results for clients — all in one streamlined platform.
+        Jurii helps students go beyond textbooks by connecting them with real-world legal professionals, practical opportunities, and career-building resources.
       </FeaturesSection>
       <FaqSectionPartial
         sectionTitle="FAQs"
-        title="Frequently Asked Questions (Solicitors)"
+        title="Frequently Asked Questions (Law Students)"
         list={faqList}
       >
-        We know solicitors often have questions when adopting new technology.
-        That’s why we’ve made Jurii simple, transparent, and tailored to the way you work.
-        From security and payments to case tracking and firm-wide access, here are answers to the most common questions solicitors ask before getting started.
+        We know students often wonder how Jurii can help them gain experience and prepare for their careers.
+        That’s why we’ve designed Jurii to be simple, supportive, and focused on building your future in law.
+        Here are answers to the most common questions students ask before getting started.
       </FaqSectionPartial>
       <CtaSectionPartial>
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="pb-8 text-3xl font-semibold text-background md:text-4xl" data-aos="fade-up">
-            Ready to simplify your instructions?
+            Ready to take the next step in your legal journey?
           </h2>
           <p className="pb-8 text-background ">
-            Jurii makes it effortless to connect with the right barrister, manage your cases, and deliver results faster. Start your first instruction today and see the difference.
+            Jurii helps law students gain practical exposure, connect with legal professionals,
+            and build the skills needed for a successful career. Join today and start preparing for the future of law
           </p>
           <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center space-x-4">
             <div data-aos="fade-up" data-aos-delay={400}>
               <Button variant={'secondary'} size={'lg'} asChild>
                 <Link href="#0">
                   <span className="relative inline-flex items-center">
-                    Start Your First Instruction
+                    Join as a Student
                   </span>
                 </Link>
               </Button>
@@ -315,7 +320,7 @@ export default function StudentsHome() {
               <Button variant={'outline'} size={'lg'} className="text-background" asChild>
                 <Link href="#0">
                   <span className="relative inline-flex items-center">
-                    Book A Demo
+                    Explore Opportunities
                   </span>
                 </Link>
               </Button>
