@@ -72,7 +72,7 @@ export default function HomeWhoItsForSection() {
                   />
                   {/* Content */}
                   <div className="p-6">
-                    <div className="mb-3">
+                    <div className="mb-4">
                       <span className="btn-sm relative bg-foreground pl-2 pr-3 py-1.5 text-xs font-semibold before:pointer-events-none">
                         <span className="text-background">
                           {card.title}
