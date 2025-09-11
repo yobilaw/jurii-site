@@ -151,10 +151,10 @@ export default function StudentsHome() {
         </p>
 
         <div className="max-w-xs mx-auto sm:max-w-none sm:flex sm:justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4">
-          <Button variant="default" size="lg" asChild>
+          <Button variant="default" size="lg" className="w-full sm:w-auto" asChild>
             <Link href="#0">Join as a Student</Link>
           </Button>
-          <Button variant="secondary" size="lg" asChild>
+          <Button variant="secondary" size="lg" className="w-full sm:w-auto" asChild>
             <Link href="#0">Explore Opportunities</Link>
           </Button>
         </div>
@@ -306,9 +306,9 @@ export default function StudentsHome() {
             Jurii helps law students gain practical exposure, connect with legal professionals,
             and build the skills needed for a successful career. Join today and start preparing for the future of law
           </p>
-          <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center space-x-4">
+          <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center space-y-4 sm:space-y-0 sm:space-x-4">
             <div data-aos="fade-up" data-aos-delay={400}>
-              <Button variant={'secondary'} size={'lg'} asChild>
+              <Button variant={'secondary'} size={'lg'} className="w-full sm:w-auto" asChild>
                 <Link href="#0">
                   <span className="relative inline-flex items-center">
                     Join as a Student
@@ -317,7 +317,7 @@ export default function StudentsHome() {
               </Button>
             </div>
             <div data-aos="fade-up" data-aos-delay={600}>
-              <Button variant={'outline'} size={'lg'} className="text-background" asChild>
+              <Button variant={'outline'} size={'lg'} className="text-background w-full sm:w-auto" asChild>
                 <Link href="#0">
                   <span className="relative inline-flex items-center">
                     Explore Opportunities

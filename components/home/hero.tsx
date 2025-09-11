@@ -19,16 +19,16 @@ export default function HeroHome() {
               <p className="mb-8 text-xl" data-aos="fade-up" data-aos-delay={200}>
                 Embrace the future: a faster, smarter way to connect with the right lawyers. Join our global network and start building stronger relationships today.
               </p>
-              <div className="mx-auto max-w-xs space-x-4 sm:flex sm:max-w-none sm:justify-center">
+              <div className="mx-auto max-w-xs space-y-4 sm:space-y-0 sm:space-x-4 sm:flex sm:max-w-none sm:justify-center">
                 <div data-aos="fade-up" data-aos-delay={400}>
-                  <Button variant={'default'} size={'lg'} asChild>
+                  <Button variant={'default'} size={'lg'} className="w-full sm:w-auto" asChild>
                     <Link href="#0">
                       Register
                     </Link>
                   </Button>
                 </div>
                 <div data-aos="fade-up" data-aos-delay={600}>
-                  <Button variant={'secondary'} size={'lg'} asChild>
+                  <Button variant={'secondary'} size={'lg'} className="w-full sm:w-auto" asChild>
                     <Link href="#0">
                       Explore Product
                     </Link>

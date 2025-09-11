@@ -24,11 +24,11 @@ export default function SolicitorsHome() {
           </div>
         </div>
 
-        <div className="relative max-w-6xl mx-auto px-4 sm:px-6">
+        <div className="relative max-w-6xl mx-auto px-4 sm:px-6 pb-12 sm:pb-0">
           <div className="pt-32 md:pt-40">
             {/* Section header */}
             <div className="max-w-3xl mx-auto text-center pb-16">
-              <h1 className="text-4xl font-semibold pb-5 md:text-5xl">
+              <h1 className="text-4xl font-semibold md:pb-5 md:text-5xl">
                 We are reshaping the future of the legal industry
               </h1>
             </div>
@@ -110,9 +110,9 @@ export default function SolicitorsHome() {
           <p className="pb-8 text-background ">
             We are always open to talk to great people who want to help us shape the future of work, and we have job openings all over the world.
           </p>
-          <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center space-x-4">
+          <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center space-y-4 sm:space-y-0 sm:space-x-4">
             <div data-aos="fade-up" data-aos-delay={400}>
-              <Button variant={'secondary'} size={'lg'} asChild>
+              <Button variant={'secondary'} size={'lg'} className="w-full sm:w-auto" asChild>
                 <Link href="#0">
                   <span className="relative inline-flex items-center">
                     See Open Positions

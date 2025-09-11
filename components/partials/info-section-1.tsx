@@ -24,7 +24,7 @@ export const InfoSection1Partial: FC<InfoSectionProps> = (props) => {
         <div className="py-12 md:py-20">
           <div className="flex flex-col items-center justify-between md:flex-row md:gap-8 lg:gap-16">
             {/* Left content */}
-            <div className={`shrink-0 md:w-[500px] ${props.switchOrder ? "" : "*:pl-7"}`}>
+            <div className={`shrink-0 md:w-[500px] ${props.switchOrder ? "" : "sm:pl-7"} pb-7 sm:pb-0`}>
               <div className="inline-flex items-center gap-3 pb-3 before:h-px before:w-8 before:bg-linear-to-r before:from-transparent before:to-zinc-800/50 after:h-px after:w-8 after:bg-linear-to-l after:from-transparent after:to-zinc-800/50">
                 <span className="inline-flex text-primary">
                   {props.sectionTitle}
@@ -41,7 +41,7 @@ export const InfoSection1Partial: FC<InfoSectionProps> = (props) => {
             </div>
 
             {/* Right content */}
-            <div className={`${props.switchOrder ? "order-first" : "order-last"} shrink-0 md:w-[540px]`} data-aos="fade-up">
+            <div className={`${props.switchOrder ? "order-last sm:order-first" : "order-last"} shrink-0 md:w-[540px]`} data-aos="fade-up">
               <div className="relative flex flex-col">
                 <figure className="relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-foreground before:via-background/50 before:bg-foreground">
                   <Image

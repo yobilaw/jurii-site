@@ -69,8 +69,8 @@ export default function HomeWhoItsForSection() {
                   <Image
                     className="inline-flex"
                     src={card.image}
-                    width={350}
-                    height={288}
+                    width={450}
+                    height={388}
                     alt={card.title}
                   />
                   {/* Content */}

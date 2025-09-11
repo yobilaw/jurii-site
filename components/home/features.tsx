@@ -51,7 +51,7 @@ export default function HomeFeatures() {
             </h2>
             <p className="text-lg">Jurii simplifies complex legal workflows so solicitors, barristers, and students can work together faster, smarter, and more securely — all in one platform.</p>
           </div>
-          <div className="flex justify-center pb-4 md:pb-12" data-aos="fade-up">
+          <div className="flex justify-center pb-12" data-aos="fade-up">
             <figure className="relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-foreground before:via-background/50 before:bg-foreground">
               <Image
                 className="max-w-none opacity-80"
