@@ -1,7 +1,13 @@
 ﻿import Image from 'next/image';
 
 import LogoWhiteSvg from '@/public/logos/juriilogo_light.svg';
+import LogoDarkSvg from '@/public/logos/juriilogo_dark.svg';
 import LogoSvg from '@/public/logos/juriilogo_dark.svg';
+import { FC } from 'react';
+
+interface props {
+  dark?: boolean
+}
 
 export const Logo = () => {
   return (
@@ -14,11 +20,11 @@ export const Logo = () => {
   );
 };
 
-export const LogoMenu = () => {
+export const LogoMenu: FC<props> = ({ dark }) => {
   return (
     <>
       <Image
-        src={LogoWhiteSvg}
+        src={dark ? LogoDarkSvg : LogoWhiteSvg}
         alt="Picture of the author"
         className="h-8 w-auto"
       // width={500} automatically provided

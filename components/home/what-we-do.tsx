@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import CarouselImg01 from "@/public/images/carousel-01.png";
+import Img01 from "@/public/images/stock/istockphoto-939031194-540px.jpg";
 import { Dot } from "lucide-react";
 
 const tabs = [
@@ -9,22 +9,16 @@ const tabs = [
     title: "Smart Matching",
     description:
       "Instantly find the right legal professional for your instruction",
-    img: CarouselImg01,
-    imgAlt: "Carousel image 01",
   },
   {
     title: "Secure Collaboration",
     description:
       "Share documents and communicate with full control and transparency",
-    img: CarouselImg01,
-    imgAlt: "Carousel image 02",
   },
   {
     title: "Built for Growth",
     description:
       "Whether your a small practice, indepndent barrister, or strudent, Jurii scales with you",
-    img: CarouselImg01,
-    imgAlt: "Carousel image 03",
   },
 ];
 
@@ -33,7 +27,7 @@ export default function HomeWhatWeDoSection() {
   return (
     <section>
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="pb-12 md:pb-20">
+        <div className="py-12 md:py-20">
           <div className="flex flex-col items-center justify-between pb-12 md:flex-row md:gap-8 md:pb-20 lg:gap-16">
             {/* Left content */}
             <div className="shrink-0 md:w-[500px] *:pl-7">
@@ -97,14 +91,15 @@ export default function HomeWhatWeDoSection() {
             {/* Right content */}
             <div className="shrink-0 md:w-[540px]" data-aos="fade-up">
               <div className="relative flex flex-col">
-                <div>
+                <figure className="relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-foreground before:via-background/50 before:bg-foreground">
                   <Image
+                    className="opacity-80"
                     width={540}
                     height={520}
-                    src={"https://images.unsplash.com/photo-1622743630729-8af8d81f197d?q=80&w=1048&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
+                    src={Img01}
                     alt="image"
                   />
-                </div>
+                </figure>
               </div>
             </div>
           </div>

@@ -57,13 +57,15 @@ export default function HeroSubpage({
                   videoHeight={videoHeight ?? 1080}
                 />
               ) : (
-                <Image
-                  width={thumbWidth}
-                  height={thumbHeight}
-                  src={thumb}
-                  alt={thumbAlt}
-                  className="rounded-xl"
-                />
+                <figure className="relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-foreground before:via-background/50 before:bg-foreground">
+                  <Image
+                    width={thumbWidth}
+                    height={thumbHeight}
+                    src={thumb}
+                    alt={thumbAlt}
+                    className="rounded-xl"
+                  />
+                </figure>
               )}
             </div>
 

@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import CarouselImg01 from "@/public/images/carousel-01.png";
+import Img01 from "@/public/images/stock/istockphoto-1353222468-540px.jpg";
 import { Dot } from "lucide-react";
 
 const tabs = [
@@ -9,29 +9,21 @@ const tabs = [
     title: "Create Instruction",
     description:
       "Solicitors set up a new instruction with all required details",
-    img: CarouselImg01,
-    imgAlt: "Carousel image 01",
   },
   {
     title: "Smart Matching",
     description:
       "Our system suggests the most suitable barristers based on expertise",
-    img: CarouselImg01,
-    imgAlt: "Carousel image 02",
   },
   {
     title: "Secure Collaboration",
     description:
       "Exchange documents, communicate, and track progress all in one place",
-    img: CarouselImg01,
-    imgAlt: "Carousel image 03",
   },
   {
     title: "Payments & Completion",
     description:
       "Built-in payment and audit trail ensure transparency from start to finish",
-    img: CarouselImg01,
-    imgAlt: "Carousel image 03",
   },
 ];
 
@@ -103,14 +95,15 @@ export default function HomeHowItWorksSection() {
             {/* Right content */}
             <div className="shrink-0 md:w-[540px]" data-aos="fade-up">
               <div className="relative flex flex-col">
-                <div>
+                <figure className="relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-foreground before:via-background/50 before:bg-foreground">
                   <Image
+                    className="opacity-80"
                     width={540}
                     height={520}
-                    src={"https://images.unsplash.com/photo-1587470049607-de08c66f308c?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
+                    src={Img01}
                     alt="image"
                   />
-                </div>
+                </figure>
               </div>
             </div>
           </div>

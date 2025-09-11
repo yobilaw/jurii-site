@@ -5,7 +5,7 @@ import Link from "next/link";
 export default function HeroHome() {
 
   return (
-    <header className="border-b [border-image:linear-gradient(to_right,transparent,--theme(--color-slate-700/.25),transparent)1] mb-12 md:mb-20">
+    <header className="border-b [border-image:linear-gradient(to_right,transparent,--theme(--color-slate-700/.25),transparent)1]">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="py-12 md:py-20">
           <div className="pb-12 text-center md:pb-20">

@@ -43,14 +43,15 @@ export const InfoSection1Partial: FC<InfoSectionProps> = (props) => {
             {/* Right content */}
             <div className={`${props.switchOrder ? "order-first" : "order-last"} shrink-0 md:w-[540px]`} data-aos="fade-up">
               <div className="relative flex flex-col">
-                <div>
+                <figure className="relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-foreground before:via-background/50 before:bg-foreground">
                   <Image
+                    className="opacity-80"
                     width={props.thumbWidth}
                     height={props.thumbHeight}
                     src={props.thumb}
                     alt={props.thumbAlt}
                   />
-                </div>
+                </figure>
               </div>
             </div>
           </div>

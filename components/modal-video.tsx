@@ -33,14 +33,14 @@ export default function ModalVideo({
   return (
     <div className="relative">
       <Dialog>
-        <DialogTrigger>
+        <DialogTrigger asChild>
           <button
-            className="group relative flex items-center justify-center rounded-2xl focus:outline-hidden focus-visible:ring-3 focus-visible:ring-indigo-200"
+            className="group relative flex items-center justify-center rounded-2xl focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
             aria-label="Watch the video"
             data-aos="fade-up"
             data-aos-delay={200}
           >
-            <figure className="relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-gray-900 before:via-indigo-500/20 before:to-gray-900">
+            <figure className="relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-foreground before:via-background/70 before:bg-foreground">
               <Image
                 className="opacity-50 grayscale"
                 src={thumb}
@@ -52,7 +52,7 @@ export default function ModalVideo({
             </figure>
 
             {/* Play icon */}
-            <span className="pointer-events-none absolute p-2.5 before:absolute before:inset-0 before:rounded-full before:bg-gray-950 before:duration-300 group-hover:before:scale-110">
+            <span className="pointer-events-none absolute p-2.5 before:absolute before:inset-0 before:rounded-2xl before:bg-gray-950 before:duration-300 group-hover:before:scale-110">
               <span className="relative flex items-center gap-3">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -75,15 +75,17 @@ export default function ModalVideo({
                       y2={20}
                       gradientUnits="userSpaceOnUse"
                     >
-                      <stop stopColor="#6366F1" />
-                      <stop offset={1} stopColor="#6366F1" stopOpacity=".72" />
+                      <stop stopColor="#3dffb5" />
+                      <stop offset={1} stopColor="#3dffb5" stopOpacity=".72" />
                     </linearGradient>
                   </defs>
                 </svg>
-                <span className="text-sm font-medium leading-tight text-gray-300">
+                <span className="text-md font-medium leading-tight text-background pr-1">
                   Watch Demo
-                  <span className="text-gray-600"> - </span>
+                  {/* 
+                  <span className="text-secondary"> - </span>
                   3:47
+                  */}
                 </span>
               </span>
             </span>

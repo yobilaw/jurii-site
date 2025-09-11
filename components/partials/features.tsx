@@ -40,13 +40,15 @@ export const FeaturesSection: FC<FeatureProps> = (props) => {
             </div>
           </div>
           <div className="flex justify-center pb-4 md:pb-12" data-aos="fade-up">
-            <Image
-              className="max-w-none"
-              src={props.thumb}
-              width={props.thumbWidth}
-              height={props.thumbHeight}
-              alt={props.thumbAlt}
-            />
+            <figure className="relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-foreground before:via-background/50 before:bg-foreground">
+              <Image
+                className="max-w-none opacity-80"
+                src={props.thumb}
+                width={props.thumbWidth}
+                height={props.thumbHeight}
+                alt={props.thumbAlt}
+              />
+            </figure>
           </div>
           {/* Items */}
           <div className="mx-auto grid max-w-sm gap-12 sm:max-w-none sm:grid-cols-2 md:gap-x-14 md:gap-y-16 lg:grid-cols-3">
