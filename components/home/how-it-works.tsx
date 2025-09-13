@@ -2,28 +2,27 @@
 
 import Image from "next/image";
 import Img01 from "@/public/images/stock/istockphoto-1353222468-540px.jpg";
-import { Dot } from "lucide-react";
 
 const tabs = [
   {
     title: "Create Instruction",
     description:
-      "Solicitors set up a new instruction with all required details",
+      "Initiate a new instruction with the required details",
   },
   {
     title: "Smart Matching",
     description:
-      "Our system suggests the most suitable barristers based on expertise",
+      "The platform identifies and suggests barristers whose expertise aligns with the case",
   },
   {
     title: "Secure Collaboration",
     description:
-      "Exchange documents, communicate, and track progress all in one place",
+      "Documents are exchanged, communication is tracked, and progress is monitored, all within one trusted system",
   },
   {
     title: "Payments & Completion",
     description:
-      "Built-in payment and audit trail ensure transparency from start to finish",
+      "Built-in payment systems and a full audit trail ensure that every engagement is concluded with clarity and accountability",
   },
 ];
 
@@ -47,7 +46,7 @@ export default function HomeHowItWorksSection() {
                     From instruction to collaboration in just a few steps
                   </h2>
                   <p className="text-foreground">
-                    Jurii makes legal collaboration seamless by guiding solicitors, barristers, and students through a simple and secure process
+                    From instruction to collaboration in a few measured steps, Jurii provides a secure and transparent process for the legal community.
                   </p>
                 </div>
 
@@ -58,7 +57,6 @@ export default function HomeHowItWorksSection() {
                       <div
                         className='-mx-2 flex gap-2 p-2 text-left'
                       >
-                        <Dot className="" size={32} />
                         <span>
                           <span className="font-semibold text-primary">
                             {tab.title}
@@ -77,9 +75,9 @@ export default function HomeHowItWorksSection() {
                 <p className="mb-4">
                   “Jurii transformed the way I connect with barristers — what used to take days now takes minutes”
                 </p>
-                <div className="flex items-center gap-3">
+                <div className="flex items-center gap-3 italic">
                   <div className="text-sm font-medium text-muted-foreground">
-                    <span>James</span>
+                    <span>Sophie</span>
                     <span className=""> - </span>
                     <a
                       className="text-muted-foreground transition-colors hover:text-primary"

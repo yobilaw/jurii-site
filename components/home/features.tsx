@@ -5,32 +5,32 @@ import Img01 from "@/public/images/stock/istockphoto-1391883596.jpg";
 const featuresList = [
   {
     title: "Smart Matching",
-    description: "Quickly connect with the right barrister or contributor using our intelligent matching system.",
+    description: "Connect with the right counsel or collaborator through an intelligent system that aligns expertise with need",
     icon: <UserIcon />
   },
   {
     title: "Secure Document Sharing",
-    description: "Upload, manage, and share sensitive files with bank-level security and full control",
+    description: "Upload, manage, and exchange sensitive files within a secure framework that ensures confidentiality and control.",
     icon: <FileLockIcon />
   },
   {
     title: "Professional Profiles",
-    description: "Showcase your expertise, experience, and achievements with a Jurii profile — your legal identity online, built for trust and collaboration.",
+    description: "Present your expertise, experience, and achievements through a Jurii profile, a trusted legal identity for collaboration",
     icon: <IdCardIcon />
   },
   {
     title: "Instruction Tracking",
-    description: "Monitor progress at every stage with real-time updates and status visibility",
+    description: "Follow every matter from initiation to completion with real-time updates and transparent progress monitoring",
     icon: <ListCheckIcon />
   },
   {
     title: "Collaboration Hub",
-    description: "Centralized messaging and task management to keep all communication in one place",
+    description: "Centralised messaging and task management keep all communication and coordination in one place",
     icon: <MessageSquareIcon />
   },
   {
     title: "Scalable for All",
-    description: "Whether you’re a solo practitioner, growing firm, or student, Jurii grows with you",
+    description: "Whether a solo practitioner, an established firm, or a student entering the profession, Jurii adapts and grows with you.",
     icon: <LayersIcon />
   },
 ]
@@ -47,9 +47,11 @@ export default function HomeFeatures() {
               </span>
             </div>
             <h2 className="pb-4 text-3xl font-semibold text-foreground md:text-4xl">
-              Built for modern legal collaboration
+              Built for the future of legal collaboration
             </h2>
-            <p className="text-lg">Jurii simplifies complex legal workflows so solicitors, barristers, and students can work together faster, smarter, and more securely — all in one platform.</p>
+            <p className="text-lg">
+              Jurii streamlines complex legal workflows and connects the <br /> legal profession within one secure ecosystem
+            </p>
           </div>
           <div className="flex justify-center pb-12" data-aos="fade-up">
             <figure className="relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-foreground before:via-background/50 before:bg-foreground">

@@ -24,8 +24,11 @@ export default function Home() {
       <CtaSectionPartial>
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="pb-8 text-3xl font-semibold text-background md:text-4xl" data-aos="fade-up">
-            Transform the way you do law
+            Transform the way you practice law
           </h2>
+          <p className="pb-8 text-background ">
+            Begin your journey with Jurii
+          </p>
           <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center space-x-4">
             <div data-aos="fade-up" data-aos-delay={400}>
               <Button variant={'secondary'} size={'lg'} asChild>
@@ -40,7 +43,7 @@ export default function Home() {
               <Button variant={'outline'} size={'lg'} className="text-background" asChild>
                 <Link href="#0">
                   <span className="relative inline-flex items-center">
-                    Book A Demo
+                    Request a Demo
                   </span>
                 </Link>
               </Button>

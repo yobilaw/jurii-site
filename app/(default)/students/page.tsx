@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Metadata } from "next";
 import Link from "next/link";
 import { FeatureListItem, FeaturesSection } from "@/components/partials/features";
-import { BookOpenIcon, Dot, IdCardIcon, MessageSquareIcon, ScaleIcon, TrendingUpIcon, UsersIcon } from "lucide-react";
+import { BookOpenIcon, IdCardIcon, MessageSquareIcon, ScaleIcon, TrendingUpIcon, UsersIcon } from "lucide-react";
 import { InfoSection1Partial } from "@/components/partials/info-section-1";
 import { FourStepsPartial } from "@/components/partials/four-steps";
 import { FaqListItem, FaqSectionPartial } from "@/components/partials/faq-section";
@@ -17,32 +17,32 @@ export const metadata: Metadata = {
 const featuresList: FeatureListItem[] = [
   {
     title: "Learning Resources",
-    description: "Access case studies, insights, and practical guides to strengthen your legal knowledge.",
+    description: "Access case studies, insights, and practical guides designed to strengthen understanding and build legal knowledge",
     icon: <BookOpenIcon />
   },
   {
     title: "Mentorship & Networking",
-    description: "Connect with solicitors, barristers, and peers to gain guidance, mentorship, and build professional relationships",
+    description: "Connect with solicitors, barristers, and peers to receive guidance, mentorship, and form lasting professional relationships",
     icon: <UsersIcon />
   },
   {
     title: "Pro Bono Opportunities",
-    description: "Get involved in supervised pro bono work, giving you valuable experience while contributing to real cases",
+    description: "Participate in supervised pro bono work, gaining valuable experience while contributing to real cases",
     icon: <ScaleIcon />
   },
   {
     title: "Career Profiles",
-    description: "Showcase your background, interests, and aspirations with a Jurii student profile that grows with you",
+    description: "Create a Jurii profile that reflects your background, interests, and aspirations,  evolving with you as your career develops.",
     icon: <IdCardIcon />
   },
   {
     title: "Collaboration Hub",
-    description: "Learn how legal teams work by exploring secure, centralized communication and collaboration tools",
+    description: "Experience how legal teams operate by engaging with secure, centralised communication and collaboration tools",
     icon: <MessageSquareIcon />
   },
   {
     title: "Scalable for Your Journey",
-    description: "Whether you’re just starting law school or preparing for practice, Jurii adapts to support your next step.",
+    description: "Whether at the beginning of law school or preparing to enter practice, Jurii adapts to support each stage of your development",
     icon: <TrendingUpIcon />
   },
 ]
@@ -54,17 +54,17 @@ const painTabs = [
   {
     title: "Limited Practical Experience",
     description:
-      "Classroom learning alone doesn’t prepare students for real-world legal collaboration.",
+      "Classroom study alone does not prepare students for the realities of legal collaboration",
   },
   {
     title: "Lack of Professional Connections",
     description:
-      "Without strong networks, it’s difficult to access mentorship or future career opportunities.",
+      "Without established networks, access to mentorship and future opportunities remains limited",
   },
   {
     title: "Unclear Career Pathways",
     description:
-      "Many students feel unsure how to transition from study into practice, leaving them unprepared for the demands of the profession.",
+      "The transition from study to practice is often uncertain, leaving students unprepared for the profession’s demands",
   },
 ];
 
@@ -72,36 +72,36 @@ const solutionTabs = [
   {
     title: "Practical Exposure",
     description:
-      "Gain hands-on experience through simulated and real-world collaboration opportunities.",
+      "Engage in both simulated and real-world collaboration, gaining insight into the realities of legal practice",
   },
   {
     title: "Build Your Network",
     description:
-      "Connect with solicitors, barristers, and other students to grow relationships that support your career.",
+      "Connect with solicitors, barristers, and peers in a trusted environment that supports long-term professional growth",
   },
   {
     title: "Career Readiness",
     description:
-      "Access resources, insights, and mentorship to prepare for life beyond university and stand out in a competitive field.",
+      "Access guidance, resources, and mentorship to prepare for life beyond university with confidence and clarity",
   },
 ];
 
 const howItWorkCards = [
   {
-    title: "Create Your Student Profile",
-    description: "Set up your Jurii profile to showcase your background, interests, and career goals.",
+    title: "Create Your Profile",
+    description: "Establish a Jurii profile that reflects your background, interests, and career aspirations",
   },
   {
     title: "Access Resources",
-    description: "Explore learning materials, case studies, and insights designed to build real-world skills.",
+    description: "Explore materials, case studies, and insights designed to build practical understanding beyond the classroom",
   },
   {
     title: "Connect with Professionals",
-    description: "Network with solicitors, barristers, and peers to gain guidance and mentorship.",
+    description: "Engage with solicitors, barristers, and peers in a secure environment that fosters guidance and mentorship",
   },
   {
-    title: "Build Career-Ready Skills",
-    description: "Participate in collaborative opportunities and gain practical exposure that gives you a head start in your legal career.",
+    title: "Develop Career-Ready Skills",
+    description: "Take part in collaborative opportunities that provide the practical foundation for entry into the profession",
   },
 ]
 
@@ -109,27 +109,27 @@ const howItWorkCards = [
 const faqList: FaqListItem[] = [
   {
     question: "What can I use Jurii for as a student?",
-    answer: "Jurii helps students gain practical exposure through resources, pro bono opportunities, and networking with solicitors and barristers",
+    answer: "Jurii provides practical exposure through resources, pro bono opportunities, and networking with solicitors and barristers",
   },
   {
     question: "Can I get involved in real cases?",
-    answer: "Yes. While students don’t manage instructions directly, you can take part in supervised pro bono work and learning opportunities that give you real-world insight",
+    answer: "Yes. While students do not manage instructions directly, you may participate in supervised pro bono work and learning opportunities that provide real-world insight",
   },
   {
     question: "How will Jurii help me prepare for my career?",
-    answer: "Jurii provides access to mentorship, professional networking, and tools that help you understand solicitor–barrister collaboration, making you career-ready.",
+    answer: "Jurii offers access to mentorship, professional networks, and collaborative tools that build understanding of solicitor–barrister practice and support career readiness",
   },
   {
     question: "Do I need experience to join Jurii?",
-    answer: "No prior experience is needed. Jurii is designed to support students at all stages — from first-year law students to those about to enter practice",
+    answer: "No prior experience is required. Jurii is designed to support students at all stages — from first-year study to the point of entering practice",
   },
   {
     question: "Will my data and activity be secure?",
-    answer: "Absolutely. All profiles, communications, and documents are protected with bank-level encryption, ensuring your privacy and security.",
+    answer: "All profiles, communications, and documents are encrypted and safeguarded within a system built for confidentiality and security",
   },
   {
     question: "Is Jurii free for students?",
-    answer: "Yes. Jurii offers free access to students so you can focus on building skills and connections without financial barriers",
+    answer: "Yes. Jurii offers free access for students so that skills and connections can be developed without financial barriers",
   },
 ]
 
@@ -145,9 +145,7 @@ export default function StudentsHome() {
         video="/videos/video.mp4"
       >
         <p className="text-xl text-gray-400 mb-8">
-          Jurii gives law students access to resources, mentoring opportunities, and real-world exposure
-          to solicitor–barrister collaboration. Build your network, gain practical experience,
-          and get a head start in your legal journey.
+          Jurii gives law students access to resources, mentoring opportunities, and real-world exposure to the work of solicitors and barristers. Within a secure and trusted platform, students can build networks and take confident steps toward their future in law.
         </p>
 
         <div className="max-w-xs mx-auto sm:max-w-none sm:flex sm:justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4">
@@ -169,9 +167,7 @@ export default function StudentsHome() {
         switchOrder={true}
       >
         <p className="text-foreground pb-4">
-          For law students, building a career is about more than lectures and textbooks —
-          it’s about gaining practical exposure, networking with professionals, and standing out in a
-          competitive field. Yet many students struggle to find the right opportunities to grow.
+          For law students, preparing for a career in practice requires more than lectures and textbooks. It demands practical exposure, professional networks, and clarity in career pathways. Yet many students struggle to find meaningful opportunities for growth
         </p>
 
         {/* Buttons */}
@@ -181,7 +177,6 @@ export default function StudentsHome() {
               <div
                 className='-mx-2 flex gap-2 p-2 text-left'
               >
-                <Dot className="" size={32} />
                 <span>
                   <span className="font-semibold text-primary">
                     {tab.title}
@@ -197,10 +192,11 @@ export default function StudentsHome() {
         </div>
         <div className="pt-4">
           <p className="mb-4">
-            “Jurii gave me opportunities to connect with real legal professionals and gain practical insights I couldn’t get at university”
+            “Jurii gave me the chance to connect with legal professionals and gain practical insight that study alone could not provide”
           </p>
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 italic">
             <div className="text-sm font-medium text-muted-foreground">
+              <span>Zara</span>
               <span className=""> - </span>
               <a
                 className="text-muted-foreground transition-colors hover:text-primary"
@@ -222,8 +218,7 @@ export default function StudentsHome() {
         thumbHeight={520}
       >
         <p className="text-foreground pb-4">
-          Jurii was created to give law students the practical experience and connections they need to succeed.
-          By opening access to resources, mentors, and real-world collaboration, Jurii helps students bridge the gap between education and practice.
+          Jurii was created to provide law students with the practical exposure and professional connections essential for a career in practice. By opening access to resources, mentoring, and collaborative opportunities, the platform helps bridge the gap between study and profession
         </p>
 
         {/* Buttons */}
@@ -233,7 +228,6 @@ export default function StudentsHome() {
               <div
                 className='-mx-2 flex gap-2 p-2 text-left'
               >
-                <Dot className="" size={32} />
                 <span>
                   <span className="font-semibold text-primary">
                     {tab.title}
@@ -249,16 +243,17 @@ export default function StudentsHome() {
         </div>
         <div className="pt-4">
           <p className="mb-4">
-            “Jurii gave me opportunities to connect with professionals and gain the kind of practical knowledge I’d never find in a classroom”
+            “Jurii enabled me to connect with professionals and gain practical knowledge that study alone could not provide”
           </p>
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 italic">
             <div className="text-sm font-medium text-muted-foreground">
+              <span>Anna</span>
               <span className=""> - </span>
               <a
                 className="text-muted-foreground transition-colors hover:text-primary"
                 href="#0"
               >
-                Early Access Solicitor
+                Early Access Law Student
               </a>
             </div>
           </div>
@@ -267,44 +262,40 @@ export default function StudentsHome() {
 
       <FourStepsPartial
         sectionTitle="How It Works for Law Students"
-        title="From learning to networking — everything made easier."
+        title="From study to practice- everything made easier"
         list={howItWorkCards}
       >
         <p className="text-lg">
-          Jurii helps law students bridge the gap between university and practice.
-          From accessing resources to connecting with professionals, every step is
-          designed to give you practical exposure and career confidence.
+          Jurii gives students a defined path into the profession. Through resources, networks, and collaboration, the platform delivers practical experience and the assurance to begin a career in law with confidence
         </p>
       </FourStepsPartial>
 
       <FeaturesSection
         sectionTitle="Features for Law Students"
-        title="Built to give you experience, exposure, and a head start in your career"
+        title="Designed to provide experience, exposure, and preparation for practice"
         list={featuresList}
         thumb={"https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
         thumbAlt="solicitor-features"
         thumbWidth={1104}
         thumbHeight={384}
       >
-        Jurii helps students go beyond textbooks by connecting them with real-world legal professionals, practical opportunities, and career-building resources.
+        Jurii helps students move beyond textbooks into real-world engagement. The platform connects students with legal professionals, practical opportunities, and resources that support the transition into the profession
       </FeaturesSection>
       <FaqSectionPartial
         sectionTitle="FAQs"
         title="Frequently Asked Questions (Law Students)"
         list={faqList}
       >
-        We know students often wonder how Jurii can help them gain experience and prepare for their careers.
-        That’s why we’ve designed Jurii to be simple, supportive, and focused on building your future in law.
-        Here are answers to the most common questions students ask before getting started.
+        We recognise that students often ask how Jurii can help them gain experience and prepare for the profession. Jurii was designed to be simple, supportive, and focused on building readiness for practice. Here are answers to the questions most often raised.
+
       </FaqSectionPartial>
       <CtaSectionPartial>
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="pb-8 text-3xl font-semibold text-background md:text-4xl" data-aos="fade-up">
-            Ready to take the next step in your legal journey?
+            Ready to Take the Next Step?
           </h2>
           <p className="pb-8 text-background ">
-            Jurii helps law students gain practical exposure, connect with legal professionals,
-            and build the skills needed for a successful career. Join today and start preparing for the future of law
+            Jurii provides law students with practical exposure, connections to legal professionals, and the skills required for entry into the profession. Join today and prepare with confidence for the future of law
           </p>
           <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center space-y-4 sm:space-y-0 sm:space-x-4">
             <div data-aos="fade-up" data-aos-delay={400}>

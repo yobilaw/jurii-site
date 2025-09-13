@@ -2,23 +2,22 @@
 
 import Image from "next/image";
 import Img01 from "@/public/images/stock/istockphoto-939031194-540px.jpg";
-import { Dot } from "lucide-react";
 
 const tabs = [
   {
     title: "Smart Matching",
     description:
-      "Instantly find the right legal professional for your instruction",
+      "Jurii makes it possible to identify the right legal professional for each instruction with speed and precision",
   },
   {
     title: "Secure Collaboration",
     description:
-      "Share documents and communicate with full control and transparency",
+      "Documents and communication can be shared with full transparency, ensuring control and confidence at every stage.",
   },
   {
     title: "Built for Growth",
     description:
-      "Whether your a small practice, indepndent barrister, or strudent, Jurii scales with you",
+      "From small practices to independent barristers to students, Jurii provides a structure that grows with you.",
   },
 ];
 
@@ -39,11 +38,11 @@ export default function HomeWhatWeDoSection() {
               <div className="relative mb-6">
                 <div className="mb-4">
                   <h2 className="pb-4 text-3xl font-semibold text-foreground md:text-4xl">
-                    Simplify legal collaboration &amp; unlock new opportunities
+                    Simplify legal collaboration &amp; expaning opportunities
                   </h2>
                   <p className="text-foreground">
-                    Jurii makes it easy for legal professionals connect, share work securely, and collaborate without friction.
-                    Behind the scenes, our platform handles the heavey lifting -compliance, payments, and secure communication - so you can focus on the work that matters.
+                    Jurii enables legal professionals to connect, share work securely, and collaborate without friction.
+                    Behind the scenes, the platform manages the complex demands of compliance, payments, and secure communication, so that attention can remain on the work that matters most
                   </p>
                 </div>
 
@@ -54,7 +53,6 @@ export default function HomeWhatWeDoSection() {
                       <div
                         className='-mx-2 flex gap-2 p-2 text-left'
                       >
-                        <Dot className="" size={32} />
                         <span>
                           <span className="font-semibold text-primary">
                             {tab.title}
@@ -71,9 +69,9 @@ export default function HomeWhatWeDoSection() {
               </div>
               <div>
                 <p className="mb-4">
-                  “Jurii is a game-changer. It cut my instruction process from days to hours, while giving me full visibility and peace of mind”
+                  “Jurii transformed the way I manage instructions — reducing a process that once took days to only hours, while giving me complete visibility and peace of mind”
                 </p>
-                <div className="flex items-center gap-3">
+                <div className="flex items-center gap-3 italic">
                   <div className="text-sm font-medium text-muted-foreground">
                     <span>James</span>
                     <span className=""> - </span>

@@ -29,7 +29,7 @@ export default function SolicitorsHome() {
             {/* Section header */}
             <div className="max-w-3xl mx-auto text-center pb-16">
               <h1 className="text-4xl font-semibold md:pb-5 md:text-5xl">
-                We are reshaping the future of the legal industry
+                Law. Just, Differently.
               </h1>
             </div>
 
@@ -76,27 +76,62 @@ export default function SolicitorsHome() {
               <div className="text-lg text-foreground">
                 <h2 className="text-3xl font-semibold mb-4">Our Story</h2>
                 <p className="mb-8 text-justify">
-                  Our story began with a simple idea - to use technology to build a bridge to improve access to justice. Working with legal
-                  professionals, we saw first-hand how the traditional global legal system often left people feeling confused, overwhelmed and in a
-                  state of injustice. We knew things needed to change for the better.
+                  Jurii began with a simple conviction: technology should serve as a bridge to improve access to justice
+                  and strengthen the practice of law. In working closely with legal professionals, we saw how the global
+                  system often left clients uncertain and practitioners constrained. We set out to create something better
                 </p>
                 <p className="mb-8 text-justify">
-                  We started by developing a legal tech platform that would connect companies with law firms as well as allow for law firms to refer
-                  their clients to other law firms in a more streamlined and efficient way. Our main concern was trust and security, which is why we
-                  came up with a unique smart contract approach the locked payments and contracts together to allow for both parties to feel confident
-                  that their efforts will be rewarded.
+                  Our first step was to design a platform that allowed companies to connect with law firms, and law firms
+                  to collaborate with one another more efficiently. From the outset, trust and security were central.
+                  Jurii’s smart contract approach links agreements and payments together, giving both sides the assurance
+                  that their commitments will be respected
                 </p>
                 <p className="mb-8 text-justify">
-                  As we grow, we will continue to innovate and push the boundaries of technology to enhance the user experience. We look to integrating
-                  cutting edge technology including ai and machine learning to make sure our platform becomes even more efficient and effective. We also
-                  look to expand our offerings to include a wider range of services to make our platform an integral part of our users workflow.
+                  As we grow, we continue to refine and extend the platform. Emerging technologies, from intelligent search
+                  to machine learning, are applied not for novelty, but for clarity and efficiency. Our ambition is to make
+                  Jurii an integral part of professional workflow: a trusted infrastructure for collaboration across borders
                 </p>
                 <p className="mb-8 text-justify">
-                  We would love to welcome you to join our growing global legal network and start building stronger relationships today. Our pledge to
-                  you is that you can be sure we will not be in competition with your business, we are your partners to expanding your business to a new
-                  open global legal market
+                  We invite you to be part of this work. Jurii does not compete with the profession; it exists to support it.
+                  Our role is to expand opportunity, strengthen trust, and open a global market for legal practice.
                 </p>
                 <p className="mb-8 font-bold">The Jurii Team</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+          <div className="pb-12 md:pb-20">
+            <div className="max-w-3xl mx-auto">
+              <div className="text-lg text-foreground">
+                <h2 className="text-3xl font-semibold mb-4">Our Mission</h2>
+                <p className="mb-8 text-justify">
+                  Jurii exists to strengthen the foundations of legal practice. By combining technology with trust, we create
+                  a secure space where lawyers, firms, and clients can work together across borders.
+                  Our mission is simple: to make collaboration clearer, justice more accessible, and opportunity truly global.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+          <div className="pb-12 md:pb-20">
+            <div className="max-w-3xl mx-auto">
+              <div className="text-lg text-foreground">
+                <h2 className="text-3xl font-semibold mb-4">Looking Ahead</h2>
+                <p className="mb-8 text-justify">
+                  Jurii is more than a platform. It is a commitment to reshaping the way the legal profession connects, collaborates,
+                  and grows. As we expand, our focus remains clear: to build trust, to strengthen access to justice,
+                  and to create an open global market for legal practice.
+                </p>
+                <p className="mb-8 text-justify">
+                  We invite lawyers, firms, and clients to join us in this work, not as competitors, but as partners
+                  in building a more connected and accountable profession.
+                </p>
               </div>
             </div>
           </div>
@@ -105,10 +140,11 @@ export default function SolicitorsHome() {
       <CtaSectionPartial>
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="pb-8 text-3xl font-semibold text-background md:text-4xl" data-aos="fade-up">
-            Want to be part of the journey?
+            Redefining law, together
           </h2>
           <p className="pb-8 text-background ">
-            We are always open to talk to great people who want to help us shape the future of work, and we have job openings all over the world.
+            We welcome conversations with people who share our vision for the future of legal practice.
+            Jurii is growing, and we are looking for talent across the world to help us build and strengthen this work
           </p>
           <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center space-y-4 sm:space-y-0 sm:space-x-4">
             <div data-aos="fade-up" data-aos-delay={400}>

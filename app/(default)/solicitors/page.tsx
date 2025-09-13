@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Metadata } from "next";
 import Link from "next/link";
 import { FeatureListItem, FeaturesSection } from "@/components/partials/features";
-import { Dot, FileLockIcon, IdCardIcon, LayersIcon, ListCheckIcon, MessageSquareIcon, UserIcon } from "lucide-react";
+import { FileLockIcon, IdCardIcon, LayersIcon, ListCheckIcon, MessageSquareIcon, UserIcon } from "lucide-react";
 import { InfoSection1Partial } from "@/components/partials/info-section-1";
 import { FourStepsPartial } from "@/components/partials/four-steps";
 import { FaqListItem, FaqSectionPartial } from "@/components/partials/faq-section";
@@ -17,88 +17,88 @@ export const metadata: Metadata = {
 const featuresList: FeatureListItem[] = [
   {
     title: "Smart Barrister Matching",
-    description: "Instantly connect with the most suitable barrister based on expertise, availability, and case type",
+    description: "Connect with the barrister best suited to each case, aligned by expertise, availability, and subject matter",
     icon: <UserIcon />
   },
   {
     title: "Secure Document Sharing",
-    description: "Upload, manage, and share sensitive files with bank-level security and full control",
+    description: "Upload, manage, and share sensitive files within a framework designed for confidentiality and control",
     icon: <FileLockIcon />
   },
   {
     title: "Professional Profiles",
-    description: "Showcase your expertise, experience, and achievements with a Jurii profile — your legal identity online, built for trust and collaboration.",
+    description: "Present your expertise, experience, and achievements through a Jurii profile — your trusted legal identity for collaboration",
     icon: <IdCardIcon />
   },
   {
     title: "Instruction Tracking",
-    description: "Monitor progress at every stage with real-time updates and status visibility",
+    description: "Monitor progress at every stage with real-time updates and transparent visibility",
     icon: <ListCheckIcon />
   },
   {
     title: "Centralized Collaboration",
-    description: "Keep all case communication, messaging, and documents in one secure hub — no more scattered emails",
+    description: "Keep all communication, messaging, and documents within one secure hub, ensuring clarity and order in every case",
     icon: <MessageSquareIcon />
   },
   {
     title: "Scalable for Your Practice",
-    description: "Whether you’re a solo solicitor or part of a growing firm, Jurii adapts to your workflow",
+    description: "Whether a sole practitioner or part of a growing firm, Jurii adapts to the scale and rhythm of your work.",
     icon: <LayersIcon />
   },
 ]
 
 const painTabs = [
   {
-    title: "Finding the Right Barrister",
+    title: "The Search for Counsel",
     description:
-      "Searching through contacts or relying on word of mouth wastes valuable time",
+      "Relying on personal contacts or informal networks consumes time and offers no guarantee of fit",
   },
   {
-    title: "Manual, Time-Consuming Workflows",
+    title: "Fragmented Workflows",
     description:
-      "Endless emails, scattered documents, and phone calls make collaboration inefficient",
+      "Emails, scattered documents, and phone calls make collaboration cumbersome and prone to error",
   },
   {
-    title: "Lack of Visibility",
+    title: "Limited Visibility",
     description:
-      "Once an instruction is sent, tracking progress becomes difficult, leaving both solicitors and clients in the dark",
+      "Once an instruction is sent, progress is difficult to track, leaving both solicitors and clients without clarity",
   },
 ];
 
 const solutionTabs = [
   {
-    title: "Smart Barrister Matching",
+    title: "Intelligent Barrister Matching",
     description:
-      "Instantly connect with the right barrister based on expertise, availability, and case type",
+      "Connect with counsel whose expertise, availability, and case profile align with the instruction",
   },
   {
     title: "Streamlined Collaboration",
     description:
-      "Replace endless emails and phone calls with secure, centralized messaging and document sharing",
+      "Replace fragmented emails and phone calls with secure, centralised messaging and document exchange",
   },
   {
-    title: "Full Instruction Visibility",
+    title: "Instruction Visibility",
     description:
-      "Track every stage of the instruction with real-time updates, giving you and your clients peace of mind",
+      "Follow every stage of the instruction with real-time updates, giving both solicitors and clients confidence throughout",
   },
 ];
 
 const howItWorkCards = [
   {
     title: "Submit Your Instruction",
-    description: "Easily create and send an instruction through Jurii. Share case details and upload documents securely, all in one place.",
+    description: "Create and send an instruction through Jurii. Share case details and upload documents securely in one place",
   },
   {
-    title: "Get Matched with Barrister",
-    description: "Our smart matching system connects you instantly with the barrister best suited to your case, based on expertise and availability.",
+    title: "Match with the Right Barrister",
+    description: "Jurii’s intelligent system identifies and connects you with the barrister best suited to the case, based on expertise and availability",
   },
   {
     title: "Collaborate Securely",
-    description: "Work with your barrister in a centralized hub. Share updates, manage documents, and track progress with full visibility at every stage.",
+    description: "Communicate, exchange documents, and track progress through a centralised platform, with full visibility at every stage",
   },
   {
-    title: "Deliver Results with Confidence",
-    description: "Receive work securely, manage payments through Jurii, and deliver better outcomes for your clients with less admin stress.",
+    title: "Deliver with Confidence",
+    description: "Receive work securely, manage payments with assurance, and provide clients with outcomes grounded in clarity and accountability.",
   },
 ]
 
@@ -106,27 +106,27 @@ const howItWorkCards = [
 const faqList: FaqListItem[] = [
   {
     question: "What types of cases can I use Jurii for?",
-    answer: "Jurii supports a wide range of instructions — from commercial disputes and family matters to criminal cases. Our smart matching system helps connect you with the right barrister for your specific needs.",
+    answer: "Jurii supports a wide range of instructions ranging from commercial disputes and family matters to criminal cases. The matching system identifies barristers whose expertise is suited to the specific requirements of each case.",
   },
   {
     question: "How quickly can I find a barrister?",
-    answer: "With Jurii’s intelligent matching, you can receive recommendations within minutes of submitting your instruction. No more waiting days for referrals.",
+    answer: "Recommendations are provided within minutes of submitting an instruction, reducing the delays of traditional referral processes",
   },
   {
     question: "Can I track the progress of my instruction?",
-    answer: "Yes. Every instruction comes with real-time tracking so you always know the current status, next steps, and deadlines.",
+    answer: "Yes. Each instruction includes real-time tracking so you can monitor status, next steps, and deadlines at any stage.",
   },
   {
     question: "Is my client’s data secure?",
-    answer: "Absolutely. All documents and communications are encrypted with bank-level security, giving you and your clients complete peace of mind.",
+    answer: "All documents and communications are encrypted and safeguarded within a secure framework, giving both solicitors and clients confidence in confidentiality",
   },
   {
     question: "How are payments handled?",
-    answer: "Jurii manages payments through a secure escrow system. Funds are released only once the work is completed, protecting both you and your barrister.",
+    answer: "Jurii manages payments through an escrow system. Funds are released only when the work is completed, protecting both solicitor and barrister.",
   },
   {
     question: "Can I invite my whole firm to use Jurii?",
-    answer: "Yes. Whether you’re a solo practitioner or part of a larger firm, Jurii is designed to scale with your practice.",
+    answer: "Yes. Jurii is designed to scale, whether for a sole practitioner or a larger firm",
   },
 ]
 
@@ -142,9 +142,8 @@ export default function SolicitorsHome() {
         video="/videos/video.mp4"
       >
         <p className="text-xl text-gray-400 mb-8">
-          Jurii takes the stress out of finding and working with barristers.
-          From smart matching and secure document sharing to built-in payments,
-          Jurii helps solicitors streamline instructions and focus on client success.
+          Jurii removes the uncertainty from finding and working with barristers. With intelligent matching, secure document exchange, and integrated payments, the platform allows solicitors to manage instructions with clarity and deliver the best outcomes for their clients. At the same time, it preserves the values of trust, accountability, and professionalism that define legal practice.
+
         </p>
 
         <div className="max-w-xs mx-auto sm:max-w-none sm:flex sm:justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4">
@@ -152,7 +151,7 @@ export default function SolicitorsHome() {
             <Link href="#0">Start Your First Instruction</Link>
           </Button>
           <Button variant="secondary" size="lg" className="w-full sm:w-auto" asChild>
-            <Link href="#0">Book A Demo</Link>
+            <Link href="#0">Request a Demo</Link>
           </Button>
         </div>
       </HeroSubpage>
@@ -166,8 +165,7 @@ export default function SolicitorsHome() {
         switchOrder={true}
       >
         <p className="text-foreground pb-4">
-          For solicitors, every instruction comes with pressure: time, accuracy, and client expectations.
-          Yet the process of finding the right barrister and managing collaboration often slows everything down.
+          For solicitors, every instruction carries pressure: time, accuracy, and client expectation. Yet the process of finding the right barrister and managing collaboration often creates delays and uncertainty
         </p>
 
         {/* Buttons */}
@@ -177,7 +175,6 @@ export default function SolicitorsHome() {
               <div
                 className='-mx-2 flex gap-2 p-2 text-left'
               >
-                <Dot className="" size={32} />
                 <span>
                   <span className="font-semibold text-primary">
                     {tab.title}
@@ -193,10 +190,11 @@ export default function SolicitorsHome() {
         </div>
         <div className="pt-4">
           <p className="mb-4">
-            “Before Jurii, I spent hours chasing updates and coordinating with barristers. Now, I have full visibility and more time for my clients.”
+            “Before Jurii, hours were lost to chasing updates. Now I have full visibility and more time for my clients”
           </p>
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 italic">
             <div className="text-sm font-medium text-muted-foreground">
+              <span>Adam</span>
               <span className=""> - </span>
               <a
                 className="text-muted-foreground transition-colors hover:text-primary"
@@ -218,8 +216,7 @@ export default function SolicitorsHome() {
         thumbHeight={520}
       >
         <p className="text-foreground pb-4">
-          Jurii was built to remove the bottlenecks in solicitor–barrister collaboration.
-          From finding the right barrister to managing instructions securely, everything is simplified and streamlined in one platform.
+          Jurii was created to remove the bottlenecks in solicitor–barrister collaboration. From identifying the right counsel to managing instructions securely, the platform brings the entire process into one clear, reliable system
         </p>
 
         {/* Buttons */}
@@ -229,7 +226,6 @@ export default function SolicitorsHome() {
               <div
                 className='-mx-2 flex gap-2 p-2 text-left'
               >
-                <Dot className="" size={32} />
                 <span>
                   <span className="font-semibold text-primary">
                     {tab.title}
@@ -245,10 +241,11 @@ export default function SolicitorsHome() {
         </div>
         <div className="pt-4">
           <p className="mb-4">
-            “Jurii has completely changed the way I manage instructions. I save hours on admin and always know exactly where my cases stand.”
+            “Jurii has transformed the way I manage instructions. Hours once lost to administration are regained, and I always know exactly where my cases stand”
           </p>
           <div className="flex items-center gap-3">
             <div className="text-sm font-medium text-muted-foreground">
+              <span>Sarah</span>
               <span className=""> - </span>
               <a
                 className="text-muted-foreground transition-colors hover:text-primary"
@@ -267,9 +264,8 @@ export default function SolicitorsHome() {
         list={howItWorkCards}
       >
         <p className="text-lg">
-          Jurii takes the hassle out of managing instructions.
-          From creating a case to receiving results, everything is streamlined in one secure platform.
-          Save hours of admin and keep your focus where it matters — on your clients.
+          From instruction to outcome , Jurii brings the process into one secure, reliable system.
+          By simplifying administration and enhancing visibility, the platform allows solicitors to keep their focus where it belongs: on their clients
         </p>
       </FourStepsPartial>
 
@@ -282,16 +278,14 @@ export default function SolicitorsHome() {
         thumbWidth={1104}
         thumbHeight={384}
       >
-        Jurii gives solicitors the tools to quickly find the right barrister, manage cases securely, and deliver better results for clients — all in one streamlined platform.
+        Jurii provides solicitors with a single, secure ecosystem to identify the right barrister, manage cases with clarity, and deliver stronger outcomes for clients.
       </FeaturesSection>
       <FaqSectionPartial
         sectionTitle="FAQs"
         title="Frequently Asked Questions (Solicitors)"
         list={faqList}
       >
-        We know solicitors often have questions when adopting new technology.
-        That’s why we’ve made Jurii simple, transparent, and tailored to the way you work.
-        From security and payments to case tracking and firm-wide access, here are answers to the most common questions solicitors ask before getting started.
+        We recognise that adopting new technology raises important questions. Jurii has been designed to be simple, transparent, and aligned with the way solicitors work. From security and payments to case tracking and firm-wide access, here are answers to the questions most often asked
       </FaqSectionPartial>
       <CtaSectionPartial>
         <div className="mx-auto max-w-3xl text-center">
@@ -299,7 +293,7 @@ export default function SolicitorsHome() {
             Ready to simplify your instructions?
           </h2>
           <p className="pb-8 text-background ">
-            Jurii makes it effortless to connect with the right barrister, manage your cases, and deliver results faster. Start your first instruction today and see the difference.
+            Jurii gives solicitors a single, secure system to find the right barrister, manage cases with clarity, and deliver stronger outcomes for clients. Start your first instruction today
           </p>
           <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center space-y-4 sm:space-y-0 sm:space-x-4">
             <div data-aos="fade-up" data-aos-delay={400}>
@@ -315,7 +309,7 @@ export default function SolicitorsHome() {
               <Button variant={'outline'} size={'lg'} className="text-background w-full sm:w-auto" asChild>
                 <Link href="#0">
                   <span className="relative inline-flex items-center">
-                    Book A Demo
+                    Request a Demo
                   </span>
                 </Link>
               </Button>
