@@ -8,6 +8,10 @@ import { InfoSection1Partial } from "@/components/partials/info-section-1";
 import { FourStepsPartial } from "@/components/partials/four-steps";
 import { FaqListItem, FaqSectionPartial } from "@/components/partials/faq-section";
 import { CtaSectionPartial } from "@/components/partials/ctas/cta";
+import solicitor2 from "@/public/images/stock/solicitor2.jpg";
+import painSectionImg from "@/public/images/stock/istockphoto-2193516061-540px.jpg";
+import solutionSectionImg from "@/public/images/stock/istockphoto-1067351778-540px.jpg";
+import featureSectionImg from "@/public/images/stock/istockphoto-1340018562.jpg";
 
 export const metadata: Metadata = {
   title: "Solcitors",
@@ -135,7 +139,7 @@ export default function SolicitorsHome() {
     <>
       <HeroSubpage
         title="Secure, efficient collaboration with trusted barristers"
-        thumb="https://images.unsplash.com/photo-1733348137479-2e726d326d9b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        thumb={solicitor2}
         thumbWidth={540}
         thumbHeight={520}
         thumbAlt="Modal video thumbnail"
@@ -158,7 +162,7 @@ export default function SolicitorsHome() {
       <InfoSection1Partial
         sectionTitle="Pains"
         title="The Challenges Solicitors Face"
-        thumb={"https://images.unsplash.com/photo-1622743630729-8af8d81f197d?q=80&w=1048&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
+        thumb={painSectionImg}
         thumbAlt="solicitor-features"
         thumbWidth={540}
         thumbHeight={520}
@@ -210,7 +214,7 @@ export default function SolicitorsHome() {
       <InfoSection1Partial
         sectionTitle="Solution"
         title="How Jurii Helps Solicitors"
-        thumb={"https://images.unsplash.com/photo-1622743630729-8af8d81f197d?q=80&w=1048&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
+        thumb={solutionSectionImg}
         thumbAlt="solicitor-features"
         thumbWidth={540}
         thumbHeight={520}
@@ -273,10 +277,10 @@ export default function SolicitorsHome() {
         sectionTitle="Features for Solicitors"
         title="Built to simplify your instruction process"
         list={featuresList}
-        thumb={"https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
+        thumb={featureSectionImg}
         thumbAlt="solicitor-features"
-        thumbWidth={1104}
-        thumbHeight={384}
+        thumbWidth={1100}
+        thumbHeight={400}
       >
         Jurii provides solicitors with a single, secure ecosystem to identify the right barrister, manage cases with clarity, and deliver stronger outcomes for clients.
       </FeaturesSection>

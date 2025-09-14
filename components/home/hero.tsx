@@ -1,6 +1,7 @@
 import ModalVideo from "../modal-video";
 import { Button } from "../ui/button";
 import Link from "next/link";
+import Img01 from "@/public/images/stock/istockphoto-1195630162.jpg";
 
 export default function HeroHome() {
 
@@ -40,8 +41,9 @@ export default function HeroHome() {
           </div>
 
           {/* Modal video */}
+
           <ModalVideo
-            thumb={"https://images.unsplash.com/photo-1655720828018-edd2daec9349?q=80&w=3864&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
+            thumb={Img01}
             thumbWidth={1104}
             thumbHeight={576}
             thumbAlt="Modal video thumbnail"

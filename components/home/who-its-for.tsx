@@ -1,23 +1,27 @@
 import Image from "next/image";
 import Spotlight from "@/components/spotlight";
+import solicitor from "@/public/images/stock/solicitor.jpg";
+import solicitor2 from "@/public/images/stock/solicitor2.jpg";
+import barrister from "@/public/images/stock/barrister2.jpg";
+import student from "@/public/images/stock/student5.jpg";
 
 const cards = [
   {
     title: "Solicitors",
     description: "Find and engage the right barrister for each instruction. Share documents securely, monitor progress, and manage payments — all within one trusted system.",
-    image: "https://images.unsplash.com/photo-1733348137479-2e726d326d9b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    image: solicitor2,
     url: "/solicitors",
   },
   {
     title: "Barristers",
     description: "Receive verified instructions, present your expertise to a wider audience, and collaborate with solicitors through a transparent platform that guarantees both clarity and accountability.",
-    image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    image: barrister,
     url: "/barristers",
   },
   {
     title: "Law Students",
     description: "Access resources, build your network, and gain practical exposure to legal collaboration — giving your career an early foundation in the realities of practice.",
-    image: "https://images.unsplash.com/photo-1717654298160-d0a8f45df1fc?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    image: student,
     url: "/students",
   },
 ]

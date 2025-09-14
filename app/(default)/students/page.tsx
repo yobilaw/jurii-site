@@ -8,6 +8,10 @@ import { InfoSection1Partial } from "@/components/partials/info-section-1";
 import { FourStepsPartial } from "@/components/partials/four-steps";
 import { FaqListItem, FaqSectionPartial } from "@/components/partials/faq-section";
 import { CtaSectionPartial } from "@/components/partials/ctas/cta";
+import student from "@/public/images/stock/student5.jpg";
+import painSectionImg from "@/public/images/stock/istockphoto-1480254699-540px.jpg";
+import solutionSectionImg from "@/public/images/stock/istockphoto-1067351778-540px.jpg";
+import featureSectionImg from "@/public/images/stock/istockphoto-2173915109.jpg";
 
 export const metadata: Metadata = {
   title: "Students",
@@ -138,7 +142,7 @@ export default function StudentsHome() {
     <>
       <HeroSubpage
         title="Learn, connect, and prepare for your legal career"
-        thumb="https://images.unsplash.com/photo-1717654298160-d0a8f45df1fc?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        thumb={student}
         thumbWidth={540}
         thumbHeight={520}
         thumbAlt="Modal video thumbnail"
@@ -160,7 +164,7 @@ export default function StudentsHome() {
       <InfoSection1Partial
         sectionTitle="Pains"
         title="The Challenges Law Students Face"
-        thumb={"https://images.unsplash.com/photo-1622743630729-8af8d81f197d?q=80&w=1048&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
+        thumb={painSectionImg}
         thumbAlt="solicitor-features"
         thumbWidth={540}
         thumbHeight={520}
@@ -212,7 +216,7 @@ export default function StudentsHome() {
       <InfoSection1Partial
         sectionTitle="Solution"
         title="How Jurii Helps Law Students"
-        thumb={"https://images.unsplash.com/photo-1622743630729-8af8d81f197d?q=80&w=1048&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
+        thumb={solutionSectionImg}
         thumbAlt="solicitor-features"
         thumbWidth={540}
         thumbHeight={520}
@@ -274,7 +278,7 @@ export default function StudentsHome() {
         sectionTitle="Features for Law Students"
         title="Designed to provide experience, exposure, and preparation for practice"
         list={featuresList}
-        thumb={"https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
+        thumb={featureSectionImg}
         thumbAlt="solicitor-features"
         thumbWidth={1104}
         thumbHeight={384}

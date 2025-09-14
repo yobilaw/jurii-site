@@ -42,7 +42,7 @@ export default function ModalVideo({
           >
             <figure className="relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-foreground before:via-background/70 before:bg-foreground">
               <Image
-                className="opacity-50 grayscale"
+                className="opacity-50"
                 src={thumb}
                 width={thumbWidth}
                 height={thumbHeight}

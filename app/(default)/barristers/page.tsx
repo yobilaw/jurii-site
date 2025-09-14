@@ -8,6 +8,10 @@ import { InfoSection1Partial } from "@/components/partials/info-section-1";
 import { FourStepsPartial } from "@/components/partials/four-steps";
 import { FaqListItem, FaqSectionPartial } from "@/components/partials/faq-section";
 import { CtaSectionPartial } from "@/components/partials/ctas/cta";
+import barrister from "@/public/images/stock/barrister2.jpg";
+import painSectionImg from "@/public/images/stock/istockphoto-2202237038-540px.jpg";
+import solutionSectionImg from "@/public/images/stock/istockphoto-1067351778-540px.jpg";
+import featureSectionImg from "@/public/images/stock/istockphoto-530281633.jpg";
 
 export const metadata: Metadata = {
   title: "Barrister",
@@ -135,7 +139,7 @@ export default function BarristersHome() {
     <>
       <HeroSubpage
         title="Clarity, Security, and Lasting Solicitor Relationships"
-        thumb="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        thumb={barrister}
         thumbWidth={540}
         thumbHeight={520}
         thumbAlt="Modal video thumbnail"
@@ -159,7 +163,7 @@ export default function BarristersHome() {
       <InfoSection1Partial
         sectionTitle="Pains"
         title="The Challenges Barristers Face"
-        thumb={"https://images.unsplash.com/photo-1622743630729-8af8d81f197d?q=80&w=1048&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
+        thumb={painSectionImg}
         thumbAlt="solicitor-features"
         thumbWidth={540}
         thumbHeight={520}
@@ -211,7 +215,7 @@ export default function BarristersHome() {
       <InfoSection1Partial
         sectionTitle="Solution"
         title="How Jurii Helps Barristers"
-        thumb={"https://images.unsplash.com/photo-1622743630729-8af8d81f197d?q=80&w=1048&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
+        thumb={solutionSectionImg}
         thumbAlt="solicitor-features"
         thumbWidth={540}
         thumbHeight={520}
@@ -275,7 +279,7 @@ export default function BarristersHome() {
         sectionTitle="Features for Barristers"
         title="Expand your reach"
         list={featuresList}
-        thumb={"https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}
+        thumb={featureSectionImg}
         thumbAlt="solicitor-features"
         thumbWidth={1104}
         thumbHeight={384}
