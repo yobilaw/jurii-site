@@ -1,9 +1,8 @@
-import { FC, ReactNode } from "react";
+import type { FC, ReactNode } from "react"
 
 interface SectionProps {
-  children: ReactNode;
+  children: ReactNode
 }
-
 
 export const CtaSectionPartial: FC<SectionProps> = (props) => {
   return (
@@ -14,5 +13,5 @@ export const CtaSectionPartial: FC<SectionProps> = (props) => {
         </div>
       </div>
     </section>
-  );
+  )
 }

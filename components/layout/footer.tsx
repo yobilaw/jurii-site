@@ -1,7 +1,6 @@
-import Image from "next/image";
-import { Button } from "../ui/button";
-import Link from "next/link";
-import { LogoFooter } from "./Logo";
+import Link from "next/link"
+import { Button } from "../ui/button"
+import { LogoFooter } from "./Logo"
 
 export default function Footer() {
   return (
@@ -11,159 +10,119 @@ export default function Footer() {
         <div className="grid grid-cols-2 justify-between gap-12 py-8 sm:grid-rows-[auto_auto] md:grid-cols-4 md:grid-rows-[auto_auto] md:py-12 lg:grid-cols-[repeat(4,minmax(0,140px))_1fr] lg:grid-rows-1 xl:gap-20">
           {/* 1st block */}
           <div className="space-y-2">
-            <h3 className="text-sm font-medium">Product</h3>
+            <h3 className="text-sm font-semibold text-primary">Product</h3>
             <ul className="text-sm">
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Features
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Features</Link>
                 </Button>
               </li>
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Integrations
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Integrations</Link>
                 </Button>
               </li>
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Pricing &amp; Plans
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Pricing &amp; Plans</Link>
                 </Button>
               </li>
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Changelog
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Changelog</Link>
                 </Button>
               </li>
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Our method
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Our method</Link>
                 </Button>
               </li>
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    User policy
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">User policy</Link>
                 </Button>
               </li>
             </ul>
           </div>
           {/* 2nd block */}
           <div className="space-y-2">
-            <h3 className="text-sm font-medium">Company</h3>
+            <h3 className="text-sm font-semibold text-primary">Company</h3>
             <ul className="text-sm">
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    About us
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">About us</Link>
                 </Button>
               </li>
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Diversity &amp; Inclusion
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Diversity &amp; Inclusion</Link>
                 </Button>
               </li>
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Blog
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Blog</Link>
                 </Button>
               </li>
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Careers
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Careers</Link>
                 </Button>
               </li>
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Financial statements
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Financial statements</Link>
                 </Button>
               </li>
             </ul>
           </div>
           {/* 3rd block */}
           <div className="space-y-2">
-            <h3 className="text-sm font-medium">Resources</h3>
+            <h3 className="text-sm font-semibold text-primary">Resources</h3>
             <ul className="text-sm">
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Community
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Community</Link>
                 </Button>
               </li>
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Terms of service
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Terms of service</Link>
                 </Button>
               </li>
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Report a vulnerability
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Report a vulnerability</Link>
                 </Button>
               </li>
             </ul>
           </div>
           {/* 4th block */}
           <div className="space-y-2">
-            <h3 className="text-sm font-medium">
-              Content Library
-            </h3>
+            <h3 className="text-sm font-semibold text-primary">Content Library</h3>
             <ul className="text-sm">
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Templates
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Templates</Link>
                 </Button>
               </li>
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Tutorials
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Tutorials</Link>
                 </Button>
               </li>
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Knowledge base
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Knowledge base</Link>
                 </Button>
               </li>
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Learn
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Learn</Link>
                 </Button>
               </li>
               <li>
-                <Button variant={'link'} asChild>
-                  <Link href="#0">
-                    Cookie manager
-                  </Link>
+                <Button className="ps-0" variant={"ghost"} asChild>
+                  <Link href="#0">Cookie manager</Link>
                 </Button>
               </li>
             </ul>
@@ -171,16 +130,14 @@ export default function Footer() {
           {/* 5th block */}
           <div className="col-span-2 md:col-span-4 lg:col-span-1 lg:text-right">
             <div className="mb-3">
-              <LogoFooter />
+              <LogoFooter variant="primary" />
             </div>
             <div className="text-sm">
-              <p className="mb-3">
-                © Jurii
-              </p>
+              <p className="mb-3">© Jurii</p>
               <ul className="inline-flex">
                 <li>
-                  <Button variant={'link'} size={'icon'} asChild>
-                    <Link href="#0" aria-label="Twitter" >
+                  <Button className="text-foreground" variant={"link"} size={"icon"} asChild>
+                    <Link href="#0" aria-label="Twitter">
                       <svg
                         className="fill-current size-9"
                         viewBox="0 0 32 32"
@@ -192,8 +149,8 @@ export default function Footer() {
                   </Button>
                 </li>
                 <li>
-                  <Button variant={'link'} size={'icon'} asChild>
-                    <Link href="#0" aria-label="Medium" >
+                  <Button className="text-foreground" variant={"link"} size={"icon"} asChild>
+                    <Link href="#0" aria-label="Medium">
                       <svg
                         className="fill-current size-9"
                         viewBox="0 0 32 32"
@@ -205,8 +162,8 @@ export default function Footer() {
                   </Button>
                 </li>
                 <li>
-                  <Button variant={'link'} size={'icon'} asChild>
-                    <Link href="#0" aria-label="Github" >
+                  <Button className="text-foreground" variant={"link"} size={"icon"} asChild>
+                    <Link href="#0" aria-label="Github">
                       <svg
                         className="fill-current size-9"
                         viewBox="0 0 32 32"
@@ -223,5 +180,5 @@ export default function Footer() {
         </div>
       </div>
     </footer>
-  );
+  )
 }

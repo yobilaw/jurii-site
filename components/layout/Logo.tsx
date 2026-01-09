@@ -74,12 +74,12 @@ export const LogoHome = () => {
   )
 }
 
-export const LogoFooter = () => {
+export const LogoFooter: FC<props> = ({ variant }) => {
   return (
     <div className="flex justify-end items-center">
       <div className="h-10 pr-1">
         <Image
-          src={LogoSvg}
+          src={getLogoVariant(variant || "dark")}
           alt="Picture of the author"
           className="h-10 w-auto"
           // width={500} automatically provided
