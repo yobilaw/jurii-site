@@ -4,47 +4,47 @@
 :root {
   --background: oklch(0.9827 0.0026 286.3511);
   --foreground: oklch(0.1448 0 0);
-  --card: oklch(1.0000 0 0);
+  --card: oklch(1 0 0);
   --card-foreground: oklch(0.1448 0 0);
-  --popover: oklch(1.0000 0 0);
+  --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.1448 0 0);
-  --primary: oklch(0.4820 0.2977 277.2164);
-  --primary-foreground: oklch(1.0000 0 0);
-  --secondary: oklch(0.8410 0.1741 161.8229);
+  --primary: oklch(0.482 0.2977 277.2164);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.841 0.1741 161.8229);
   --secondary-foreground: oklch(0.1693 0.0041 285.9513);
   --muted: oklch(0.9683 0.0069 247.8956);
   --muted-foreground: oklch(0.5544 0.0407 257.4166);
   --accent: oklch(0.9587 0.0027 286.3496);
   --accent-foreground: oklch(0.2178 0 0);
   --destructive: oklch(0.6368 0.2078 25.3313);
-  --destructive-foreground: oklch(1.0000 0 0);
+  --destructive-foreground: oklch(1 0 0);
   --border: oklch(0.9288 0.0126 255.5078);
   --input: oklch(0.9288 0.0126 255.5078);
-  --ring: oklch(0.4820 0.2977 277.2164);
-  --chart-1: oklch(0.4843 0.2971 278.1070);
-  --chart-2: oklch(0.8900 0.1818 161.9054);
+  --ring: oklch(0.482 0.2977 277.2164);
+  --chart-1: oklch(0.4843 0.2971 278.107);
+  --chart-2: oklch(0.89 0.1818 161.9054);
   --chart-3: oklch(0.6113 0.2294 291.0431);
   --chart-4: oklch(0.9128 0.1348 167.9683);
   --chart-5: oklch(0.5544 0.0407 257.4166);
   --sidebar: oklch(0.1693 0.0041 285.9513);
   --sidebar-foreground: oklch(0.7118 0.0129 286.0665);
-  --sidebar-primary: oklch(0.4843 0.2971 278.1070);
-  --sidebar-primary-foreground: oklch(1.0000 0 0);
-  --sidebar-accent: oklch(0.8900 0.1818 161.9054);
+  --sidebar-primary: oklch(0.4843 0.2971 278.107);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.89 0.1818 161.9054);
   --sidebar-accent-foreground: oklch(0.1693 0.0041 285.9513);
   --sidebar-border: oklch(0.2739 0.0055 286.0326);
-  --sidebar-ring: oklch(0.4843 0.2971 278.1070);
+  --sidebar-ring: oklch(0.4843 0.2971 278.107);
   --font-sans: var(--font-geist-sans);
   --font-serif: var(--font-source-serif-4);
   --font-mono: var(--font-geist-mono);
   --radius: 0.75rem;
   --shadow-2xs: 0px 2px 4px 0px hsl(0 0% 0% / 0.05);
   --shadow-xs: 0px 2px 4px 0px hsl(0 0% 0% / 0.05);
-  --shadow-sm: 0px 2px 4px 0px hsl(0 0% 0% / 0.10), 0px 1px 2px -1px hsl(0 0% 0% / 0.10);
-  --shadow: 0px 2px 4px 0px hsl(0 0% 0% / 0.10), 0px 1px 2px -1px hsl(0 0% 0% / 0.10);
-  --shadow-md: 0px 2px 4px 0px hsl(0 0% 0% / 0.10), 0px 2px 4px -1px hsl(0 0% 0% / 0.10);
-  --shadow-lg: 0px 2px 4px 0px hsl(0 0% 0% / 0.10), 0px 4px 6px -1px hsl(0 0% 0% / 0.10);
-  --shadow-xl: 0px 2px 4px 0px hsl(0 0% 0% / 0.10), 0px 8px 10px -1px hsl(0 0% 0% / 0.10);
+  --shadow-sm: 0px 2px 4px 0px hsl(0 0% 0% / 0.1), 0px 1px 2px -1px hsl(0 0% 0% / 0.1);
+  --shadow: 0px 2px 4px 0px hsl(0 0% 0% / 0.1), 0px 1px 2px -1px hsl(0 0% 0% / 0.1);
+  --shadow-md: 0px 2px 4px 0px hsl(0 0% 0% / 0.1), 0px 2px 4px -1px hsl(0 0% 0% / 0.1);
+  --shadow-lg: 0px 2px 4px 0px hsl(0 0% 0% / 0.1), 0px 4px 6px -1px hsl(0 0% 0% / 0.1);
+  --shadow-xl: 0px 2px 4px 0px hsl(0 0% 0% / 0.1), 0px 8px 10px -1px hsl(0 0% 0% / 0.1);
   --shadow-2xl: 0px 2px 4px 0px hsl(0 0% 0% / 0.25);
   --tracking-normal: 0rem;
   --spacing: 0.25rem;
@@ -57,29 +57,29 @@
   --card-foreground: oklch(0.9791 0 0);
   --popover: oklch(0.2264 0 0);
   --popover-foreground: oklch(0.9791 0 0);
-  --primary: oklch(0.4843 0.2971 278.1070);
-  --primary-foreground: oklch(1.0000 0 0);
-  --secondary: oklch(0.8900 0.1818 161.9054);
+  --primary: oklch(0.4843 0.2971 278.107);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.89 0.1818 161.9054);
   --secondary-foreground: oklch(0.1693 0.0041 285.9513);
   --muted: oklch(0.2739 0.0055 286.0326);
   --muted-foreground: oklch(0.7118 0.0129 286.0665);
   --accent: oklch(0.2739 0.0055 286.0326);
   --accent-foreground: oklch(0.9791 0 0);
-  --destructive: oklch(0.5771 0.2152 27.3250);
-  --destructive-foreground: oklch(1.0000 0 0);
+  --destructive: oklch(0.5771 0.2152 27.325);
+  --destructive-foreground: oklch(1 0 0);
   --border: oklch(0.2739 0.0055 286.0326);
   --input: oklch(0.2739 0.0055 286.0326);
   --ring: oklch(0.5256 0.2786 285.4301);
-  --chart-1: oklch(0.4843 0.2971 278.1070);
-  --chart-2: oklch(0.8900 0.1818 161.9054);
+  --chart-1: oklch(0.4843 0.2971 278.107);
+  --chart-2: oklch(0.89 0.1818 161.9054);
   --chart-3: oklch(0.6113 0.2294 291.0431);
   --chart-4: oklch(0.9128 0.1348 167.9683);
   --chart-5: oklch(0.5544 0.0407 257.4166);
   --sidebar: oklch(0.1448 0 0);
   --sidebar-foreground: oklch(0.7118 0.0129 286.0665);
-  --sidebar-primary: oklch(0.4843 0.2971 278.1070);
-  --sidebar-primary-foreground: oklch(1.0000 0 0);
-  --sidebar-accent: oklch(0.8900 0.1818 161.9054);
+  --sidebar-primary: oklch(0.4843 0.2971 278.107);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.89 0.1818 161.9054);
   --sidebar-accent-foreground: oklch(0.1448 0 0);
   --sidebar-border: oklch(0.2739 0.0055 286.0326);
   --sidebar-ring: oklch(0.5256 0.2786 285.4301);
@@ -89,11 +89,11 @@
   --radius: 0.75rem;
   --shadow-2xs: 0px 2px 4px 0px hsl(0 0% 0% / 0.25);
   --shadow-xs: 0px 2px 4px 0px hsl(0 0% 0% / 0.25);
-  --shadow-sm: 0px 2px 4px 0px hsl(0 0% 0% / 0.50), 0px 1px 2px -1px hsl(0 0% 0% / 0.50);
-  --shadow: 0px 2px 4px 0px hsl(0 0% 0% / 0.50), 0px 1px 2px -1px hsl(0 0% 0% / 0.50);
-  --shadow-md: 0px 2px 4px 0px hsl(0 0% 0% / 0.50), 0px 2px 4px -1px hsl(0 0% 0% / 0.50);
-  --shadow-lg: 0px 2px 4px 0px hsl(0 0% 0% / 0.50), 0px 4px 6px -1px hsl(0 0% 0% / 0.50);
-  --shadow-xl: 0px 2px 4px 0px hsl(0 0% 0% / 0.50), 0px 8px 10px -1px hsl(0 0% 0% / 0.50);
+  --shadow-sm: 0px 2px 4px 0px hsl(0 0% 0% / 0.5), 0px 1px 2px -1px hsl(0 0% 0% / 0.5);
+  --shadow: 0px 2px 4px 0px hsl(0 0% 0% / 0.5), 0px 1px 2px -1px hsl(0 0% 0% / 0.5);
+  --shadow-md: 0px 2px 4px 0px hsl(0 0% 0% / 0.5), 0px 2px 4px -1px hsl(0 0% 0% / 0.5);
+  --shadow-lg: 0px 2px 4px 0px hsl(0 0% 0% / 0.5), 0px 4px 6px -1px hsl(0 0% 0% / 0.5);
+  --shadow-xl: 0px 2px 4px 0px hsl(0 0% 0% / 0.5), 0px 8px 10px -1px hsl(0 0% 0% / 0.5);
   --shadow-2xl: 0px 2px 4px 0px hsl(0 0% 0% / 1.25);
 }
 
@@ -155,6 +155,16 @@
   --tracking-wide: calc(var(--tracking-normal) + 0.025em);
   --tracking-wider: calc(var(--tracking-normal) + 0.05em);
   --tracking-widest: calc(var(--tracking-normal) + 0.1em);
+
+  --font-deck: var(--font-TASA-deck);
+  --default-font-family: var(--font-TASA-text);
+}
+
+@theme {
+  /* TASA Orbiter with Inter fallback */
+  --font-display: "TASA Orbiter Display", Inter, sans-serif;
+  --font-deck: "TASA Orbiter Deck", Inter, sans-serif;
+  --font-text: "TASA Orbiter Text", Inter, sans-serif;
 }
 
 body {

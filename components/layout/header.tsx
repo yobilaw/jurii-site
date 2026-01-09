@@ -1,8 +1,8 @@
 "use client"
 
-import * as React from "react"
+import { Menu } from "lucide-react"
 import Link from "next/link"
-
+import type * as React from "react"
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -11,17 +11,24 @@ import {
   NavigationMenuList,
   NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu"
-import { Sheet, SheetTrigger, SheetContent, SheetFooter, SheetClose, SheetTitle, SheetHeader } from "@/components/ui/sheet"
-import { Menu } from 'lucide-react'
+import {
+  Sheet,
+  SheetClose,
+  SheetContent,
+  SheetFooter,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger,
+} from "@/components/ui/sheet"
 import { Button } from "../ui/button"
-import { Logo, LogoMenu } from "./Logo"
+import { LogoMenu } from "./Logo"
 
 function NavigationMenuBar() {
   return (
     <NavigationMenu viewport={false} className="z-999 hidden md:flex">
       <NavigationMenuList>
         <NavigationMenuItem>
-          <NavigationMenuTrigger className="bg-transparent text-background">
+          <NavigationMenuTrigger className="bg-transparent cursor-pointer">
             Designed For
           </NavigationMenuTrigger>
           <NavigationMenuContent>
@@ -32,11 +39,10 @@ function NavigationMenuBar() {
                     className="from-primary/50 to-primary flex h-full w-full flex-col justify-end rounded-md bg-linear-to-b p-6 no-underline outline-hidden select-none focus:shadow-md"
                     href="/"
                   >
-                    <div className="mt-4 mb-2 text-lg text-background font-bold">
-                      Why Jurii?
-                    </div>
+                    <div className="mt-4 mb-2 text-lg text-background font-bold">Why Jurii?</div>
                     <p className="text-background text-sm leading-tight">
-                      A smarter way for legal professionals to connect, collaborate, and grow together.
+                      A smarter way for legal professionals to connect, collaborate, and grow
+                      together.
                     </p>
                   </a>
                 </NavigationMenuLink>
@@ -54,7 +60,7 @@ function NavigationMenuBar() {
           </NavigationMenuContent>
         </NavigationMenuItem>
         <NavigationMenuItem>
-          <NavigationMenuLink asChild className="bg-transparent text-background">
+          <NavigationMenuLink asChild className="bg-transparent">
             <Link href="/about">About</Link>
           </NavigationMenuLink>
         </NavigationMenuItem>
@@ -73,7 +79,9 @@ function ListItem({
     <li {...props}>
       <NavigationMenuLink asChild>
         <Link href={href} className="group/navlink hover:bg-primary hover:text-background">
-          <div className="text-sm leading-none font-medium group-hover/navlink:font-bold">{title}</div>
+          <div className="text-sm leading-none font-medium group-hover/navlink:font-bold">
+            {title}
+          </div>
           <p className="text-muted-foreground group-hover/navlink:text-background line-clamp-2 text-sm leading-snug">
             {children}
           </p>
@@ -83,20 +91,19 @@ function ListItem({
   )
 }
 
-
 function NavigationMenuMobile() {
   return (
     <div className="flex md:hidden">
       <Sheet>
         <SheetTrigger asChild>
-          <Button variant="ghost" size='icon'>
-            <Menu className="text-background" />
+          <Button variant="ghost" size="icon">
+            <Menu className="" />
           </Button>
         </SheetTrigger>
         <SheetContent>
           <SheetHeader>
             <SheetTitle>
-              <LogoMenu dark />
+              <LogoMenu variant={"primary"} />
             </SheetTitle>
           </SheetHeader>
           <nav className="flex flex-col gap-6 p-4">
@@ -123,26 +130,20 @@ function NavigationMenuMobile() {
             <div>
               <div className="text-xl leading-none font-bold text-primary">
                 <SheetClose asChild>
-                  <Link href="/about">
-                    About
-                  </Link>
+                  <Link href="/about">About</Link>
                 </SheetClose>
               </div>
             </div>
           </nav>
           <SheetFooter>
             <SheetClose asChild>
-              <Button variant='secondary' size='lg' asChild>
-                <Link href={'/'}>
-                  Register
-                </Link>
+              <Button variant="secondary" size="lg" asChild>
+                <Link href={"/"}>Register</Link>
               </Button>
             </SheetClose>
             <SheetClose asChild>
-              <Button size='lg' asChild>
-                <Link href={'/'}>
-                  Sign In
-                </Link>
+              <Button size="lg" asChild>
+                <Link href={"/"}>Sign In</Link>
               </Button>
             </SheetClose>
           </SheetFooter>
@@ -152,34 +153,28 @@ function NavigationMenuMobile() {
   )
 }
 
-
-
 export default function Header() {
   return (
-    <header className="z-30 mt-2 w-full md:mt-5">
+    <header className="z-9999 w-full">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="relative flex h-16 items-center justify-between gap-3 rounded-2xl bg-accent-foreground px-3 before:pointer-events-none before:absolute before:inset-0 before:rounded-[inherit]">
-          <div className="flex flex-1 items-center text-background text-2xl font-bold">
+        <div className="relative flex h-16 items-center justify-between gap-3 px-4">
+          <div className="flex flex-1 items-center text-background text-2xl font-bold cursor-pointer">
             <Link href={"/"}>
-              <LogoMenu />
+              <LogoMenu variant={"primary"} />
             </Link>
           </div>
           <NavigationMenuBar />
           <NavigationMenuMobile />
           <ul className="hidden md:flex flex-1 items-center justify-end gap-3">
             <li>
-              <Button variant={'default'}>
-                Sign In
-              </Button>
+              <Button variant={"default"}>Sign In</Button>
             </li>
             <li>
-              <Button variant={'secondary'}>
-                Register
-              </Button>
+              <Button variant={"secondary"}>Register</Button>
             </li>
           </ul>
         </div>
       </div>
-    </header >
-  );
+    </header>
+  )
 }
