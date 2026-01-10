@@ -177,7 +177,7 @@ export default function SolicitorsHome() {
           >
             Redefining law, together
           </h2>
-          <p className="pb-8 text-background ">
+          <p className="pb-8 text-background px-4">
             We welcome conversations with people who share our vision for the future of legal
             practice. Jurii is growing, and we are looking for talent across the world to help us
             build and strengthen this work
