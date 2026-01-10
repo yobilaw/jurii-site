@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     locale: "en_GB",
     images: [
       {
-        url: "https://jurii.io/og/barristers.png",
+        url: "https://jurii.io/og/home.png",
         width: 1200,
         height: 630,
         alt: "Jurii for Barristers – Modern Legal Collaboration",
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
     title: "Barristers | Jurii",
     description:
       "Jurii enables barristers to collaborate securely, manage instructions, and deliver legal work efficiently.",
-    images: ["https://jurii.io/og/barristers.png"],
+    images: ["https://jurii.io/og/home.png"],
   },
 
   alternates: {
