@@ -86,16 +86,21 @@ export default function Home() {
             Transform the way you practice law
           </h2>
           <p className="pb-8 text-background ">Begin your journey with Jurii</p>
-          <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center space-x-4">
+          <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center space-y-4 sm:space-y-0 sm:space-x-4">
             <div data-aos="fade-up" data-aos-delay={400}>
-              <Button variant={"secondary"} size={"lg"} asChild>
+              <Button variant={"secondary"} className="w-full sm:w-auto" size={"lg"} asChild>
                 <Link href="#0">
                   <span className="relative inline-flex items-center">Get Started</span>
                 </Link>
               </Button>
             </div>
             <div data-aos="fade-up" data-aos-delay={600}>
-              <Button variant={"secondary"} size={"lg"} className="bg-accent" asChild>
+              <Button
+                variant={"secondary"}
+                size={"lg"}
+                className="bg-accent w-full sm:w-auto"
+                asChild
+              >
                 <Link href="#0">
                   <span className="relative inline-flex items-center">Request a Demo</span>
                 </Link>
