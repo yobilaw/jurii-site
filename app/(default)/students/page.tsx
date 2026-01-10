@@ -21,8 +21,61 @@ import featureSectionImg from "@/public/images/stock/istockphoto-2173915109.jpg"
 import student from "@/public/images/stock/student5.jpg"
 
 export const metadata: Metadata = {
-  title: "Students",
-  description: "Page description",
+  title: "Students | Jurii",
+  description:
+    "Jurii supports law students by providing access to modern legal collaboration tools, helping them understand professional workflows and prepare for legal practice.",
+
+  applicationName: "Jurii",
+
+  keywords: [
+    "law students",
+    "legal education technology",
+    "lawtech for students",
+    "legal collaboration tools",
+    "legal workflows",
+    "jurii students",
+  ],
+
+  authors: [{ name: "Jurii" }],
+  creator: "Jurii",
+  publisher: "Jurii",
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title: "Students | Jurii",
+    description:
+      "Tools and infrastructure designed to help law students engage with modern legal collaboration and professional workflows.",
+    url: "https://jurii.io/students",
+    siteName: "Jurii",
+    type: "website",
+    locale: "en_GB",
+    images: [
+      {
+        url: "https://jurii.io/og/students.png",
+        width: 1200,
+        height: 630,
+        alt: "Jurii for Students – Modern Legal Collaboration",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Students | Jurii",
+    description:
+      "Jurii helps law students understand and engage with modern legal collaboration and workflows.",
+    images: ["https://jurii.io/og/students.png"],
+  },
+
+  alternates: {
+    canonical: "https://jurii.io/students",
+  },
+
+  category: "lawtech",
 }
 
 const featuresList: FeatureListItem[] = [

@@ -21,8 +21,62 @@ import solutionSectionImg from "@/public/images/stock/istockphoto-1067351778-540
 import painSectionImg from "@/public/images/stock/istockphoto-2202237038-540px.jpg"
 
 export const metadata: Metadata = {
-  title: "Barrister",
-  description: "Page description",
+  title: "Barristers | Jurii",
+  description:
+    "Jurii provides barristers with a secure platform to receive instructions, collaborate with solicitors, and manage legal work efficiently.",
+
+  applicationName: "Jurii",
+
+  keywords: [
+    "barristers",
+    "lawtech for barristers",
+    "legal collaboration platform",
+    "receiving legal instructions",
+    "secure legal communication",
+    "legal workflow software",
+    "jurii barristers",
+  ],
+
+  authors: [{ name: "Jurii" }],
+  creator: "Jurii",
+  publisher: "Jurii",
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title: "Barristers | Jurii",
+    description:
+      "A modern legal collaboration platform enabling barristers to receive instructions and work securely with solicitors.",
+    url: "https://jurii.io/barristers",
+    siteName: "Jurii",
+    type: "website",
+    locale: "en_GB",
+    images: [
+      {
+        url: "https://jurii.io/og/barristers.png",
+        width: 1200,
+        height: 630,
+        alt: "Jurii for Barristers – Modern Legal Collaboration",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Barristers | Jurii",
+    description:
+      "Jurii enables barristers to collaborate securely, manage instructions, and deliver legal work efficiently.",
+    images: ["https://jurii.io/og/barristers.png"],
+  },
+
+  alternates: {
+    canonical: "https://jurii.io/barristers",
+  },
+
+  category: "lawtech",
 }
 
 const featuresList: FeatureListItem[] = [

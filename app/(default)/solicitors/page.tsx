@@ -21,8 +21,62 @@ import painSectionImg from "@/public/images/stock/istockphoto-2193516061-540px.j
 import solicitor2 from "@/public/images/stock/solicitor2.jpg"
 
 export const metadata: Metadata = {
-  title: "Solcitors",
-  description: "Page description",
+  title: "Solicitors | Jurii",
+  description:
+    "Jurii enables solicitors to instruct, collaborate, and manage legal work efficiently through a secure, modern legal collaboration platform.",
+
+  applicationName: "Jurii",
+
+  keywords: [
+    "solicitors",
+    "legal collaboration platform",
+    "lawtech for solicitors",
+    "instructing barristers",
+    "legal workflow software",
+    "secure legal communication",
+    "jurii solicitors",
+  ],
+
+  authors: [{ name: "Jurii" }],
+  creator: "Jurii",
+  publisher: "Jurii",
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title: "Solicitors | Jurii",
+    description:
+      "A modern platform designed to help solicitors instruct, collaborate, and deliver legal work with confidence.",
+    url: "https://jurii.io/solicitors",
+    siteName: "Jurii",
+    type: "website",
+    locale: "en_GB",
+    images: [
+      {
+        url: "https://jurii.io/og/solicitors.png",
+        width: 1200,
+        height: 630,
+        alt: "Jurii for Solicitors – Modern Legal Collaboration",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Solicitors | Jurii",
+    description:
+      "Jurii provides solicitors with secure infrastructure for modern legal collaboration and instruction management.",
+    images: ["https://jurii.io/og/solicitors.png"],
+  },
+
+  alternates: {
+    canonical: "https://jurii.io/solicitors",
+  },
+
+  category: "lawtech",
 }
 
 const featuresList: FeatureListItem[] = [

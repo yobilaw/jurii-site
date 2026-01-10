@@ -8,8 +8,62 @@ import HeroImage from "@/public/images/about-hero.jpg"
 import IntroImage from "@/public/images/stock/istockphoto-1363105030.jpg"
 
 export const metadata: Metadata = {
-  title: "About Jurii",
-  description: "Page description",
+  title: "About Jurii | Building Modern Legal Collaboration Infrastructure",
+  description:
+    "Learn about Jurii’s mission to modernise legal collaboration through secure, scalable infrastructure that connects legal professionals within a trusted ecosystem.",
+
+  applicationName: "Jurii",
+
+  keywords: [
+    "about jurii",
+    "legal collaboration platform",
+    "lawtech infrastructure",
+    "modern legal technology",
+    "secure legal workflows",
+    "legal professional network",
+    "jurii platform",
+  ],
+
+  authors: [{ name: "Jurii" }],
+  creator: "Jurii",
+  publisher: "Jurii",
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title: "About Jurii | Modern Legal Collaboration Infrastructure",
+    description:
+      "Jurii is building the infrastructure that enables secure, efficient collaboration across the legal profession.",
+    url: "https://jurii.io/about",
+    siteName: "Jurii",
+    type: "website",
+    locale: "en_GB",
+    images: [
+      {
+        url: "https://jurii.io/og/about.png",
+        width: 1200,
+        height: 630,
+        alt: "About Jurii – Modern Legal Collaboration Infrastructure",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "About Jurii | Modern Legal Collaboration Infrastructure",
+    description:
+      "Discover Jurii’s vision for secure, scalable legal collaboration built for modern practice.",
+    images: ["https://jurii.io/og/about.png"],
+  },
+
+  alternates: {
+    canonical: "https://jurii.io/about",
+  },
+
+  category: "lawtech",
 }
 
 export default function SolicitorsHome() {
