@@ -15,10 +15,10 @@ import { FourStepsPartial } from "@/components/partials/four-steps"
 import HeroSubpage from "@/components/partials/hero/hero-subpage"
 import { InfoSection1Partial } from "@/components/partials/info-section-1"
 import { Button } from "@/components/ui/button"
+import solicitor from "@/public/images/stock/istockphoto-522736230-540px.jpg"
 import solutionSectionImg from "@/public/images/stock/istockphoto-1067351778-540px.jpg"
 import featureSectionImg from "@/public/images/stock/istockphoto-1340018562.jpg"
 import painSectionImg from "@/public/images/stock/istockphoto-2193516061-540px.jpg"
-import solicitor2 from "@/public/images/stock/solicitor2.jpg"
 
 export const metadata: Metadata = {
   title: "Solicitors | Jurii",
@@ -214,11 +214,10 @@ export default function SolicitorsHome() {
     <>
       <HeroSubpage
         title="Secure, efficient collaboration with trusted barristers"
-        thumb={solicitor2}
+        thumb={solicitor}
         thumbWidth={540}
         thumbHeight={520}
         thumbAlt="Modal video thumbnail"
-        video="/videos/video.mp4"
       >
         <p className="text-xl text-gray-400 mb-8">
           Jurii removes the uncertainty from finding and working with barristers. With intelligent

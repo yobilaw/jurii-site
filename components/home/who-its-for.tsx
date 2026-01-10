@@ -1,16 +1,15 @@
 import Image from "next/image"
 import Spotlight from "@/components/spotlight"
-import barrister from "@/public/images/stock/barrister2.jpg"
-import solicitor from "@/public/images/stock/solicitor.jpg"
-import solicitor2 from "@/public/images/stock/solicitor2.jpg"
-import student from "@/public/images/stock/student5.jpg"
+import solicitor from "@/public/images/stock/istockphoto-522736230-540px.jpg"
+import barrister from "@/public/images/stock/istockphoto-1475634110-540px.jpg"
+import student from "@/public/images/stock/istockphoto-2190428324-540px.jpg"
 
 const cards = [
   {
     title: "Solicitors",
     description:
       "Find and engage the right barrister for each instruction. Share documents securely, monitor progress, and manage payments — all within one trusted system.",
-    image: solicitor2,
+    image: solicitor,
     url: "/solicitors",
   },
   {

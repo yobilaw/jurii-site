@@ -15,9 +15,9 @@ import { FourStepsPartial } from "@/components/partials/four-steps"
 import HeroSubpage from "@/components/partials/hero/hero-subpage"
 import { InfoSection1Partial } from "@/components/partials/info-section-1"
 import { Button } from "@/components/ui/button"
-import barrister from "@/public/images/stock/barrister2.jpg"
 import featureSectionImg from "@/public/images/stock/istockphoto-530281633.jpg"
 import solutionSectionImg from "@/public/images/stock/istockphoto-1067351778-540px.jpg"
+import barrister from "@/public/images/stock/istockphoto-1475634110-540px.jpg"
 import painSectionImg from "@/public/images/stock/istockphoto-2202237038-540px.jpg"
 
 export const metadata: Metadata = {
@@ -219,7 +219,6 @@ export default function BarristersHome() {
         thumbWidth={540}
         thumbHeight={520}
         thumbAlt="Modal video thumbnail"
-        video="/videos/video.mp4"
       >
         <p className="text-xl text-gray-400 mb-8">
           Jurii enables barristers to connect with verified solicitors, manage instructions with

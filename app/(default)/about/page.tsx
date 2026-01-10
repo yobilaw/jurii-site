@@ -124,23 +124,17 @@ export default function SolicitorsHome() {
               >
                 <div className="px-0 py-8">
                   <ul className="flex text-accent">
-                    <li className="relative w-1/3 px-1 text-center after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:translate-x-px after:w-0.5 after:h-16 after:bg-foreground after:hidden sm:after:block last:after:hidden">
-                      <div className="text-3xl md:text-5xl font-bold mb-2">75K</div>
-                      <div className="text-xs sm:text-sm md:text-base font-medium">
-                        Paying Customers
-                      </div>
+                    <li className="relative w-1/4 px-1 text-center after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:translate-x-px after:w-0.5 after:h-16 after:bg-foreground after:hidden sm:after:block last:after:hidden">
+                      <div className="text-1xl md:text-2xl font-bold mb-2">Transparency</div>
                     </li>
-                    <li className="relative w-1/3 px-1 text-center after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:translate-x-px after:w-0.5 after:h-16 after:bg-foreground after:hidden sm:after:block last:after:hidden">
-                      <div className="text-3xl md:text-5xl font-bold mb-2">$902B</div>
-                      <div className="text-xs sm:text-sm md:text-base font-medium">
-                        Global Market Size
-                      </div>
+                    <li className="relative w-1/4 px-1 text-center after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:translate-x-px after:w-0.5 after:h-16 after:bg-foreground after:hidden sm:after:block last:after:hidden">
+                      <div className="text-1xl md:text-2xl font-bold mb-2">Security</div>
                     </li>
-                    <li className="relative w-1/3 px-1 text-center after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:translate-x-px after:w-0.5 after:h-16 after:bg-foreground after:hidden sm:after:block last:after:hidden">
-                      <div className="text-3xl md:text-5xl font-bold mb-2">140</div>
-                      <div className="text-xs sm:text-sm md:text-base font-medium">
-                        Team Members
-                      </div>
+                    <li className="relative w-1/4 px-1 text-center after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:translate-x-px after:w-0.5 after:h-16 after:bg-foreground after:hidden sm:after:block last:after:hidden">
+                      <div className="text-1xl md:text-2xl font-bold mb-2">Collaboration</div>
+                    </li>
+                    <li className="relative w-1/4 px-1 text-center after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:translate-x-px after:w-0.5 after:h-16 after:bg-foreground after:hidden sm:after:block last:after:hidden">
+                      <div className="text-1xl md:text-2xl font-bold mb-2">Access</div>
                     </li>
                   </ul>
                 </div>
@@ -179,7 +173,7 @@ export default function SolicitorsHome() {
                   it exists to support it. Our role is to expand opportunity, strengthen trust, and
                   open a global market for legal practice.
                 </p>
-                <p className="mb-8 font-bold">The Jurii Team</p>
+                <p className="mb-8 font-bold text-primary">The Jurii Team</p>
               </div>
             </div>
           </div>

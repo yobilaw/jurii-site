@@ -18,7 +18,7 @@ import { Button } from "@/components/ui/button"
 import solutionSectionImg from "@/public/images/stock/istockphoto-1067351778-540px.jpg"
 import painSectionImg from "@/public/images/stock/istockphoto-1480254699-540px.jpg"
 import featureSectionImg from "@/public/images/stock/istockphoto-2173915109.jpg"
-import student from "@/public/images/stock/student5.jpg"
+import student from "@/public/images/stock/istockphoto-2190428324-540px.jpg"
 
 export const metadata: Metadata = {
   title: "Students | Jurii",
@@ -218,7 +218,6 @@ export default function StudentsHome() {
         thumbWidth={540}
         thumbHeight={520}
         thumbAlt="Modal video thumbnail"
-        video="/videos/video.mp4"
       >
         <p className="text-xl text-gray-400 mb-8">
           Jurii gives law students access to resources, mentoring opportunities, and real-world

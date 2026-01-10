@@ -1,19 +1,19 @@
-import Image, { StaticImageData } from "next/image";
-import ModalVideo from "../../modal-video";
-import { ReactNode } from "react";
+import Image, { type StaticImageData } from "next/image"
+import type { ReactNode } from "react"
+import ModalVideo from "../../modal-video"
 
 interface HeroSubpageProps {
-  title: string;
-  children?: ReactNode;
+  title: string
+  children?: ReactNode
   /** Right-side image (required) */
-  thumb: StaticImageData | string;
-  thumbWidth: number;
-  thumbHeight: number;
-  thumbAlt: string;
+  thumb: StaticImageData | string
+  thumbWidth: number
+  thumbHeight: number
+  thumbAlt: string
   /** Optional right-side video */
-  video?: string;
-  videoWidth?: number;
-  videoHeight?: number;
+  video?: string
+  videoWidth?: number
+  videoHeight?: number
 }
 
 export default function HeroSubpage({
@@ -32,15 +32,9 @@ export default function HeroSubpage({
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6">
         <div className="py-12 md:py-20">
           <div className="max-w-xl mx-auto md:max-w-none md:flex md:items-center md:space-x-8 lg:space-x-16 xl:space-x-20 space-y-16 md:space-y-0">
-
             {/* Left side */}
-            <div
-              className="text-center md:text-left md:min-w-[30rem]"
-              data-aos="fade-right"
-            >
-              <h1 className="text-4xl font-semibold pb-5 md:text-5xl">
-                {title}
-              </h1>
+            <div className="text-center md:text-left md:min-w-[30rem]" data-aos="fade-right">
+              <h1 className="text-4xl font-semibold pb-5 md:text-5xl">{title}</h1>
               {children}
             </div>
 
@@ -68,10 +62,9 @@ export default function HeroSubpage({
                 </figure>
               )}
             </div>
-
           </div>
         </div>
       </div>
     </header>
-  );
+  )
 }
