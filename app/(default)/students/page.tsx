@@ -229,9 +229,9 @@ export default function StudentsHome() {
           <Button variant="default" size="lg" className="w-full sm:w-auto" asChild>
             <Link href="/join-waitlist">Join as a Student</Link>
           </Button>
-          <Button variant="secondary" size="lg" className="w-full sm:w-auto" asChild>
-            <Link href="#0">Explore Opportunities</Link>
-          </Button>
+          {/* <Button variant="secondary" size="lg" className="w-full sm:w-auto" asChild> */}
+          {/*   <Link href="#0">Explore Opportunities</Link> */}
+          {/* </Button> */}
         </div>
       </HeroSubpage>
       <InfoSection1Partial
@@ -375,18 +375,18 @@ export default function StudentsHome() {
                 </Link>
               </Button>
             </div>
-            <div data-aos="fade-up" data-aos-delay={600}>
-              <Button
-                variant={"secondary"}
-                size={"lg"}
-                className="bg-accent w-full sm:w-auto"
-                asChild
-              >
-                <Link href="/join-waitlist">
-                  <span className="relative inline-flex items-center">Explore Opportunities</span>
-                </Link>
-              </Button>
-            </div>
+            {/* <div data-aos="fade-up" data-aos-delay={600}> */}
+            {/*   <Button */}
+            {/*     variant={"secondary"} */}
+            {/*     size={"lg"} */}
+            {/*     className="bg-accent w-full sm:w-auto" */}
+            {/*     asChild */}
+            {/*   > */}
+            {/*     <Link href="/join-waitlist"> */}
+            {/*       <span className="relative inline-flex items-center">Explore Opportunities</span> */}
+            {/*     </Link> */}
+            {/*   </Button> */}
+            {/* </div> */}
           </div>
         </div>
       </CtaSectionPartial>

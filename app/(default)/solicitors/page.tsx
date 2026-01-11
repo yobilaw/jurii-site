@@ -385,7 +385,7 @@ export default function SolicitorsHome() {
                 className="bg-accent w-full sm:w-auto"
                 asChild
               >
-                <Link href="#0">
+                <Link href="/request-demo">
                   <span className="relative inline-flex items-center">Request a Demo</span>
                 </Link>
               </Button>

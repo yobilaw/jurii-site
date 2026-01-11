@@ -231,7 +231,7 @@ export default function BarristersHome() {
             <Link href="/join-waitlist">Create Your Profile</Link>
           </Button>
           <Button variant="secondary" size="lg" className="w-full sm:w-auto" asChild>
-            <Link href="#0">Request a Demo</Link>
+            <Link href="/request-demo">Request a Demo</Link>
           </Button>
         </div>
       </HeroSubpage>
@@ -383,7 +383,7 @@ export default function BarristersHome() {
                 className="bg-accent w-full sm:w-auto"
                 asChild
               >
-                <Link href="#0">
+                <Link href="/request-demo">
                   <span className="relative inline-flex items-center">Request a Demo</span>
                 </Link>
               </Button>

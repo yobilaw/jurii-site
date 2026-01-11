@@ -30,7 +30,7 @@ export default function HeroHome() {
                   </div>
                   <div data-aos="fade-up" data-aos-delay={600}>
                     <Button variant={"secondary"} size={"lg"} className="w-full sm:w-auto" asChild>
-                      <Link href="#0">Request a Demo</Link>
+                      <Link href="/request-demo">Request a Demo</Link>
                     </Button>
                   </div>
                 </div>
