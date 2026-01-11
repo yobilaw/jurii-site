@@ -2,6 +2,7 @@
 
 import Image, { type StaticImageData } from "next/image"
 import type { FC, ReactNode } from "react"
+import { cn } from "@/lib/utils"
 
 interface InfoSectionProps {
   sectionTitle?: string
@@ -45,7 +46,13 @@ export const InfoSection1Partial: FC<InfoSectionProps> = (props) => {
               data-aos="fade-up"
             >
               <div className="relative flex flex-col">
-                <figure className="relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-foreground before:via-background/50 before:bg-foreground">
+                <figure
+                  className={cn(
+                    "relative overflow-hidden rounded-2xl",
+                    !props.thumbOpacity &&
+                      "before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-foreground before:via-background/50 before:bg-foreground",
+                  )}
+                >
                   <Image
                     className={`opacity-${props.thumbOpacity ? props.thumbOpacity : "80"}`}
                     width={props.thumbWidth}
