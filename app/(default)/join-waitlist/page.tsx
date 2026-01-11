@@ -7,20 +7,19 @@ import { Button } from "@/components/ui/button"
 import sectionImg from "@/public/images/540px_logo_nodes.jpg"
 
 export const metadata: Metadata = {
-  title: "Solicitors | Jurii",
+  title: "Join the Waitlist | Jurii",
   description:
-    "Jurii enables solicitors to instruct, collaborate, and manage legal work efficiently through a secure, modern legal collaboration platform.",
+    "Jurii is a modern legal collaboration platform currently available by invite only. Join the waitlist to register your interest and be notified when access becomes available.",
 
   applicationName: "Jurii",
 
   keywords: [
-    "solicitors",
+    "jurii waitlist",
     "legal collaboration platform",
-    "lawtech for solicitors",
-    "instructing barristers",
-    "legal workflow software",
-    "secure legal communication",
-    "jurii solicitors",
+    "lawtech early access",
+    "legal professionals waitlist",
+    "invite only lawtech",
+    "jurii early access",
   ],
 
   authors: [{ name: "Jurii" }],
@@ -33,10 +32,10 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Solicitors | Jurii",
+    title: "Join the Jurii Waitlist",
     description:
-      "A modern platform designed to help solicitors instruct, collaborate, and deliver legal work with confidence.",
-    url: "https://jurii.io/solicitors",
+      "Jurii is onboarding a small group of legal professionals. Join the waitlist to register your interest in a modern, secure legal collaboration platform.",
+    url: "https://jurii.io/join-waitlist",
     siteName: "Jurii",
     type: "website",
     locale: "en_GB",
@@ -45,27 +44,27 @@ export const metadata: Metadata = {
         url: "https://jurii.io/og/home.png",
         width: 1200,
         height: 630,
-        alt: "Jurii for Solicitors – Modern Legal Collaboration",
+        alt: "Jurii – Join the Waitlist",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Solicitors | Jurii",
+    title: "Join the Jurii Waitlist",
     description:
-      "Jurii provides solicitors with secure infrastructure for modern legal collaboration and instruction management.",
+      "Jurii is currently invite-only. Join the waitlist to register your interest and receive updates when access becomes available.",
     images: ["https://jurii.io/og/home.png"],
   },
 
   alternates: {
-    canonical: "https://jurii.io/solicitors",
+    canonical: "https://jurii.io/join-waitlist",
   },
 
   category: "lawtech",
 }
 
-export default function SolicitorsHome() {
+export default function JoinWaitListPage() {
   return (
     <>
       <InfoSection1Partial

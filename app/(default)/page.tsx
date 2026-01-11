@@ -89,7 +89,7 @@ export default function Home() {
           <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center space-y-4 sm:space-y-0 sm:space-x-4">
             <div data-aos="fade-up" data-aos-delay={400}>
               <Button variant={"secondary"} className="w-full sm:w-auto" size={"lg"} asChild>
-                <Link href="#0">
+                <Link href={"/join-waitlist"} className="cursor-pointer">
                   <span className="relative inline-flex items-center">Get Started</span>
                 </Link>
               </Button>

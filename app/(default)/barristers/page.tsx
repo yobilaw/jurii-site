@@ -228,7 +228,7 @@ export default function BarristersHome() {
 
         <div className="max-w-xs mx-auto sm:max-w-none sm:flex sm:justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4">
           <Button variant="default" size="lg" className="w-full sm:w-auto" asChild>
-            <Link href="#0">Create Your Profile</Link>
+            <Link href="/join-waitlist">Create Your Profile</Link>
           </Button>
           <Button variant="secondary" size="lg" className="w-full sm:w-auto" asChild>
             <Link href="#0">Request a Demo</Link>
@@ -371,7 +371,7 @@ export default function BarristersHome() {
           <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center space-y-4 sm:space-y-0 sm:space-x-4">
             <div data-aos="fade-up" data-aos-delay={400}>
               <Button variant={"secondary"} size={"lg"} className="w-full sm:w-auto" asChild>
-                <Link href="#0">
+                <Link href="/join-waitlist">
                   <span className="relative inline-flex items-center">Create Your Profile</span>
                 </Link>
               </Button>

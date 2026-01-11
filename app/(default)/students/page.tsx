@@ -227,7 +227,7 @@ export default function StudentsHome() {
 
         <div className="max-w-xs mx-auto sm:max-w-none sm:flex sm:justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4">
           <Button variant="default" size="lg" className="w-full sm:w-auto" asChild>
-            <Link href="#0">Join as a Student</Link>
+            <Link href="/join-waitlist">Join as a Student</Link>
           </Button>
           <Button variant="secondary" size="lg" className="w-full sm:w-auto" asChild>
             <Link href="#0">Explore Opportunities</Link>
@@ -382,7 +382,7 @@ export default function StudentsHome() {
                 className="bg-accent w-full sm:w-auto"
                 asChild
               >
-                <Link href="#0">
+                <Link href="/join-waitlist">
                   <span className="relative inline-flex items-center">Explore Opportunities</span>
                 </Link>
               </Button>

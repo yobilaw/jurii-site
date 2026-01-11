@@ -166,11 +166,15 @@ export default function Header() {
           <NavigationMenuBar />
           <NavigationMenuMobile />
           <ul className="hidden md:flex flex-1 items-center justify-end gap-3">
+            {/* <li> */}
+            {/*   <Link href={"/join-waitlist"} className="cursor-pointer"> */}
+            {/*     <Button variant={"default"}>Sign In</Button> */}
+            {/*   </Link> */}
+            {/* </li> */}
             <li>
-              <Button variant={"default"}>Sign In</Button>
-            </li>
-            <li>
-              <Button variant={"secondary"}>Register</Button>
+              <Button variant={"secondary"} asChild>
+                <Link href="/join-waitlist">Join Waiting List</Link>
+              </Button>
             </li>
           </ul>
         </div>

@@ -25,7 +25,7 @@ export default function HeroHome() {
                 <div className="mx-auto max-w-xs space-y-4 sm:space-y-0 sm:space-x-4 sm:flex sm:max-w-none sm:justify-center">
                   <div data-aos="fade-up" data-aos-delay={400}>
                     <Button variant={"default"} size={"lg"} className="w-full sm:w-auto" asChild>
-                      <Link href="#0">Get Started</Link>
+                      <Link href="/join-waitlist">Get Started</Link>
                     </Button>
                   </div>
                   <div data-aos="fade-up" data-aos-delay={600}>
