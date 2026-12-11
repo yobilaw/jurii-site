@@ -39,15 +39,23 @@ export const getPage = cache(async (slug: string): Promise<Page | null> => {
   return useFallback && Object.hasOwn(pages, slug) ? pages[slug] : null
 })
 
+/** The CMS sends nullable dates as `{ Time, Valid }`. */
+function withDate(post: Post): Post {
+  const date = post.published_at as unknown as string | { Time: string; Valid: boolean } | null
+  if (!date || typeof date === "string") return post
+  return { ...post, published_at: date.Valid ? date.Time : null }
+}
+
 export const getPost = cache(async (slug: string): Promise<Post | null> => {
   const preview = await previewItem("post", slug)
-  if (preview) return preview as Post
-  return cmsGet<Post>(`/posts/${encodeURIComponent(slug)}`, [tags.post(slug)])
+  if (preview) return withDate(preview as Post)
+  const post = await cmsGet<Post>(`/posts/${encodeURIComponent(slug)}`, [tags.post(slug)])
+  return post && withDate(post)
 })
 
 export const listPosts = cache(async (): Promise<Post[]> => {
   const res = await soft(cmsGet<{ data: Post[] }>("/posts?limit=100", [tags.posts]))
-  return res?.data ?? []
+  return res?.data.map(withDate) ?? []
 })
 
 export const getMenu = cache(async (): Promise<Menu> => {
