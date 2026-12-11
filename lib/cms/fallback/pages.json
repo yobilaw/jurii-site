@@ -207,25 +207,8 @@
           "eyebrow": "Questions",
           "heading": "Common questions",
           "show_all_link": true,
-          "items": [
-            {
-              "question": "What is Jurii?",
-              "answer": "Jurii is a professional platform where solicitors, barristers, firms and clients can find each other, exchange instructions and enquiries, and communicate securely. It is a technology platform, not a law firm."
-            },
-            {
-              "question": "Is Jurii free?",
-              "answer": "Your core profile and direct enquiries are free. If we introduce paid features, we will explain them clearly before they apply to you."
-            },
-            {
-              "question": "Where is Jurii available?",
-              "answer": "We are launching in England and Wales, starting with family and immigration law."
-            },
-            {
-              "question": "Does Jurii guarantee work?",
-              "answer": "No. Jurii helps the right people find each other and work together. We do not promise enquiries or instructions."
-            }
-          ],
-          "id": "home-9"
+          "id": "home-9",
+          "shared_list": "home"
         },
         {
           "type": "custom:post_grid",
@@ -412,25 +395,8 @@
           "eyebrow": "Questions",
           "heading": "Questions from solicitors",
           "show_all_link": true,
-          "items": [
-            {
-              "question": "Can I use Jurii alongside my case management system?",
-              "answer": "Yes. Jurii handles the instruction and the conversation with counsel and clients. EXPORT_AND_INTEGRATION_OPTIONS"
-            },
-            {
-              "question": "Who can see the documents I share?",
-              "answer": "Only the people you share them with on that instruction or enquiry."
-            },
-            {
-              "question": "Can my firm join as a team?",
-              "answer": "Yes. Firms can join as an organisation with owners, lawyers and staff. See [firms and chambers](/firms-and-chambers)."
-            },
-            {
-              "question": "What does it cost?",
-              "answer": "Your core profile and direct enquiries are free. We will set out any paid features clearly before they apply."
-            }
-          ],
-          "id": "solicitors-8"
+          "id": "solicitors-8",
+          "shared_list": "solicitors"
         }
       ]
     }
@@ -612,25 +578,8 @@
           "eyebrow": "Questions",
           "heading": "Questions from barristers",
           "show_all_link": true,
-          "items": [
-            {
-              "question": "Can my clerk manage instructions for me?",
-              "answer": "Yes. Chambers can join as an organisation and give clerks access to the instructions they manage."
-            },
-            {
-              "question": "Do I have to accept public access work?",
-              "answer": "No. Public access is shown on your profile only if you choose to accept it and are eligible to."
-            },
-            {
-              "question": "What does Jurii check on my profile?",
-              "answer": "Profiles show a clear label for what Jurii has checked, such as VERIFICATION_CHECKS. Anything we have not checked is not labelled as verified."
-            },
-            {
-              "question": "What does it cost?",
-              "answer": "Your core profile is free. We will set out any paid features clearly before they apply."
-            }
-          ],
-          "id": "barristers-7"
+          "id": "barristers-7",
+          "shared_list": "barristers"
         }
       ]
     }
@@ -774,25 +723,8 @@
           "eyebrow": "Questions",
           "heading": "Questions from organisations",
           "show_all_link": true,
-          "items": [
-            {
-              "question": "How many people can we add?",
-              "answer": "ORGANISATION_MEMBER_LIMIT"
-            },
-            {
-              "question": "Can a lawyer belong to more than one organisation?",
-              "answer": "MULTIPLE_ORGANISATION_ANSWER"
-            },
-            {
-              "question": "Who owns our data?",
-              "answer": "Your organisation does. See our [privacy policy](/legal/privacy-policy) for how we process it."
-            },
-            {
-              "question": "Do you offer a demo?",
-              "answer": "Yes. [Request a demo](/demo) and we will walk your team through it."
-            }
-          ],
-          "id": "firms-and-chambers-6"
+          "id": "firms-and-chambers-6",
+          "shared_list": "firms"
         }
       ]
     }
@@ -1307,25 +1239,8 @@
           "eyebrow": "Questions",
           "heading": "About founding membership",
           "show_all_link": true,
-          "items": [
-            {
-              "question": "Is there a cost?",
-              "answer": "No. Your core profile and direct enquiries are free. If we introduce paid features we will agree terms with you before they apply."
-            },
-            {
-              "question": "What happens when the pilot ends?",
-              "answer": "Your profile stays live. We will talk to you about what comes next well before the end date."
-            },
-            {
-              "question": "Can my whole firm apply?",
-              "answer": "Yes. Choose \"Firm owner or partner\" and tell us your team size."
-            },
-            {
-              "question": "I am not in family or immigration law. Can I apply?",
-              "answer": "You can, and we will keep your details. We are prioritising those areas first."
-            }
-          ],
-          "id": "founding-members-7"
+          "id": "founding-members-7",
+          "shared_list": "founding"
         }
       ]
     }
@@ -1550,7 +1465,8 @@
             {
               "section": "General",
               "question": "What is Jurii?",
-              "answer": "A professional platform where solicitors, barristers, firms, clients and students can find each other, exchange instructions and enquiries, and communicate securely."
+              "answer": "A professional platform where solicitors, barristers, firms, clients and students can find each other, exchange instructions and enquiries, and communicate securely. It is a technology platform, not a law firm.",
+              "show_on": ["home"]
             },
             {
               "section": "General",
@@ -1560,7 +1476,8 @@
             {
               "section": "General",
               "question": "Where is Jurii available?",
-              "answer": "England and Wales, starting with family and immigration law."
+              "answer": "England and Wales, starting with family and immigration law.",
+              "show_on": ["home"]
             },
             {
               "section": "General",
@@ -1570,22 +1487,62 @@
             {
               "section": "For professionals",
               "question": "What does Jurii cost?",
-              "answer": "Your core profile and direct enquiries are free. If we introduce paid features, we will explain them clearly before they apply."
+              "answer": "Your core profile and direct enquiries are free. If we introduce paid features, we will explain them clearly before they apply.",
+              "show_on": ["home", "solicitors", "barristers"]
             },
             {
               "section": "For professionals",
               "question": "Does Jurii guarantee work?",
-              "answer": "No. We help the right people find each other. We do not promise enquiries or instructions."
+              "answer": "No. We help the right people find each other. We do not promise enquiries or instructions.",
+              "show_on": ["home"]
             },
             {
               "section": "For professionals",
               "question": "What does Jurii check on my profile?",
-              "answer": "Profiles show a clear label for what Jurii has checked, such as VERIFICATION_CHECKS. Anything not checked is not labelled as verified."
+              "answer": "Profiles show a clear label for what Jurii has checked, such as VERIFICATION_CHECKS. Anything not checked is not labelled as verified.",
+              "show_on": ["barristers"]
             },
             {
               "section": "For professionals",
               "question": "Can my whole team join?",
-              "answer": "Yes. Firms and chambers can join as an organisation with owners, lawyers and staff."
+              "answer": "Yes. Firms and chambers can join as an organisation with owners, lawyers and staff. See [firms and chambers](/firms-and-chambers).",
+              "show_on": ["solicitors"]
+            },
+            {
+              "section": "For professionals",
+              "question": "Can I use Jurii alongside my case management system?",
+              "answer": "Yes. Jurii handles the instruction and the conversation with counsel and clients. EXPORT_AND_INTEGRATION_OPTIONS",
+              "show_on": ["solicitors"]
+            },
+            {
+              "section": "For professionals",
+              "question": "Can my clerk manage instructions for me?",
+              "answer": "Yes. Chambers can join as an organisation and give clerks access to the instructions they manage.",
+              "show_on": ["barristers"]
+            },
+            {
+              "section": "For professionals",
+              "question": "Do I have to accept public access work?",
+              "answer": "No. Public access is shown on your profile only if you choose to accept it and are eligible to.",
+              "show_on": ["barristers"]
+            },
+            {
+              "section": "For firms and chambers",
+              "question": "How many people can we add?",
+              "answer": "ORGANISATION_MEMBER_LIMIT",
+              "show_on": ["firms"]
+            },
+            {
+              "section": "For firms and chambers",
+              "question": "Can a lawyer belong to more than one organisation?",
+              "answer": "MULTIPLE_ORGANISATION_ANSWER",
+              "show_on": ["firms"]
+            },
+            {
+              "section": "For firms and chambers",
+              "question": "Do you offer a demo?",
+              "answer": "Yes. [Request a demo](/demo) and we will walk your team through it.",
+              "show_on": ["firms"]
             },
             {
               "section": "For people seeking help",
@@ -1613,6 +1570,30 @@
               "answer": "PILOT_LENGTH from your setup date. Your profile stays live afterwards."
             },
             {
+              "section": "Founding members",
+              "question": "Is there a cost?",
+              "answer": "No. Your core profile and direct enquiries are free. If we introduce paid features we will agree terms with you before they apply.",
+              "show_on": ["founding"]
+            },
+            {
+              "section": "Founding members",
+              "question": "What happens when the pilot ends?",
+              "answer": "Your profile stays live. We will talk to you about what comes next well before the end date.",
+              "show_on": ["founding"]
+            },
+            {
+              "section": "Founding members",
+              "question": "Can my whole firm apply?",
+              "answer": "Yes. Choose \"Firm owner or partner\" and tell us your team size.",
+              "show_on": ["founding"]
+            },
+            {
+              "section": "Founding members",
+              "question": "I am not in family or immigration law. Can I apply?",
+              "answer": "You can, and we will keep your details. We are prioritising those areas first.",
+              "show_on": ["founding"]
+            },
+            {
               "section": "Security and data",
               "question": "Where is my data stored?",
               "answer": "DATA_HOSTING_REGION"
@@ -1620,7 +1601,14 @@
             {
               "section": "Security and data",
               "question": "Who can see my documents?",
-              "answer": "Only the people you share them with on that instruction or enquiry."
+              "answer": "Only the people you share them with on that instruction or enquiry.",
+              "show_on": ["solicitors"]
+            },
+            {
+              "section": "Security and data",
+              "question": "Who owns our data?",
+              "answer": "Your organisation does. See our [privacy policy](/legal/privacy-policy) for how we process it.",
+              "show_on": ["firms"]
             },
             {
               "section": "Security and data",

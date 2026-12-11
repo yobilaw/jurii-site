@@ -101,3 +101,27 @@ test("without WebGL the network is a still drawing", async ({ page }) => {
   await art.first().scrollIntoViewIfNeeded()
   await expect(art.first()).toBeVisible()
 })
+
+test("other pages show the shared questions picked for them", async ({ page }) => {
+  for (const [route, question] of [
+    ["/", "What is Jurii?"],
+    ["/solicitors", "Can I use Jurii alongside my case management system?"],
+    ["/barristers", "Do I have to accept public access work?"],
+    ["/firms-and-chambers", "Who owns our data?"],
+    ["/founding-members", "What happens when the pilot ends?"],
+  ]) {
+    await page.goto(route)
+    await expect(page.locator("main summary")).toHaveCount(4)
+    await expect(page.locator("main summary").filter({ hasText: question })).toBeVisible()
+  }
+})
+
+test("phones load the 3D network only after a touch or scroll", async ({ page, isMobile }) => {
+  test.skip(!isMobile, "wider screens load it straight away")
+  await page.goto("/founding-members")
+  await page.waitForLoadState("networkidle")
+  const canvas = page.locator("main canvas")
+  await expect(canvas).toHaveCount(0)
+  await page.mouse.wheel(0, 400)
+  await expect(canvas).toHaveCount(1)
+})

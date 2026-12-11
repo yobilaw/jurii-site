@@ -5,13 +5,17 @@ import { cn } from "@/lib/utils"
 import { NetworkArt } from "./network-art"
 import { startNetwork } from "./network-scene"
 
+const WAKE = ["scroll", "pointerdown", "keydown"] as const
+
 /**
- * The three.js network. Decorative: it stops while off screen, draws a single
- * still frame for reduced motion, and shows a still drawing without WebGL.
+ * The three.js network. Decorative: it stops while off screen and draws a single
+ * still frame for reduced motion. Phones show a light drawing until the first
+ * touch or scroll, so three.js does not slow the page while it loads. Without
+ * WebGL the drawing stays.
  */
 export function NetworkCanvas({ dark = false, className }: { dark?: boolean; className?: string }) {
   const ref = useRef<HTMLDivElement>(null)
-  const [failed, setFailed] = useState(false)
+  const [drawing, setDrawing] = useState(false)
 
   useEffect(() => {
     const host = ref.current
@@ -22,10 +26,11 @@ export function NetworkCanvas({ dark = false, className }: { dark?: boolean; cla
     const start = () => {
       startNetwork(host, dark)
         .then((cleanup) => {
-          if (cancelled) cleanup()
-          else stop = cleanup
+          if (cancelled) return cleanup()
+          stop = cleanup
+          setDrawing(false)
         })
-        .catch(() => setFailed(true))
+        .catch(() => setDrawing(true))
     }
     // three.js is only fetched once the network is actually on screen (never
     // where CSS hides it), and after the page has had a moment to settle.
@@ -37,9 +42,22 @@ export function NetworkCanvas({ dark = false, className }: { dark?: boolean; cla
         else start()
       }, 600)
     })
-    watcher.observe(host)
+    const stopWaiting = () => {
+      for (const type of WAKE) window.removeEventListener(type, wake)
+    }
+    function wake() {
+      stopWaiting()
+      if (host) watcher.observe(host)
+    }
+
+    if (window.matchMedia("(max-width: 767px)").matches) {
+      setDrawing(true)
+      for (const type of WAKE) window.addEventListener(type, wake, { passive: true })
+    } else wake()
+
     return () => {
       cancelled = true
+      stopWaiting()
       watcher.disconnect()
       window.clearTimeout(timer)
       stop?.()
@@ -48,7 +66,7 @@ export function NetworkCanvas({ dark = false, className }: { dark?: boolean; cla
 
   return (
     <div ref={ref} aria-hidden="true" className={cn("pointer-events-none", className)}>
-      {failed && <NetworkArt seed={9} dark={dark} />}
+      {drawing && <NetworkArt seed={9} dark={dark} />}
     </div>
   )
 }
