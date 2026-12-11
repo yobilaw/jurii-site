@@ -215,6 +215,7 @@ export async function startNetwork(host: HTMLElement, dark: boolean): Promise<()
   })
   watcher.observe(host)
   resize()
+
   if (!still) frame = requestAnimationFrame(loop)
 
   return () => {

@@ -3,13 +3,13 @@ import type { Block, CustomProfileCardBlock } from "@/lib/cms/blocks"
 import { PROSE_TYPES, Prose, SimpleHero, StatsRow, TeamRow } from "./basic"
 import { CardGridBlock } from "./CardGridBlock"
 import { ContactCtaBlock } from "./ContactCtaBlock"
-import { FaqBlock } from "./FaqBlock"
 import { FoundersBandBlock } from "./FoundersBandBlock"
 import { InstructionThreadBlock } from "./InstructionThreadBlock"
 import { NetworkFoundationBlock } from "./NetworkFoundationBlock"
 import { NetworkHeroBlock } from "./NetworkHeroBlock"
 import { PostGridBlock } from "./PostGridBlock"
 import { ProfileCardBlock } from "./ProfileCardBlock"
+import { SharedFaqBlock } from "./SharedFaqBlock"
 import { SpecListBlock } from "./SpecListBlock"
 import { StatementBlockBlock } from "./StatementBlockBlock"
 import { StepsBlock } from "./StepsBlock"
@@ -35,7 +35,7 @@ function renderOne(block: Block, id?: string): ReactNode {
     case "custom:founders_band":
       return <FoundersBandBlock block={block} />
     case "custom:faq":
-      return <FaqBlock block={block} />
+      return <SharedFaqBlock block={block} />
     case "custom:post_grid":
       return <PostGridBlock block={block} />
     case "cardGrid":

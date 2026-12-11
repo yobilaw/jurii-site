@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { CookieSettingsButton } from "@/components/consent/settings-button"
 import { CmsForm } from "@/components/forms/cms-form"
 import { linkHref } from "@/lib/cms/links"
 import type { FooterColumn, CmsForm as Form, SiteSettings } from "@/lib/cms/types"
@@ -71,7 +72,10 @@ export function Footer({
         </div>
         <div className="mt-14 flex flex-wrap justify-between gap-4 border-t border-ink-line pt-6 text-[13px] leading-relaxed">
           <p className="max-w-3xl">{settings.regulatory_statement}</p>
-          <ul className="flex gap-5">
+          <ul className="flex flex-wrap gap-5">
+            <li>
+              <CookieSettingsButton />
+            </li>
             {settings.social_links?.map((social) => (
               <li key={social.url}>
                 <SmartLink href={social.url} className="hover:text-white">

@@ -258,7 +258,9 @@ export interface CustomFaqBlock {
     answer: string
     question: string
     section?: string
+    show_on?: ("barristers" | "firms" | "founding" | "home" | "solicitors")[]
   }[]
+  shared_list?: "barristers" | "firms" | "founding" | "home" | "solicitors"
   show_all_link?: boolean
 }
 

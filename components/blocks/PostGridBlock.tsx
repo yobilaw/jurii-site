@@ -42,6 +42,7 @@ export async function PostGridBlock({ block }: { block: CustomPostGridBlock }) {
           count={block.count}
           featured={block.show_featured}
           filters={block.show_filters}
+          titleTag={block.heading ? "h3" : "h2"}
         />
       )}
     </Section>

@@ -2,11 +2,15 @@ import type { Metadata } from "next"
 import { JetBrains_Mono, TASA_Orbiter } from "next/font/google"
 import { draftMode } from "next/headers"
 import type { ReactNode } from "react"
+import { CookieConsent } from "@/components/consent/cookie-consent"
+import { KEY as CONSENT_KEY } from "@/components/consent/store"
 import { Footer } from "@/components/site/footer"
 import { Header } from "@/components/site/header"
+import { JsonLd } from "@/components/site/json-ld"
 import { getFooter, getForm, getMenu, getSettings } from "@/lib/cms/content"
 import { linkHref } from "@/lib/cms/links"
 import { siteUrl } from "@/lib/site-url"
+import { organization } from "@/lib/structured-data"
 import { cn } from "@/lib/utils"
 import "./globals.css"
 
@@ -39,7 +43,16 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   const { isEnabled: preview } = await draftMode()
 
   return (
-    <html lang="en-GB" className={cn(tasa.variable, mono.variable)}>
+    <html lang="en-GB" className={cn(tasa.variable, mono.variable)} suppressHydrationWarning>
+      <head>
+        <script
+          // Runs before the first paint: no cookie banner for someone who has chosen.
+          // biome-ignore lint/security/noDangerouslySetInnerHtml: a fixed string
+          dangerouslySetInnerHTML={{
+            __html: `try{if(localStorage.getItem("${CONSENT_KEY}"))document.documentElement.dataset.consent="set"}catch(e){}`,
+          }}
+        />
+      </head>
       <body className="overflow-x-hidden font-sans antialiased">
         {preview && (
           <p className="bg-mint px-4 py-2 text-center text-sm font-semibold text-ink">
@@ -49,9 +62,11 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
             </a>
           </p>
         )}
+        <JsonLd data={organization(settings.display_name)} />
         <Header links={links} />
         <main>{children}</main>
         <Footer columns={footer} settings={settings} newsletter={newsletter} />
+        <CookieConsent />
       </body>
     </html>
   )

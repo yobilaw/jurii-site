@@ -18,10 +18,10 @@ export function ProfileCardBlock({ block }: { block: CustomProfileCardBlock }) {
         )}
       </div>
       <div>
-        <h3 className="flex items-center gap-2 text-[22px] font-bold tracking-tight">
+        <p className="flex items-center gap-2 text-[22px] font-bold tracking-tight">
           {block.name}
           <Hub size={22} />
-        </h3>
+        </p>
         <p className="text-[15px] text-muted-foreground">
           {[block.role, block.organisation].filter(Boolean).join(" · ")}
         </p>
