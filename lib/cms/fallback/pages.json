@@ -1,0 +1,2079 @@
+{
+  "home": {
+    "slug": "home",
+    "title": "Home",
+    "seo_title": "Jurii: Legal work, connected",
+    "seo_description": "The professional platform where solicitors, barristers and clients find each other, communicate securely and work together.",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "custom:network_hero",
+          "variant": "hub_pair",
+          "heading": "Legal work,\nconnected.",
+          "subtitle": "Jurii is the professional platform where solicitors, barristers and clients find each other, communicate securely and work together.",
+          "left_label": "Solicitor",
+          "right_label": "Barrister",
+          "primary_cta": {
+            "label": "Become a founding member",
+            "url": "/founding-members"
+          },
+          "secondary_cta": {
+            "label": "Request a demo",
+            "url": "/demo"
+          },
+          "footnote": "Launching in England and Wales · Family and immigration law first",
+          "id": "home-1"
+        },
+        {
+          "type": "cardGrid",
+          "heading": "It starts with one connection.",
+          "columns": 3,
+          "alignment": "left",
+          "cards": [
+            {
+              "id": "c1",
+              "title": "One instruction",
+              "body": "A solicitor instructs a barrister, with messages and documents in one secure place."
+            },
+            {
+              "id": "c2",
+              "title": "A trusted circle",
+              "body": "Discover verified professionals and organisations beyond the people you already know."
+            },
+            {
+              "id": "c3",
+              "title": "A connected profession",
+              "body": "Clients, firms, chambers and the next generation, on common ground."
+            }
+          ],
+          "id": "home-2"
+        },
+        {
+          "type": "custom:network_foundation",
+          "eyebrow": "Jurii · Professional collaboration",
+          "heading": "The foundation for\nlegal collaboration.",
+          "body": "Every enquiry, instruction and conversation moves through one secure place, between the people it belongs to.",
+          "id": "home-3"
+        },
+        {
+          "type": "custom:spec_list",
+          "eyebrow": "01 · What you can do",
+          "heading": "Focused on the work that matters first.",
+          "intro": "We are starting with the everyday work between legal professionals, and getting it right.",
+          "numbered": true,
+          "rows": [
+            {
+              "title": "Instructions",
+              "description": "Send and accept instructions between solicitors, barristers and other legal professionals."
+            },
+            {
+              "title": "Discovery",
+              "description": "Find and connect with professionals beyond your own network."
+            },
+            {
+              "title": "Client enquiries",
+              "description": "People who need help reach the right professional directly."
+            },
+            {
+              "title": "Secure communication",
+              "description": "Messages and documents shared only with the people involved."
+            },
+            {
+              "title": "Organisations",
+              "description": "Firms and chambers work as teams, with clear roles."
+            },
+            {
+              "title": "The next generation",
+              "description": "Students connect with the profession they are about to join."
+            }
+          ],
+          "id": "home-4"
+        },
+        {
+          "type": "custom:spec_list",
+          "eyebrow": "02 · Who it is for",
+          "heading": "Built for everyone in the work.",
+          "numbered": false,
+          "rows": [
+            {
+              "title": "Solicitors",
+              "description": "Instruct counsel and take enquiries",
+              "href": "/solicitors"
+            },
+            {
+              "title": "Barristers",
+              "description": "Be found and instructed",
+              "href": "/barristers"
+            },
+            {
+              "title": "Firms and chambers",
+              "description": "Bring your whole team",
+              "href": "/firms-and-chambers"
+            },
+            {
+              "title": "Students",
+              "description": "Connect with the profession",
+              "href": "/students"
+            },
+            {
+              "title": "Need legal help?",
+              "description": "Find the right professional",
+              "href": "/find-legal-help"
+            }
+          ],
+          "id": "home-5"
+        },
+        {
+          "type": "custom:instruction_thread",
+          "eyebrow": "03 · In practice",
+          "heading": "Instructions, without the inbox.",
+          "body": "Send an instruction, agree the detail and share the papers in one thread that everyone involved can see.",
+          "link": {
+            "label": "See how instructions work",
+            "url": "/solicitors"
+          },
+          "thread_title": "Counsel for final hearing",
+          "thread_status": "Accepted",
+          "attachment_name": "hearing-bundle.pdf",
+          "messages": [
+            {
+              "sender": "Barrister",
+              "text": "Happy to take this. Could you share the bundle?",
+              "outgoing": false
+            },
+            {
+              "sender": "Solicitor",
+              "text": "Shared below. Hearing date confirmed.",
+              "outgoing": true
+            }
+          ],
+          "id": "home-6"
+        },
+        {
+          "type": "cardGrid",
+          "columns": 3,
+          "alignment": "left",
+          "cards": [
+            {
+              "id": "p1",
+              "title": "Only the people involved",
+              "body": "Work is shared with the parties to it, and no one else."
+            },
+            {
+              "id": "p2",
+              "title": "Clear about who is who",
+              "body": "Profiles show what Jurii has checked, and what it has not."
+            },
+            {
+              "id": "p3",
+              "title": "Every step, accounted for",
+              "body": "A clear record of who did what, and when."
+            }
+          ],
+          "id": "home-7"
+        },
+        {
+          "type": "custom:founders_band",
+          "eyebrow": "Founding members · now open",
+          "heading": "Help shape Jurii from day one.",
+          "body": "We are inviting a small first group of solicitors, barristers and firms in family and immigration law. You get hands-on setup and a direct line to the team building it.",
+          "primary_cta": {
+            "label": "Apply to join",
+            "url": "/founding-members"
+          },
+          "secondary_cta": {
+            "label": "How it works",
+            "url": "/founding-members"
+          },
+          "points": [
+            {
+              "text": "Your core profile is free"
+            },
+            {
+              "text": "Guided setup for you and your team"
+            },
+            {
+              "text": "A direct line to the product team"
+            },
+            {
+              "text": "Any future terms agreed with you first"
+            }
+          ],
+          "id": "home-8"
+        },
+        {
+          "type": "custom:faq",
+          "eyebrow": "Questions",
+          "heading": "Common questions",
+          "show_all_link": true,
+          "items": [
+            {
+              "question": "What is Jurii?",
+              "answer": "Jurii is a professional platform where solicitors, barristers, firms and clients can find each other, exchange instructions and enquiries, and communicate securely. It is a technology platform, not a law firm."
+            },
+            {
+              "question": "Is Jurii free?",
+              "answer": "Your core profile and direct enquiries are free. If we introduce paid features, we will explain them clearly before they apply to you."
+            },
+            {
+              "question": "Where is Jurii available?",
+              "answer": "We are launching in England and Wales, starting with family and immigration law."
+            },
+            {
+              "question": "Does Jurii guarantee work?",
+              "answer": "No. Jurii helps the right people find each other and work together. We do not promise enquiries or instructions."
+            }
+          ],
+          "id": "home-9"
+        },
+        {
+          "type": "custom:post_grid",
+          "heading": "From the blog",
+          "count": 3,
+          "id": "home-10"
+        }
+      ]
+    }
+  },
+  "solicitors": {
+    "slug": "solicitors",
+    "title": "Solicitors",
+    "seo_title": "",
+    "seo_description": "Instruct counsel and take client enquiries in one place.",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "custom:network_hero",
+          "variant": "network",
+          "eyebrow": "For solicitors",
+          "heading": "Instruct counsel and take enquiries in one place.",
+          "subtitle": "Find the right barrister, send a complete instruction and keep every message and document together. Clients can reach you directly from your profile.",
+          "primary_cta": {
+            "label": "Become a founding member",
+            "url": "/founding-members"
+          },
+          "secondary_cta": {
+            "label": "Request a demo",
+            "url": "/demo"
+          },
+          "id": "solicitors-1"
+        },
+        {
+          "type": "custom:profile_card",
+          "name": "Amira Hassan",
+          "initials": "AH",
+          "role": "Solicitor",
+          "organisation": "EXAMPLE_FIRM_NAME",
+          "status": "Accepting instructions",
+          "is_example": true,
+          "tags": [
+            {
+              "label": "Family law"
+            },
+            {
+              "label": "Children arrangements"
+            },
+            {
+              "label": "Financial remedy"
+            }
+          ],
+          "id": "solicitors-2"
+        },
+        {
+          "type": "cardGrid",
+          "heading": "Everything around the instruction, in one thread.",
+          "columns": 3,
+          "alignment": "left",
+          "cards": [
+            {
+              "id": "c1",
+              "title": "Find counsel",
+              "body": "Search barristers by practice area, experience and availability, then see exactly what Jurii has checked.",
+              "icon": {
+                "library": "lucide",
+                "name": "search"
+              }
+            },
+            {
+              "id": "c2",
+              "title": "Send complete instructions",
+              "body": "Scope, key dates, fee basis and papers go together, so counsel has what they need to say yes.",
+              "icon": {
+                "library": "lucide",
+                "name": "send"
+              }
+            },
+            {
+              "id": "c3",
+              "title": "Take client enquiries",
+              "body": "Your public profile lets people who need help contact you directly, with the detail you ask for.",
+              "icon": {
+                "library": "lucide",
+                "name": "inbox"
+              }
+            }
+          ],
+          "id": "solicitors-3"
+        },
+        {
+          "type": "custom:steps",
+          "eyebrow": "How an instruction works",
+          "heading": "From first message to accepted, without the chasing.",
+          "theme": "ink",
+          "steps": [
+            {
+              "title": "Find",
+              "body": "Shortlist barristers who practise in the area and are accepting instructions."
+            },
+            {
+              "title": "Instruct",
+              "body": "Send the instruction with scope, dates and documents attached."
+            },
+            {
+              "title": "Agree",
+              "body": "Counsel accepts, declines or asks a question in the same thread."
+            },
+            {
+              "title": "Work",
+              "body": "Messages, papers and updates stay in one place for everyone involved."
+            }
+          ],
+          "id": "solicitors-4"
+        },
+        {
+          "type": "custom:instruction_thread",
+          "eyebrow": "Your profile",
+          "heading": "A profile you can share anywhere.",
+          "body": "Your jurii.me page shows your practice areas, experience and how to contact you. Add it to your email signature, firm website or LinkedIn.",
+          "thread_title": "Counsel for final hearing",
+          "thread_status": "Accepted",
+          "attachment_name": "hearing-bundle.pdf",
+          "messages": [
+            {
+              "sender": "Barrister",
+              "text": "Happy to take this. Could you share the bundle?"
+            },
+            {
+              "sender": "Solicitor",
+              "text": "Shared below. Hearing date confirmed.",
+              "outgoing": true
+            }
+          ],
+          "id": "solicitors-5"
+        },
+        {
+          "type": "custom:statement_block",
+          "heading": "Clear about what Jurii is",
+          "points": [
+            {
+              "text": "Jurii is a technology platform, not a law firm. You remain responsible for your professional obligations."
+            },
+            {
+              "text": "We do not promise enquiries or instructions. Profiles help the right people find you."
+            },
+            {
+              "text": "Your core profile and direct enquiries are free."
+            },
+            {
+              "text": "Messages and documents are shared only with the people involved in the work."
+            }
+          ],
+          "id": "solicitors-6"
+        },
+        {
+          "type": "custom:founders_band",
+          "eyebrow": "Founding members · now open",
+          "heading": "Help shape Jurii from day one.",
+          "body": "We are inviting a small first group of solicitors, barristers and firms in family and immigration law.",
+          "primary_cta": {
+            "label": "Apply to join",
+            "url": "/founding-members"
+          },
+          "points": [
+            {
+              "text": "Your core profile is free"
+            },
+            {
+              "text": "Guided setup for you and your team"
+            },
+            {
+              "text": "A direct line to the product team"
+            },
+            {
+              "text": "Any future terms agreed with you first"
+            }
+          ],
+          "id": "solicitors-7"
+        },
+        {
+          "type": "custom:faq",
+          "eyebrow": "Questions",
+          "heading": "Questions from solicitors",
+          "show_all_link": true,
+          "items": [
+            {
+              "question": "Can I use Jurii alongside my case management system?",
+              "answer": "Yes. Jurii handles the instruction and the conversation with counsel and clients. EXPORT_AND_INTEGRATION_OPTIONS"
+            },
+            {
+              "question": "Who can see the documents I share?",
+              "answer": "Only the people you share them with on that instruction or enquiry."
+            },
+            {
+              "question": "Can my firm join as a team?",
+              "answer": "Yes. Firms can join as an organisation with owners, lawyers and staff. See [firms and chambers](/firms-and-chambers)."
+            },
+            {
+              "question": "What does it cost?",
+              "answer": "Your core profile and direct enquiries are free. We will set out any paid features clearly before they apply."
+            }
+          ],
+          "id": "solicitors-8"
+        }
+      ]
+    }
+  },
+  "barristers": {
+    "slug": "barristers",
+    "title": "Barristers",
+    "seo_title": "",
+    "seo_description": "Be found by the solicitors and clients who need your expertise.",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "custom:network_hero",
+          "variant": "network",
+          "eyebrow": "For barristers",
+          "heading": "Be found by the people who need your expertise.",
+          "subtitle": "A professional profile that solicitors and clients can trust, and instructions that arrive with everything you need to decide.",
+          "primary_cta": {
+            "label": "Become a founding member",
+            "url": "/founding-members"
+          },
+          "secondary_cta": {
+            "label": "Request a demo",
+            "url": "/demo"
+          },
+          "id": "barristers-1"
+        },
+        {
+          "type": "custom:profile_card",
+          "name": "Daniel Osei",
+          "initials": "DO",
+          "role": "Barrister",
+          "organisation": "EXAMPLE_CHAMBERS_NAME",
+          "status": "Accepting instructions",
+          "is_example": true,
+          "tags": [
+            {
+              "label": "Immigration"
+            },
+            {
+              "label": "Asylum appeals"
+            },
+            {
+              "label": "Judicial review"
+            }
+          ],
+          "details": [
+            {
+              "label": "Call",
+              "value": "CALL_YEAR"
+            },
+            {
+              "label": "Public access",
+              "value": "Accepts public access work"
+            },
+            {
+              "label": "Chambers",
+              "value": "EXAMPLE_CHAMBERS_NAME"
+            }
+          ],
+          "id": "barristers-2"
+        },
+        {
+          "type": "cardGrid",
+          "heading": "Spend less time on the back-and-forth.",
+          "columns": 3,
+          "alignment": "left",
+          "cards": [
+            {
+              "id": "c1",
+              "title": "A profile that works for you",
+              "body": "Practice areas, call year, chambers and availability, in one link you can share.",
+              "icon": {
+                "library": "lucide",
+                "name": "user"
+              }
+            },
+            {
+              "id": "c2",
+              "title": "Complete instructions",
+              "body": "Scope, dates, fee basis and papers arrive together. Ask questions in the same thread.",
+              "icon": {
+                "library": "lucide",
+                "name": "file-text"
+              }
+            },
+            {
+              "id": "c3",
+              "title": "Work with your clerks",
+              "body": "Chambers can manage instructions with clerks and members on the same team.",
+              "icon": {
+                "library": "lucide",
+                "name": "users"
+              }
+            }
+          ],
+          "id": "barristers-3"
+        },
+        {
+          "type": "custom:spec_list",
+          "eyebrow": "Public access",
+          "heading": "Clear about how you can be instructed.",
+          "intro": "Your profile shows whether you accept public access work, so clients only see the routes that apply to you. Solicitors can always instruct you in the usual way.",
+          "numbered": false,
+          "rows": [
+            {
+              "title": "Instructed by a solicitor",
+              "description": "Always available on your profile"
+            },
+            {
+              "title": "Public access",
+              "description": "Shown only if you accept it"
+            },
+            {
+              "title": "Verification label",
+              "description": "Shows what Jurii has checked"
+            },
+            {
+              "title": "BSB guidance",
+              "description": "Guidance on public and licensed access",
+              "href": "https://www.barstandardsboard.org.uk/"
+            }
+          ],
+          "id": "barristers-4"
+        },
+        {
+          "type": "custom:steps",
+          "eyebrow": "Receiving an instruction",
+          "heading": "Decide quickly, with everything in front of you.",
+          "theme": "ink",
+          "steps": [
+            {
+              "title": "Notified",
+              "body": "A new instruction arrives with the scope, dates and fee basis."
+            },
+            {
+              "title": "Review",
+              "body": "Read the papers and check the dates against your diary."
+            },
+            {
+              "title": "Respond",
+              "body": "Accept, decline or ask a question, in the same thread."
+            },
+            {
+              "title": "Work",
+              "body": "Every message and document stays with the instruction."
+            }
+          ],
+          "id": "barristers-5"
+        },
+        {
+          "type": "custom:founders_band",
+          "eyebrow": "Founding members · now open",
+          "heading": "Help shape Jurii from day one.",
+          "body": "We are inviting a small first group of solicitors, barristers and firms in family and immigration law.",
+          "primary_cta": {
+            "label": "Apply to join",
+            "url": "/founding-members"
+          },
+          "points": [
+            {
+              "text": "Your core profile is free"
+            },
+            {
+              "text": "Guided setup for you and your team"
+            },
+            {
+              "text": "A direct line to the product team"
+            },
+            {
+              "text": "Any future terms agreed with you first"
+            }
+          ],
+          "id": "barristers-6"
+        },
+        {
+          "type": "custom:faq",
+          "eyebrow": "Questions",
+          "heading": "Questions from barristers",
+          "show_all_link": true,
+          "items": [
+            {
+              "question": "Can my clerk manage instructions for me?",
+              "answer": "Yes. Chambers can join as an organisation and give clerks access to the instructions they manage."
+            },
+            {
+              "question": "Do I have to accept public access work?",
+              "answer": "No. Public access is shown on your profile only if you choose to accept it and are eligible to."
+            },
+            {
+              "question": "What does Jurii check on my profile?",
+              "answer": "Profiles show a clear label for what Jurii has checked, such as VERIFICATION_CHECKS. Anything we have not checked is not labelled as verified."
+            },
+            {
+              "question": "What does it cost?",
+              "answer": "Your core profile is free. We will set out any paid features clearly before they apply."
+            }
+          ],
+          "id": "barristers-7"
+        }
+      ]
+    }
+  },
+  "firms-and-chambers": {
+    "slug": "firms-and-chambers",
+    "title": "Firms and chambers",
+    "seo_title": "",
+    "seo_description": "Bring your whole team to Jurii, with clear roles for owners, lawyers and staff.",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "custom:network_hero",
+          "variant": "network",
+          "eyebrow": "For firms and chambers",
+          "heading": "Bring your whole team.",
+          "subtitle": "One organisation on Jurii, with clear roles for owners, lawyers and staff. Enquiries reach the right person, and nobody sees more than they should.",
+          "primary_cta": {
+            "label": "Request a demo",
+            "url": "/demo"
+          },
+          "secondary_cta": {
+            "label": "Become a founding member",
+            "url": "/founding-members"
+          },
+          "id": "firms-and-chambers-1"
+        },
+        {
+          "type": "cardGrid",
+          "heading": "Everyone has the access their job needs.",
+          "columns": 3,
+          "alignment": "left",
+          "cards": [
+            {
+              "id": "r1",
+              "title": "Owners",
+              "body": "Set up the organisation, manage members and decide who can see what. Edit the organisation profile and see all enquiries and instructions."
+            },
+            {
+              "id": "r2",
+              "title": "Lawyers",
+              "body": "Take enquiries, send and receive instructions, keep a personal public profile and work with colleagues on a matter."
+            },
+            {
+              "id": "r3",
+              "title": "Staff",
+              "body": "Clerks, assistants and practice managers route enquiries, manage diaries and documents, and access only what they are given."
+            }
+          ],
+          "id": "firms-and-chambers-2"
+        },
+        {
+          "type": "custom:steps",
+          "eyebrow": "Getting started",
+          "heading": "Set up in an afternoon, with us alongside you.",
+          "intro": "Founding organisations get guided setup from the Jurii team.",
+          "theme": "ink",
+          "steps": [
+            {
+              "title": "Create the organisation",
+              "body": "Add your firm or chambers details and public profile."
+            },
+            {
+              "title": "Invite your team",
+              "body": "Add lawyers and staff, and choose each person’s role."
+            },
+            {
+              "title": "Set routing",
+              "body": "Decide who receives new enquiries and instructions."
+            },
+            {
+              "title": "Go live",
+              "body": "Publish your profiles and share them with clients and colleagues."
+            }
+          ],
+          "id": "firms-and-chambers-3"
+        },
+        {
+          "type": "cardGrid",
+          "columns": 3,
+          "alignment": "left",
+          "cards": [
+            {
+              "id": "f1",
+              "title": "Shared enquiries",
+              "body": "New enquiries arrive with the organisation and can be assigned to the right lawyer.",
+              "icon": {
+                "library": "lucide",
+                "name": "inbox"
+              }
+            },
+            {
+              "id": "f2",
+              "title": "Permissions that fit",
+              "body": "Owners decide who can see each matter, document and conversation.",
+              "icon": {
+                "library": "lucide",
+                "name": "lock"
+              }
+            },
+            {
+              "id": "f3",
+              "title": "One organisation profile",
+              "body": "A public page for your firm or chambers, linked to each member’s profile.",
+              "icon": {
+                "library": "lucide",
+                "name": "globe"
+              }
+            }
+          ],
+          "id": "firms-and-chambers-4"
+        },
+        {
+          "type": "custom:founders_band",
+          "eyebrow": "Founding members · now open",
+          "heading": "Help shape Jurii from day one.",
+          "body": "We are inviting a small first group of solicitors, barristers and firms in family and immigration law.",
+          "primary_cta": {
+            "label": "Apply to join",
+            "url": "/founding-members"
+          },
+          "points": [
+            {
+              "text": "Your core profile is free"
+            },
+            {
+              "text": "Guided setup for you and your team"
+            },
+            {
+              "text": "A direct line to the product team"
+            },
+            {
+              "text": "Any future terms agreed with you first"
+            }
+          ],
+          "id": "firms-and-chambers-5"
+        },
+        {
+          "type": "custom:faq",
+          "eyebrow": "Questions",
+          "heading": "Questions from organisations",
+          "show_all_link": true,
+          "items": [
+            {
+              "question": "How many people can we add?",
+              "answer": "ORGANISATION_MEMBER_LIMIT"
+            },
+            {
+              "question": "Can a lawyer belong to more than one organisation?",
+              "answer": "MULTIPLE_ORGANISATION_ANSWER"
+            },
+            {
+              "question": "Who owns our data?",
+              "answer": "Your organisation does. See our [privacy policy](/legal/privacy-policy) for how we process it."
+            },
+            {
+              "question": "Do you offer a demo?",
+              "answer": "Yes. [Request a demo](/demo) and we will walk your team through it."
+            }
+          ],
+          "id": "firms-and-chambers-6"
+        }
+      ]
+    }
+  },
+  "find-legal-help": {
+    "slug": "find-legal-help",
+    "title": "Find legal help",
+    "seo_title": "",
+    "seo_description": "Find solicitors and barristers in family and immigration law across England and Wales.",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "custom:network_hero",
+          "variant": "search",
+          "eyebrow": "Find legal help",
+          "heading": "Find the right lawyer for your situation.",
+          "subtitle": "Search solicitors and barristers in family and immigration law across England and Wales, and contact them directly.",
+          "topics": [
+            {
+              "label": "Divorce"
+            },
+            {
+              "label": "Child arrangements"
+            },
+            {
+              "label": "Financial remedy"
+            },
+            {
+              "label": "Visas"
+            },
+            {
+              "label": "Asylum"
+            },
+            {
+              "label": "Immigration appeals"
+            }
+          ],
+          "id": "find-legal-help-1"
+        },
+        {
+          "type": "custom:steps",
+          "eyebrow": "How it works",
+          "heading": "Straight to the professional, no middleman.",
+          "theme": "light",
+          "steps": [
+            {
+              "title": "Search",
+              "body": "Describe what you need and where you are."
+            },
+            {
+              "title": "Compare",
+              "body": "Read profiles, practice areas and what Jurii has checked."
+            },
+            {
+              "title": "Enquire",
+              "body": "Send a short, private enquiry. It is free to send."
+            },
+            {
+              "title": "Hear back",
+              "body": "The professional replies to you directly about next steps and fees."
+            }
+          ],
+          "id": "find-legal-help-2"
+        },
+        {
+          "type": "custom:profile_card",
+          "name": "Amira Hassan",
+          "initials": "AH",
+          "role": "Solicitor",
+          "organisation": "EXAMPLE_FIRM_NAME",
+          "status": "Accepting instructions",
+          "is_example": true,
+          "tags": [
+            {
+              "label": "Family law"
+            },
+            {
+              "label": "Divorce"
+            }
+          ],
+          "id": "find-legal-help-3"
+        },
+        {
+          "type": "custom:profile_card",
+          "name": "Daniel Osei",
+          "initials": "DO",
+          "role": "Barrister",
+          "organisation": "EXAMPLE_CHAMBERS_NAME",
+          "status": "Accepting instructions",
+          "is_example": true,
+          "tags": [
+            {
+              "label": "Immigration"
+            },
+            {
+              "label": "Appeals"
+            }
+          ],
+          "id": "find-legal-help-4"
+        },
+        {
+          "type": "custom:profile_card",
+          "name": "Rachel Lee",
+          "initials": "RL",
+          "role": "Solicitor",
+          "organisation": "EXAMPLE_FIRM_NAME",
+          "status": "Replies within 2 working days",
+          "is_example": true,
+          "tags": [
+            {
+              "label": "Immigration"
+            },
+            {
+              "label": "Visas"
+            }
+          ],
+          "id": "find-legal-help-5"
+        },
+        {
+          "type": "custom:statement_block",
+          "heading": "Good to know",
+          "points": [
+            {
+              "text": "Jurii is not a law firm and does not give legal advice. The professional you contact will advise you."
+            },
+            {
+              "text": "Sending an enquiry is free. Any fees are agreed directly with the professional before work starts."
+            },
+            {
+              "text": "Your enquiry is private and only shared with the professional you send it to."
+            },
+            {
+              "text": "We currently cover England and Wales, starting with family and immigration law."
+            }
+          ],
+          "id": "find-legal-help-6"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Need urgent help?",
+          "id": "find-legal-help-7"
+        },
+        {
+          "type": "paragraph",
+          "text": "If you are in danger, call 999. For free, confidential support, contact URGENT_HELPLINE_DETAILS.",
+          "id": "find-legal-help-8"
+        },
+        {
+          "type": "cta",
+          "label": "Read the FAQ",
+          "href": "/faq",
+          "id": "find-legal-help-9"
+        }
+      ]
+    }
+  },
+  "students": {
+    "slug": "students",
+    "title": "Students",
+    "seo_title": "",
+    "seo_description": "Get closer to the legal profession you are joining.",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "custom:network_hero",
+          "variant": "network",
+          "eyebrow": "For students",
+          "heading": "Get closer to the profession you are joining.",
+          "subtitle": "See how legal work really moves, follow the people and organisations you admire, and hear about opportunities as they are shared.",
+          "primary_cta": {
+            "label": "Join the student list",
+            "url": "#students-form"
+          },
+          "secondary_cta": {
+            "label": "For universities",
+            "url": "/contact"
+          },
+          "id": "students-1"
+        },
+        {
+          "type": "cardGrid",
+          "heading": "A view from inside the work.",
+          "columns": 3,
+          "alignment": "left",
+          "cards": [
+            {
+              "id": "c1",
+              "title": "A student profile",
+              "body": "Show your interests, studies and the areas of law you want to work in.",
+              "icon": {
+                "library": "lucide",
+                "name": "user"
+              }
+            },
+            {
+              "id": "c2",
+              "title": "Discover the profession",
+              "body": "Explore solicitors, barristers, firms and chambers by practice area.",
+              "icon": {
+                "library": "lucide",
+                "name": "search"
+              }
+            },
+            {
+              "id": "c3",
+              "title": "Learn how work moves",
+              "body": "Plain guides to instructions, chambers and clerks, from the people who do it.",
+              "icon": {
+                "library": "lucide",
+                "name": "book-open"
+              }
+            }
+          ],
+          "id": "students-2"
+        },
+        {
+          "type": "contactCta",
+          "heading": "Be first in when students open.",
+          "text": "Tell us where you study and what interests you.",
+          "primary_cta": {
+            "label": "Join the list",
+            "href": "#students-form"
+          },
+          "form_key": "student-list",
+          "theme": "light",
+          "id": "students-3"
+        }
+      ]
+    }
+  },
+  "about": {
+    "slug": "about",
+    "title": "About",
+    "seo_title": "",
+    "seo_description": "Why we are building Jurii, and where we are starting.",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "custom:network_hero",
+          "variant": "network",
+          "eyebrow": "About Jurii",
+          "heading": "We are building the place where legal work connects.",
+          "subtitle": "A technology company starting with a focused product, for a profession that deserves better tools.",
+          "id": "about-1"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "It started with one phone call too many.",
+          "id": "about-2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jurii began when FOUNDER_NAME watched his sister, a solicitor, spend days trying to find the right barrister for a case. The expertise existed. The way to reach it did not.",
+          "id": "about-3"
+        },
+        {
+          "type": "paragraph",
+          "text": "Talking with solicitors, barristers and firms, the same pattern kept appearing: good people, important work, and too much time lost to finding each other, chasing replies and passing papers around.",
+          "id": "about-4"
+        },
+        {
+          "type": "paragraph",
+          "text": "We are building Jurii to give that work a proper home: one secure place where the legal profession and the people it serves can connect and get on with it.",
+          "id": "about-5"
+        },
+        {
+          "type": "cardGrid",
+          "heading": "Principles we build by.",
+          "columns": 4,
+          "alignment": "left",
+          "cards": [
+            {
+              "id": "v1",
+              "title": "Open",
+              "body": "Make it easier to find and reach the right professional."
+            },
+            {
+              "id": "v2",
+              "title": "Direct",
+              "body": "Connect people without unnecessary middle steps."
+            },
+            {
+              "id": "v3",
+              "title": "Precise",
+              "body": "Say exactly what we check and what we do not."
+            },
+            {
+              "id": "v4",
+              "title": "Lasting",
+              "body": "Build carefully, for a profession that thinks in decades."
+            }
+          ],
+          "id": "about-6"
+        },
+        {
+          "type": "stats",
+          "rows": [
+            {
+              "label": "Jurisdiction",
+              "text": "England and Wales"
+            },
+            {
+              "label": "Practice areas",
+              "text": "Family, immigration"
+            },
+            {
+              "label": "Who",
+              "text": "Professionals and clients"
+            }
+          ],
+          "id": "about-7"
+        },
+        {
+          "type": "teamProfileRow",
+          "heading": "The people behind Jurii.",
+          "orientation": "center",
+          "alternate": false,
+          "profiles": [
+            {
+              "id": "t1",
+              "name": "FOUNDER_NAME",
+              "role": "Founder"
+            },
+            {
+              "id": "t2",
+              "name": "TEAM_MEMBER_NAME",
+              "role": "TEAM_MEMBER_ROLE"
+            },
+            {
+              "id": "t3",
+              "name": "ADVISER_ONE_NAME",
+              "role": "Adviser"
+            },
+            {
+              "id": "t4",
+              "name": "ADVISER_TWO_NAME",
+              "role": "Adviser"
+            }
+          ],
+          "id": "about-8"
+        },
+        {
+          "type": "custom:founders_band",
+          "eyebrow": "Founding members · now open",
+          "heading": "Help shape Jurii from day one.",
+          "body": "We are inviting a small first group of solicitors, barristers and firms in family and immigration law.",
+          "primary_cta": {
+            "label": "Apply to join",
+            "url": "/founding-members"
+          },
+          "id": "about-9"
+        }
+      ]
+    }
+  },
+  "founding-members": {
+    "slug": "founding-members",
+    "title": "Founding members",
+    "seo_title": "",
+    "seo_description": "Apply to join the first group of solicitors, barristers and firms on Jurii.",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "custom:network_hero",
+          "variant": "ink",
+          "eyebrow": "Founding members · applications open",
+          "heading": "Help build the platform\nyour profession runs on.",
+          "subtitle": "We are inviting a small first group of solicitors, barristers and firms in family and immigration law in England and Wales. Get set up properly, use Jurii on real work, and shape what we build next.",
+          "primary_cta": {
+            "label": "Apply now",
+            "url": "#apply"
+          },
+          "secondary_cta": {
+            "label": "How it works",
+            "url": "#how"
+          },
+          "id": "founding-members-1"
+        },
+        {
+          "type": "cardGrid",
+          "heading": "More than early access.",
+          "columns": 4,
+          "alignment": "left",
+          "cards": [
+            {
+              "id": "g1",
+              "title": "Guided setup",
+              "body": "We help you and your team set up profiles, roles and routing, one to one.",
+              "icon": {
+                "library": "lucide",
+                "name": "user"
+              }
+            },
+            {
+              "id": "g2",
+              "title": "Live from day one",
+              "body": "Your public profile is ready to share as soon as we launch.",
+              "icon": {
+                "library": "lucide",
+                "name": "globe"
+              }
+            },
+            {
+              "id": "g3",
+              "title": "A direct line to the team",
+              "body": "Talk to the people building Jurii, not a ticket queue.",
+              "icon": {
+                "library": "lucide",
+                "name": "mail"
+              }
+            },
+            {
+              "id": "g4",
+              "title": "Your core profile is free",
+              "body": "Profiles and direct enquiries are free. Any future terms are agreed with you first.",
+              "icon": {
+                "library": "lucide",
+                "name": "check"
+              }
+            }
+          ],
+          "id": "founding-members-2"
+        },
+        {
+          "type": "custom:spec_list",
+          "eyebrow": "What we ask",
+          "heading": "A partnership, not a free trial.",
+          "numbered": false,
+          "rows": [
+            {
+              "title": "Use it on real work",
+              "description": "Send and receive instructions and enquiries through Jurii where it fits."
+            },
+            {
+              "title": "Tell us what is wrong",
+              "description": "Short feedback as you go, and what would make it better."
+            },
+            {
+              "title": "Join a monthly call",
+              "description": "30 minutes with the product team during the founding period."
+            }
+          ],
+          "id": "founding-members-3"
+        },
+        {
+          "type": "custom:steps",
+          "eyebrow": "How it works",
+          "heading": "From application to live in SETUP_TIMEFRAME.",
+          "theme": "ink",
+          "steps": [
+            {
+              "title": "Apply",
+              "body": "Tell us about you and your practice. It takes three minutes."
+            },
+            {
+              "title": "Intro call",
+              "body": "A 20-minute call to check fit and answer your questions."
+            },
+            {
+              "title": "Setup",
+              "body": "We set up your profile and team with you."
+            },
+            {
+              "title": "Live",
+              "body": "Start using Jurii on real work, with us close by."
+            }
+          ],
+          "id": "founding-members-4"
+        },
+        {
+          "type": "custom:statement_block",
+          "heading": "The terms, plainly",
+          "points": [
+            {
+              "text": "Founding membership is a pilot that runs for PILOT_LENGTH from your setup date."
+            },
+            {
+              "text": "Your core profile and direct enquiries are free during and after the pilot."
+            },
+            {
+              "text": "If we introduce paid features, we will explain them and agree any terms with you before they apply."
+            },
+            {
+              "text": "You can leave at any time and ask us to remove your profile."
+            },
+            {
+              "text": "Founding membership does not guarantee enquiries or instructions."
+            }
+          ],
+          "id": "founding-members-5"
+        },
+        {
+          "type": "contactCta",
+          "heading": "Join the founding group.",
+          "text": "Places are limited so we can support everyone properly.",
+          "primary_cta": {
+            "label": "Apply to join",
+            "href": "#apply"
+          },
+          "form_key": "founding-application",
+          "theme": "light",
+          "id": "founding-members-6"
+        },
+        {
+          "type": "custom:faq",
+          "eyebrow": "Questions",
+          "heading": "About founding membership",
+          "show_all_link": true,
+          "items": [
+            {
+              "question": "Is there a cost?",
+              "answer": "No. Your core profile and direct enquiries are free. If we introduce paid features we will agree terms with you before they apply."
+            },
+            {
+              "question": "What happens when the pilot ends?",
+              "answer": "Your profile stays live. We will talk to you about what comes next well before the end date."
+            },
+            {
+              "question": "Can my whole firm apply?",
+              "answer": "Yes. Choose \"Firm owner or partner\" and tell us your team size."
+            },
+            {
+              "question": "I am not in family or immigration law. Can I apply?",
+              "answer": "You can, and we will keep your details. We are prioritising those areas first."
+            }
+          ],
+          "id": "founding-members-7"
+        }
+      ]
+    }
+  },
+  "demo": {
+    "slug": "demo",
+    "title": "Request a demo",
+    "seo_title": "",
+    "seo_description": "A 30-minute walkthrough of Jurii, shaped around how your firm or chambers works.",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "custom:network_hero",
+          "variant": "network",
+          "eyebrow": "Request a demo",
+          "heading": "See Jurii with your own work in mind.",
+          "subtitle": "A 30-minute walkthrough with the team, shaped around how your firm or chambers works today.",
+          "id": "demo-1"
+        },
+        {
+          "type": "cardGrid",
+          "columns": 3,
+          "alignment": "left",
+          "cards": [
+            {
+              "id": "d1",
+              "title": "30 minutes, online",
+              "body": "At a time that works for you.",
+              "icon": {
+                "library": "lucide",
+                "name": "calendar"
+              }
+            },
+            {
+              "id": "d2",
+              "title": "Bring your team",
+              "body": "Partners, lawyers, clerks and practice managers.",
+              "icon": {
+                "library": "lucide",
+                "name": "users"
+              }
+            },
+            {
+              "id": "d3",
+              "title": "Your questions answered",
+              "body": "Security, data, roles and how setup works.",
+              "icon": {
+                "library": "lucide",
+                "name": "file-text"
+              }
+            }
+          ],
+          "id": "demo-2"
+        },
+        {
+          "type": "contactCta",
+          "heading": "Book a walkthrough",
+          "text": "Tell us a little about your organisation and we will find a time that suits you.",
+          "primary_cta": {
+            "label": "Request a demo",
+            "href": "#demo-form"
+          },
+          "form_key": "demo-request",
+          "theme": "light",
+          "id": "demo-3"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "slug": "contact",
+    "title": "Contact",
+    "seo_title": "",
+    "seo_description": "Talk to the people building Jurii.",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "custom:network_hero",
+          "variant": "network",
+          "eyebrow": "Contact",
+          "heading": "Talk to the people building Jurii.",
+          "subtitle": "We read every message. Choose the best route below or send us a note.",
+          "id": "contact-1"
+        },
+        {
+          "type": "cardGrid",
+          "columns": 4,
+          "alignment": "left",
+          "cards": [
+            {
+              "id": "r1",
+              "title": "General",
+              "body": "Questions about Jurii. GENERAL_EMAIL",
+              "icon": {
+                "library": "lucide",
+                "name": "mail"
+              }
+            },
+            {
+              "id": "r2",
+              "title": "Support",
+              "body": "Help with your account or profile. SUPPORT_EMAIL",
+              "icon": {
+                "library": "lucide",
+                "name": "users"
+              }
+            },
+            {
+              "id": "r3",
+              "title": "Press",
+              "body": "Media and speaking requests. PRESS_EMAIL",
+              "icon": {
+                "library": "lucide",
+                "name": "file-text"
+              }
+            },
+            {
+              "id": "r4",
+              "title": "Privacy",
+              "body": "Data protection requests. PRIVACY_EMAIL",
+              "icon": {
+                "library": "lucide",
+                "name": "shield"
+              }
+            }
+          ],
+          "id": "contact-2"
+        },
+        {
+          "type": "contactCta",
+          "heading": "Send us a message",
+          "primary_cta": {
+            "label": "Send message",
+            "href": "#contact-form"
+          },
+          "form_key": "contact",
+          "theme": "light",
+          "id": "contact-3"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Company details",
+          "id": "contact-4"
+        },
+        {
+          "type": "stats",
+          "rows": [
+            {
+              "label": "Company",
+              "text": "LEGAL_COMPANY_NAME"
+            },
+            {
+              "label": "Company number",
+              "text": "COMPANY_NUMBER"
+            },
+            {
+              "label": "Registered office",
+              "text": "REGISTERED_ADDRESS"
+            },
+            {
+              "label": "ICO registration",
+              "text": "ICO_REGISTRATION_NUMBER"
+            }
+          ],
+          "id": "contact-5"
+        },
+        {
+          "type": "paragraph",
+          "text": "We cannot give legal advice. If you need help with a legal matter, [find a professional](/find-legal-help).",
+          "id": "contact-6"
+        }
+      ]
+    }
+  },
+  "blog": {
+    "slug": "blog",
+    "title": "Blog",
+    "seo_title": "",
+    "seo_description": "Notes on legal work, and on building Jurii.",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "custom:network_hero",
+          "variant": "network",
+          "eyebrow": "The Jurii blog",
+          "heading": "Notes on legal work, and building Jurii.",
+          "id": "blog-1"
+        },
+        {
+          "type": "custom:post_grid",
+          "count": 9,
+          "show_featured": true,
+          "show_filters": true,
+          "id": "blog-2"
+        }
+      ]
+    }
+  },
+  "faq": {
+    "slug": "faq",
+    "title": "FAQ",
+    "seo_title": "",
+    "seo_description": "Answers to common questions about Jurii.",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "custom:network_hero",
+          "variant": "network",
+          "eyebrow": "Help",
+          "heading": "Frequently asked questions",
+          "id": "faq-1"
+        },
+        {
+          "type": "custom:faq",
+          "heading": "All questions",
+          "items": [
+            {
+              "section": "General",
+              "question": "What is Jurii?",
+              "answer": "A professional platform where solicitors, barristers, firms, clients and students can find each other, exchange instructions and enquiries, and communicate securely."
+            },
+            {
+              "section": "General",
+              "question": "Is Jurii a law firm?",
+              "answer": "No. Jurii is a technology platform and does not give legal advice. Legal services are provided by the independent professionals you choose."
+            },
+            {
+              "section": "General",
+              "question": "Where is Jurii available?",
+              "answer": "England and Wales, starting with family and immigration law."
+            },
+            {
+              "section": "General",
+              "question": "Who is behind Jurii?",
+              "answer": "Jurii was founded by FOUNDER_NAME. Read our [story](/about)."
+            },
+            {
+              "section": "For professionals",
+              "question": "What does Jurii cost?",
+              "answer": "Your core profile and direct enquiries are free. If we introduce paid features, we will explain them clearly before they apply."
+            },
+            {
+              "section": "For professionals",
+              "question": "Does Jurii guarantee work?",
+              "answer": "No. We help the right people find each other. We do not promise enquiries or instructions."
+            },
+            {
+              "section": "For professionals",
+              "question": "What does Jurii check on my profile?",
+              "answer": "Profiles show a clear label for what Jurii has checked, such as VERIFICATION_CHECKS. Anything not checked is not labelled as verified."
+            },
+            {
+              "section": "For professionals",
+              "question": "Can my whole team join?",
+              "answer": "Yes. Firms and chambers can join as an organisation with owners, lawyers and staff."
+            },
+            {
+              "section": "For people seeking help",
+              "question": "Is it free to send an enquiry?",
+              "answer": "Yes. Fees for legal work are agreed directly with the professional before any work starts."
+            },
+            {
+              "section": "For people seeking help",
+              "question": "Who sees my enquiry?",
+              "answer": "Only the professional you send it to."
+            },
+            {
+              "section": "For people seeking help",
+              "question": "Can Jurii tell me which lawyer to choose?",
+              "answer": "No. We show clear, comparable profiles so you can decide."
+            },
+            {
+              "section": "Founding members",
+              "question": "What is founding membership?",
+              "answer": "A pilot for a small first group of practitioners, with guided setup and a direct line to our team. [Learn more](/founding-members)."
+            },
+            {
+              "section": "Founding members",
+              "question": "How long does it last?",
+              "answer": "PILOT_LENGTH from your setup date. Your profile stays live afterwards."
+            },
+            {
+              "section": "Security and data",
+              "question": "Where is my data stored?",
+              "answer": "DATA_HOSTING_REGION"
+            },
+            {
+              "section": "Security and data",
+              "question": "Who can see my documents?",
+              "answer": "Only the people you share them with on that instruction or enquiry."
+            },
+            {
+              "section": "Security and data",
+              "question": "How do I delete my account?",
+              "answer": "From your account settings, or by emailing PRIVACY_EMAIL."
+            }
+          ],
+          "id": "faq-2"
+        },
+        {
+          "type": "contactCta",
+          "heading": "Still have a question?",
+          "text": "We reply within REPLY_TIME.",
+          "primary_cta": {
+            "label": "Contact us",
+            "href": "/contact"
+          },
+          "theme": "dark",
+          "id": "faq-3"
+        }
+      ]
+    }
+  },
+  "legal": {
+    "slug": "legal",
+    "title": "Legal centre",
+    "seo_title": "",
+    "seo_description": "The terms and policies that govern how Jurii works.",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "custom:network_hero",
+          "variant": "network",
+          "eyebrow": "Legal centre",
+          "heading": "Clear terms, in plain English.",
+          "subtitle": "Everything that governs how Jurii works, and how we look after your information. Questions? Email LEGAL_EMAIL.",
+          "id": "legal-1"
+        },
+        {
+          "type": "cardGrid",
+          "columns": 3,
+          "alignment": "left",
+          "cards": [
+            {
+              "id": "l1",
+              "title": "Privacy policy",
+              "body": "How we collect, use and protect personal data.",
+              "cta": {
+                "label": "Read",
+                "href": "/legal/privacy-policy"
+              }
+            },
+            {
+              "id": "l2",
+              "title": "Terms of use",
+              "body": "The rules for using the Jurii website and platform.",
+              "cta": {
+                "label": "Read",
+                "href": "/legal/terms-of-use"
+              }
+            },
+            {
+              "id": "l3",
+              "title": "Professional terms",
+              "body": "Additional terms for professionals and organisations with a profile.",
+              "cta": {
+                "label": "Read",
+                "href": "/legal/professional-terms"
+              }
+            },
+            {
+              "id": "l4",
+              "title": "Cookie policy",
+              "body": "What cookies we use and how to control them.",
+              "cta": {
+                "label": "Read",
+                "href": "/legal/cookie-policy"
+              }
+            },
+            {
+              "id": "l5",
+              "title": "Acceptable use policy",
+              "body": "What is and is not allowed on Jurii.",
+              "cta": {
+                "label": "Read",
+                "href": "/legal/acceptable-use-policy"
+              }
+            },
+            {
+              "id": "l6",
+              "title": "Complaints procedure",
+              "body": "How to raise a concern about Jurii and how we respond.",
+              "cta": {
+                "label": "Read",
+                "href": "/legal/complaints-procedure"
+              }
+            },
+            {
+              "id": "l7",
+              "title": "Accessibility statement",
+              "body": "How we make Jurii usable for everyone.",
+              "cta": {
+                "label": "Read",
+                "href": "/legal/accessibility-statement"
+              }
+            },
+            {
+              "id": "l8",
+              "title": "Security",
+              "body": "How we protect your information and how to report a vulnerability.",
+              "cta": {
+                "label": "Read",
+                "href": "/legal/security"
+              }
+            }
+          ],
+          "id": "legal-2"
+        },
+        {
+          "type": "custom:statement_block",
+          "heading": "Jurii is not a law firm",
+          "points": [
+            {
+              "text": "Jurii is a technology platform. We do not give legal advice or provide legal services."
+            },
+            {
+              "text": "Professionals on Jurii are independent and responsible for their own regulatory obligations."
+            },
+            {
+              "text": "Jurii does not give legal advice about which professional to choose."
+            }
+          ],
+          "id": "legal-3"
+        }
+      ]
+    }
+  },
+  "not-found": {
+    "slug": "not-found",
+    "title": "Page not found",
+    "seo_title": "",
+    "seo_description": "",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "custom:network_hero",
+          "variant": "network",
+          "eyebrow": "Error 404",
+          "heading": "This page is not connected.",
+          "subtitle": "The link may be broken or the page may have moved. Try one of these instead.",
+          "primary_cta": {
+            "label": "Go home",
+            "url": "/"
+          },
+          "secondary_cta": {
+            "label": "Contact us",
+            "url": "/contact"
+          },
+          "id": "not-found-1"
+        }
+      ]
+    }
+  },
+  "privacy-policy": {
+    "slug": "privacy-policy",
+    "title": "Privacy policy",
+    "seo_title": "",
+    "seo_description": "",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Last updated LAST_UPDATED_DATE · Version POLICY_VERSION · Effective EFFECTIVE_DATE",
+          "id": "privacy-policy-1"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The short version",
+          "id": "privacy-policy-2"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "We only collect what we need to run Jurii.",
+            "Your work is shared only with the people you choose.",
+            "We never sell your personal data.",
+            "You can access, correct or delete your data at any time."
+          ],
+          "id": "privacy-policy-3"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Who we are",
+          "id": "privacy-policy-4"
+        },
+        {
+          "type": "paragraph",
+          "text": "LEGAL_COMPANY_NAME (\"Jurii\", \"we\") runs the Jurii website and platform. We are the controller of personal data described in this policy. Company number COMPANY_NUMBER, registered office REGISTERED_ADDRESS, ICO registration ICO_REGISTRATION_NUMBER.",
+          "id": "privacy-policy-5"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What we collect",
+          "id": "privacy-policy-6"
+        },
+        {
+          "type": "paragraph",
+          "text": "Account details (name, email, role), profile information you choose to publish, professional registration details you give us, messages and documents you share on the platform, and technical data such as device and usage information.",
+          "id": "privacy-policy-7"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How we use it",
+          "id": "privacy-policy-8"
+        },
+        {
+          "type": "paragraph",
+          "text": "To provide the platform, publish the profiles you ask us to, deliver enquiries and instructions, keep the service secure, meet our legal obligations and, with your consent, send you updates.",
+          "id": "privacy-policy-9"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Our lawful bases",
+          "id": "privacy-policy-10"
+        },
+        {
+          "type": "paragraph",
+          "text": "Contract (to provide the service you sign up for), legitimate interests (to keep Jurii secure and improve it), legal obligation, and consent where we ask for it. LAWFUL_BASES_TO_BE_CONFIRMED",
+          "id": "privacy-policy-11"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Who we share it with",
+          "id": "privacy-policy-12"
+        },
+        {
+          "type": "paragraph",
+          "text": "The people you choose to share work with, our service providers under contract (such as hosting and email), and authorities where the law requires. We do not sell personal data.",
+          "id": "privacy-policy-13"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "International transfers",
+          "id": "privacy-policy-14"
+        },
+        {
+          "type": "paragraph",
+          "text": "INTERNATIONAL_TRANSFER_DETAILS",
+          "id": "privacy-policy-15"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How long we keep it",
+          "id": "privacy-policy-16"
+        },
+        {
+          "type": "paragraph",
+          "text": "DATA_RETENTION_PERIODS",
+          "id": "privacy-policy-17"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Your rights",
+          "id": "privacy-policy-18"
+        },
+        {
+          "type": "paragraph",
+          "text": "You can ask to access, correct, delete or move your data, object to or restrict how we use it, and withdraw consent at any time. Email PRIVACY_EMAIL.",
+          "id": "privacy-policy-19"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Cookies",
+          "id": "privacy-policy-20"
+        },
+        {
+          "type": "paragraph",
+          "text": "We use essential cookies to run the site and, with your consent, analytics cookies. See our [cookie policy](/legal/cookie-policy).",
+          "id": "privacy-policy-21"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Complaints",
+          "id": "privacy-policy-22"
+        },
+        {
+          "type": "paragraph",
+          "text": "If you are unhappy with how we handle your data, contact us first. You can also complain to the Information Commissioner’s Office (ico.org.uk).",
+          "id": "privacy-policy-23"
+        }
+      ]
+    }
+  },
+  "terms-of-use": {
+    "slug": "terms-of-use",
+    "title": "Terms of use",
+    "seo_title": "",
+    "seo_description": "",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Last updated LAST_UPDATED_DATE · Version POLICY_VERSION · Effective EFFECTIVE_DATE",
+          "id": "terms-of-use-1"
+        },
+        {
+          "type": "paragraph",
+          "text": "TERMS_OF_USE_TEXT_TO_BE_WRITTEN_BY_LAWYER",
+          "id": "terms-of-use-2"
+        }
+      ]
+    }
+  },
+  "professional-terms": {
+    "slug": "professional-terms",
+    "title": "Professional terms",
+    "seo_title": "",
+    "seo_description": "",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Last updated LAST_UPDATED_DATE · Version POLICY_VERSION · Effective EFFECTIVE_DATE",
+          "id": "professional-terms-1"
+        },
+        {
+          "type": "paragraph",
+          "text": "PROFESSIONAL_TERMS_TEXT_TO_BE_WRITTEN_BY_LAWYER",
+          "id": "professional-terms-2"
+        }
+      ]
+    }
+  },
+  "cookie-policy": {
+    "slug": "cookie-policy",
+    "title": "Cookie policy",
+    "seo_title": "",
+    "seo_description": "",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Last updated LAST_UPDATED_DATE · Version POLICY_VERSION · Effective EFFECTIVE_DATE",
+          "id": "cookie-policy-1"
+        },
+        {
+          "type": "paragraph",
+          "text": "COOKIE_POLICY_TEXT_TO_BE_WRITTEN_BY_LAWYER",
+          "id": "cookie-policy-2"
+        }
+      ]
+    }
+  },
+  "acceptable-use-policy": {
+    "slug": "acceptable-use-policy",
+    "title": "Acceptable use policy",
+    "seo_title": "",
+    "seo_description": "",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Last updated LAST_UPDATED_DATE · Version POLICY_VERSION · Effective EFFECTIVE_DATE",
+          "id": "acceptable-use-policy-1"
+        },
+        {
+          "type": "paragraph",
+          "text": "ACCEPTABLE_USE_TEXT_TO_BE_WRITTEN_BY_LAWYER",
+          "id": "acceptable-use-policy-2"
+        }
+      ]
+    }
+  },
+  "complaints-procedure": {
+    "slug": "complaints-procedure",
+    "title": "Complaints procedure",
+    "seo_title": "",
+    "seo_description": "",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Last updated LAST_UPDATED_DATE · Version POLICY_VERSION · Effective EFFECTIVE_DATE",
+          "id": "complaints-procedure-1"
+        },
+        {
+          "type": "paragraph",
+          "text": "COMPLAINTS_PROCEDURE_TEXT_TO_BE_WRITTEN_BY_LAWYER",
+          "id": "complaints-procedure-2"
+        }
+      ]
+    }
+  },
+  "accessibility-statement": {
+    "slug": "accessibility-statement",
+    "title": "Accessibility statement",
+    "seo_title": "",
+    "seo_description": "",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Last updated LAST_UPDATED_DATE · Version POLICY_VERSION · Effective EFFECTIVE_DATE",
+          "id": "accessibility-statement-1"
+        },
+        {
+          "type": "paragraph",
+          "text": "ACCESSIBILITY_STATEMENT_TEXT",
+          "id": "accessibility-statement-2"
+        }
+      ]
+    }
+  },
+  "security": {
+    "slug": "security",
+    "title": "Security",
+    "seo_title": "",
+    "seo_description": "",
+    "content": {
+      "version": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Last updated LAST_UPDATED_DATE · Version POLICY_VERSION · Effective EFFECTIVE_DATE",
+          "id": "security-1"
+        },
+        {
+          "type": "paragraph",
+          "text": "SECURITY_STATEMENT_TEXT",
+          "id": "security-2"
+        }
+      ]
+    }
+  }
+}

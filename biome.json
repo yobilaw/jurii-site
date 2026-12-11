@@ -23,6 +23,7 @@
       "lib/**/*",
       "public/**/*",
       "*.ts",
+      "!next-env.d.ts",
       "*.tsx",
       "*.js",
       "*.jsx"

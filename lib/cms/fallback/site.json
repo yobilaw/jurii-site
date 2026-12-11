@@ -1,0 +1,241 @@
+{
+  "menu": {
+    "key": "main",
+    "label": "Main",
+    "items": [
+      {
+        "label": "Solicitors",
+        "destination_type": "internal",
+        "destination_value": "/solicitors",
+        "open_in_new_tab": false,
+        "children": []
+      },
+      {
+        "label": "Barristers",
+        "destination_type": "internal",
+        "destination_value": "/barristers",
+        "open_in_new_tab": false,
+        "children": []
+      },
+      {
+        "label": "Firms and chambers",
+        "destination_type": "internal",
+        "destination_value": "/firms-and-chambers",
+        "open_in_new_tab": false,
+        "children": []
+      },
+      {
+        "label": "Students",
+        "destination_type": "internal",
+        "destination_value": "/students",
+        "open_in_new_tab": false,
+        "children": []
+      },
+      {
+        "label": "Find legal help",
+        "destination_type": "internal",
+        "destination_value": "/find-legal-help",
+        "open_in_new_tab": false,
+        "children": []
+      },
+      {
+        "label": "Blog",
+        "destination_type": "internal",
+        "destination_value": "/blog",
+        "open_in_new_tab": false,
+        "children": []
+      }
+    ]
+  },
+  "footer": [
+    {
+      "id": "col-1",
+      "blocks": [
+        {
+          "id": "col-1-0",
+          "type": "title",
+          "text": "Platform"
+        },
+        {
+          "id": "col-1-1",
+          "type": "link_list",
+          "items": [
+            {
+              "label": "Solicitors",
+              "destination_type": "internal",
+              "destination_value": "/solicitors",
+              "open_in_new_tab": false
+            },
+            {
+              "label": "Barristers",
+              "destination_type": "internal",
+              "destination_value": "/barristers",
+              "open_in_new_tab": false
+            },
+            {
+              "label": "Firms & chambers",
+              "destination_type": "internal",
+              "destination_value": "/firms-and-chambers",
+              "open_in_new_tab": false
+            },
+            {
+              "label": "Students",
+              "destination_type": "internal",
+              "destination_value": "/students",
+              "open_in_new_tab": false
+            },
+            {
+              "label": "Find legal help",
+              "destination_type": "internal",
+              "destination_value": "/find-legal-help",
+              "open_in_new_tab": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "col-2",
+      "blocks": [
+        {
+          "id": "col-2-0",
+          "type": "title",
+          "text": "Company"
+        },
+        {
+          "id": "col-2-1",
+          "type": "link_list",
+          "items": [
+            {
+              "label": "About",
+              "destination_type": "internal",
+              "destination_value": "/about",
+              "open_in_new_tab": false
+            },
+            {
+              "label": "Founding members",
+              "destination_type": "internal",
+              "destination_value": "/founding-members",
+              "open_in_new_tab": false
+            },
+            {
+              "label": "Blog",
+              "destination_type": "internal",
+              "destination_value": "/blog",
+              "open_in_new_tab": false
+            },
+            {
+              "label": "Contact",
+              "destination_type": "internal",
+              "destination_value": "/contact",
+              "open_in_new_tab": false
+            },
+            {
+              "label": "Request a demo",
+              "destination_type": "internal",
+              "destination_value": "/demo",
+              "open_in_new_tab": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "col-3",
+      "blocks": [
+        {
+          "id": "col-3-0",
+          "type": "title",
+          "text": "Help"
+        },
+        {
+          "id": "col-3-1",
+          "type": "link_list",
+          "items": [
+            {
+              "label": "FAQ",
+              "destination_type": "internal",
+              "destination_value": "/faq",
+              "open_in_new_tab": false
+            },
+            {
+              "label": "Accessibility",
+              "destination_type": "internal",
+              "destination_value": "/legal/accessibility-statement",
+              "open_in_new_tab": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "col-4",
+      "blocks": [
+        {
+          "id": "col-4-0",
+          "type": "title",
+          "text": "Legal"
+        },
+        {
+          "id": "col-4-1",
+          "type": "link_list",
+          "items": [
+            {
+              "label": "Legal centre",
+              "destination_type": "internal",
+              "destination_value": "/legal",
+              "open_in_new_tab": false
+            },
+            {
+              "label": "Privacy policy",
+              "destination_type": "internal",
+              "destination_value": "/legal/privacy-policy",
+              "open_in_new_tab": false
+            },
+            {
+              "label": "Terms of use",
+              "destination_type": "internal",
+              "destination_value": "/legal/terms-of-use",
+              "open_in_new_tab": false
+            },
+            {
+              "label": "Cookie policy",
+              "destination_type": "internal",
+              "destination_value": "/legal/cookie-policy",
+              "open_in_new_tab": false
+            },
+            {
+              "label": "Acceptable use",
+              "destination_type": "internal",
+              "destination_value": "/legal/acceptable-use-policy",
+              "open_in_new_tab": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "display_name": "Jurii",
+    "legal_name": "LEGAL_COMPANY_NAME",
+    "logo": null,
+    "og_image": null,
+    "primary_email": "PRIMARY_EMAIL@jurii.io",
+    "primary_phone": "PRIMARY_PHONE_NUMBER",
+    "regulatory_statement": "Jurii is a technology platform, not a law firm, and does not give legal advice. Legal services are provided by the independent professionals you choose. © COPYRIGHT_YEAR LEGAL_COMPANY_NAME. Registered in England and Wales, company number COMPANY_NUMBER. Registered office: REGISTERED_ADDRESS. ICO registration: ICO_REGISTRATION_NUMBER.",
+    "seo_description": "Jurii is the professional platform where solicitors, barristers and clients find each other, communicate securely and work together. Starting in England and Wales.",
+    "seo_title": "Jurii: Legal work, connected",
+    "social_links": [
+      {
+        "label": "LinkedIn",
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/company/LINKEDIN_HANDLE"
+      },
+      {
+        "label": "X",
+        "platform": "twitter",
+        "url": "https://x.com/X_HANDLE"
+      }
+    ]
+  }
+}

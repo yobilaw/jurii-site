@@ -1,0 +1,437 @@
+{
+  "founding-application": {
+    "key": "founding-application",
+    "title": "Apply to join",
+    "description": "We review every application personally and reply within REPLY_TIME.",
+    "submit_label": "Apply to join",
+    "success_message": "Thank you. We have your application and will be in touch within REPLY_TIME.",
+    "error_message": "Something went wrong. Please try again, or email us.",
+    "fields": {
+      "version": 1,
+      "fields": [
+        {
+          "id": "founding-application-full_name",
+          "type": "text",
+          "name": "full_name",
+          "label": "Full name",
+          "required": true
+        },
+        {
+          "id": "founding-application-email",
+          "type": "email",
+          "name": "email",
+          "label": "Work email",
+          "required": true
+        },
+        {
+          "id": "founding-application-role",
+          "type": "select",
+          "name": "role",
+          "label": "I am a",
+          "required": true,
+          "options": [
+            {
+              "label": "Solicitor",
+              "value": "solicitor"
+            },
+            {
+              "label": "Barrister",
+              "value": "barrister"
+            },
+            {
+              "label": "Firm owner or partner",
+              "value": "firm_owner"
+            },
+            {
+              "label": "Chambers clerk or manager",
+              "value": "chambers"
+            },
+            {
+              "label": "Other legal professional",
+              "value": "other"
+            }
+          ]
+        },
+        {
+          "id": "founding-application-organisation",
+          "type": "text",
+          "name": "organisation",
+          "label": "Firm or chambers",
+          "required": true
+        },
+        {
+          "id": "founding-application-area_family",
+          "type": "checkbox",
+          "name": "area_family",
+          "label": "I practise family law",
+          "required": false
+        },
+        {
+          "id": "founding-application-area_immigration",
+          "type": "checkbox",
+          "name": "area_immigration",
+          "label": "I practise immigration law",
+          "required": false
+        },
+        {
+          "id": "founding-application-area_other",
+          "type": "checkbox",
+          "name": "area_other",
+          "label": "I practise in another area",
+          "required": false
+        },
+        {
+          "id": "founding-application-regulator_number",
+          "type": "text",
+          "name": "regulator_number",
+          "label": "SRA or BSB number (optional)",
+          "required": false
+        },
+        {
+          "id": "founding-application-team_size",
+          "type": "select",
+          "name": "team_size",
+          "label": "Team size",
+          "required": true,
+          "options": [
+            {
+              "label": "Just me",
+              "value": "1"
+            },
+            {
+              "label": "2–10",
+              "value": "2-10"
+            },
+            {
+              "label": "11–50",
+              "value": "11-50"
+            },
+            {
+              "label": "51+",
+              "value": "51+"
+            }
+          ]
+        },
+        {
+          "id": "founding-application-message",
+          "type": "textarea",
+          "name": "message",
+          "label": "What would make Jurii most useful to you? (optional)",
+          "required": false
+        },
+        {
+          "id": "founding-application-consent",
+          "type": "checkbox",
+          "name": "consent",
+          "label": "I agree to Jurii contacting me about this application",
+          "required": true
+        }
+      ]
+    }
+  },
+  "demo-request": {
+    "key": "demo-request",
+    "title": "Book a walkthrough",
+    "description": "Tell us a little about your organisation and we will find a time that suits you.",
+    "submit_label": "Request a demo",
+    "success_message": "Thank you. We will be in touch within REPLY_TIME to arrange a time.",
+    "error_message": "Something went wrong. Please try again, or email us.",
+    "fields": {
+      "version": 1,
+      "fields": [
+        {
+          "id": "demo-request-full_name",
+          "type": "text",
+          "name": "full_name",
+          "label": "Full name",
+          "required": true
+        },
+        {
+          "id": "demo-request-email",
+          "type": "email",
+          "name": "email",
+          "label": "Work email",
+          "required": true
+        },
+        {
+          "id": "demo-request-organisation",
+          "type": "text",
+          "name": "organisation",
+          "label": "Organisation",
+          "required": true
+        },
+        {
+          "id": "demo-request-organisation_type",
+          "type": "select",
+          "name": "organisation_type",
+          "label": "Organisation type",
+          "required": true,
+          "options": [
+            {
+              "label": "Law firm",
+              "value": "firm"
+            },
+            {
+              "label": "Chambers",
+              "value": "chambers"
+            },
+            {
+              "label": "Sole practitioner",
+              "value": "sole"
+            },
+            {
+              "label": "Other",
+              "value": "other"
+            }
+          ]
+        },
+        {
+          "id": "demo-request-team_size",
+          "type": "select",
+          "name": "team_size",
+          "label": "Team size",
+          "required": true,
+          "options": [
+            {
+              "label": "1",
+              "value": "1"
+            },
+            {
+              "label": "2–10",
+              "value": "2-10"
+            },
+            {
+              "label": "11–50",
+              "value": "11-50"
+            },
+            {
+              "label": "51+",
+              "value": "51+"
+            }
+          ]
+        },
+        {
+          "id": "demo-request-phone",
+          "type": "tel",
+          "name": "phone",
+          "label": "Phone (optional)",
+          "required": false
+        },
+        {
+          "id": "demo-request-see_instructions",
+          "type": "checkbox",
+          "name": "see_instructions",
+          "label": "Show me instructions",
+          "required": false
+        },
+        {
+          "id": "demo-request-see_enquiries",
+          "type": "checkbox",
+          "name": "see_enquiries",
+          "label": "Show me client enquiries",
+          "required": false
+        },
+        {
+          "id": "demo-request-see_profiles",
+          "type": "checkbox",
+          "name": "see_profiles",
+          "label": "Show me profiles",
+          "required": false
+        },
+        {
+          "id": "demo-request-see_team",
+          "type": "checkbox",
+          "name": "see_team",
+          "label": "Show me team and roles",
+          "required": false
+        },
+        {
+          "id": "demo-request-message",
+          "type": "textarea",
+          "name": "message",
+          "label": "Anything else? (optional)",
+          "required": false
+        },
+        {
+          "id": "demo-request-consent",
+          "type": "checkbox",
+          "name": "consent",
+          "label": "I agree to Jurii contacting me about this request",
+          "required": true
+        }
+      ]
+    }
+  },
+  "contact": {
+    "key": "contact",
+    "title": "Send us a message",
+    "description": "",
+    "submit_label": "Send message",
+    "success_message": "Thank you. We will reply within REPLY_TIME.",
+    "error_message": "Something went wrong. Please try again, or email us.",
+    "fields": {
+      "version": 1,
+      "fields": [
+        {
+          "id": "contact-full_name",
+          "type": "text",
+          "name": "full_name",
+          "label": "Full name",
+          "required": true
+        },
+        {
+          "id": "contact-email",
+          "type": "email",
+          "name": "email",
+          "label": "Email",
+          "required": true
+        },
+        {
+          "id": "contact-topic",
+          "type": "select",
+          "name": "topic",
+          "label": "Topic",
+          "required": true,
+          "options": [
+            {
+              "label": "General question",
+              "value": "general"
+            },
+            {
+              "label": "Support",
+              "value": "support"
+            },
+            {
+              "label": "Founding members",
+              "value": "founding"
+            },
+            {
+              "label": "Partnerships",
+              "value": "partnerships"
+            },
+            {
+              "label": "Press",
+              "value": "press"
+            },
+            {
+              "label": "Something else",
+              "value": "other"
+            }
+          ]
+        },
+        {
+          "id": "contact-message",
+          "type": "textarea",
+          "name": "message",
+          "label": "Message",
+          "required": true
+        },
+        {
+          "id": "contact-consent",
+          "type": "checkbox",
+          "name": "consent",
+          "label": "I agree to Jurii contacting me about this message",
+          "required": true
+        }
+      ]
+    }
+  },
+  "student-list": {
+    "key": "student-list",
+    "title": "Join the student list",
+    "description": "Tell us where you study and what interests you. We will let you know when student profiles open.",
+    "submit_label": "Join the list",
+    "success_message": "You are on the list. We will be in touch.",
+    "error_message": "Something went wrong. Please try again.",
+    "fields": {
+      "version": 1,
+      "fields": [
+        {
+          "id": "student-list-full_name",
+          "type": "text",
+          "name": "full_name",
+          "label": "Full name",
+          "required": true
+        },
+        {
+          "id": "student-list-email",
+          "type": "email",
+          "name": "email",
+          "label": "Email",
+          "required": true
+        },
+        {
+          "id": "student-list-institution",
+          "type": "text",
+          "name": "institution",
+          "label": "University or college",
+          "required": true
+        },
+        {
+          "id": "student-list-stage",
+          "type": "select",
+          "name": "stage",
+          "label": "Stage",
+          "required": true,
+          "options": [
+            {
+              "label": "Undergraduate",
+              "value": "undergraduate"
+            },
+            {
+              "label": "Postgraduate / conversion",
+              "value": "postgraduate"
+            },
+            {
+              "label": "SQE preparation",
+              "value": "sqe"
+            },
+            {
+              "label": "Bar course",
+              "value": "bar"
+            },
+            {
+              "label": "Pupil or trainee",
+              "value": "trainee"
+            }
+          ]
+        },
+        {
+          "id": "student-list-interests",
+          "type": "text",
+          "name": "interests",
+          "label": "Areas of interest (optional)",
+          "required": false
+        },
+        {
+          "id": "student-list-consent",
+          "type": "checkbox",
+          "name": "consent",
+          "label": "I agree to Jurii contacting me about student access",
+          "required": true
+        }
+      ]
+    }
+  },
+  "newsletter": {
+    "key": "newsletter",
+    "title": "Updates from the team",
+    "description": "",
+    "submit_label": "Subscribe",
+    "success_message": "Subscribed. Thank you.",
+    "error_message": "Something went wrong. Please try again.",
+    "fields": {
+      "version": 1,
+      "fields": [
+        {
+          "id": "newsletter-email",
+          "type": "email",
+          "name": "email",
+          "label": "Email",
+          "required": true,
+          "placeholder": "you@firm.co.uk"
+        }
+      ]
+    }
+  }
+}

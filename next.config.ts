@@ -1,15 +1,14 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from "next"
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  images: {
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "images.unsplash.com"
-      }
+  // Addresses used by the previous site.
+  async redirects() {
+    return [
+      { source: "/join-waitlist", destination: "/founding-members", permanent: true },
+      { source: "/request-demo", destination: "/demo", permanent: true },
+      { source: "/privacy", destination: "/legal/privacy-policy", permanent: true },
     ]
-  }
-};
+  },
+}
 
-export default nextConfig;
+export default nextConfig
