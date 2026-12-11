@@ -119,3 +119,7 @@
     animation: none;
   }
 }
+
+html[data-consent] [data-first-visit] {
+  display: none;
+}

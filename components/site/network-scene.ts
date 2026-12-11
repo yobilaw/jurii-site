@@ -215,9 +215,25 @@ export async function startNetwork(host: HTMLElement, dark: boolean): Promise<()
   })
   watcher.observe(host)
   resize()
-  if (!still) frame = requestAnimationFrame(loop)
+
+  // Phones get a still frame until the first touch or scroll, so the animation
+  // does not compete with the page while it is loading.
+  const wake = ["scroll", "pointerdown", "keydown"] as const
+  const stopWaiting = () => {
+    for (const type of wake) window.removeEventListener(type, animate)
+  }
+  function animate() {
+    stopWaiting()
+    frame = requestAnimationFrame(loop)
+  }
+  if (!still) {
+    if (window.matchMedia("(max-width: 767px)").matches) {
+      for (const type of wake) window.addEventListener(type, animate, { passive: true })
+    } else animate()
+  }
 
   return () => {
+    stopWaiting()
     cancelAnimationFrame(frame)
     resizer.disconnect()
     watcher.disconnect()

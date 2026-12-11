@@ -13,6 +13,15 @@ test("old addresses redirect and unknown ones are not found", async ({ page, req
   expect((await request.get("/og/no-such-page")).status()).toBe(404)
 })
 
+test("title and description are in the head", async ({ request }) => {
+  for (const route of ["/", "/solicitors", "/find-legal-help"]) {
+    const html = await (await request.get(route)).text()
+    const head = html.slice(0, html.indexOf("</head>"))
+    expect(head).toContain("<title>")
+    expect(head).toContain('name="description"')
+  }
+})
+
 test("the mobile menu opens and navigates", async ({ page, isMobile }) => {
   test.skip(!isMobile, "the menu button only shows on small screens")
   await page.goto("/")
@@ -37,6 +46,7 @@ test("no analytics before consent, and the choice is remembered", async ({ page 
   await expect(banner).toBeHidden()
 
   await page.getByRole("button", { name: "Cookie settings" }).click()
+  await expect(banner).toBeVisible()
   await expect(banner.getByRole("checkbox", { name: /Analytics/ })).not.toBeChecked()
   expect(analytics).toEqual([])
 })

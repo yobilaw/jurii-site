@@ -1,6 +1,9 @@
 import type { NextConfig } from "next"
 
 const nextConfig: NextConfig = {
+  // Always put the title and description in <head>, rather than streaming them
+  // into the body when the CMS is slow to answer.
+  htmlLimitedBots: /.*/,
   // Addresses used by the previous site.
   async redirects() {
     return [

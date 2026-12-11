@@ -16,14 +16,30 @@ export function NetworkCanvas({ dark = false, className }: { dark?: boolean; cla
     if (!host) return
     let stop: (() => void) | undefined
     let cancelled = false
-    startNetwork(host, dark)
-      .then((cleanup) => {
-        if (cancelled) cleanup()
-        else stop = cleanup
-      })
-      .catch(() => {})
+    let timer: number | undefined
+    const start = () => {
+      startNetwork(host, dark)
+        .then((cleanup) => {
+          if (cancelled) cleanup()
+          else stop = cleanup
+        })
+        .catch(() => {})
+    }
+    // three.js is only fetched once the network is actually on screen (never
+    // where CSS hides it), and after the page has had a moment to settle.
+    const watcher = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return
+      watcher.disconnect()
+      timer = window.setTimeout(() => {
+        if ("requestIdleCallback" in window) window.requestIdleCallback(start, { timeout: 1500 })
+        else start()
+      }, 600)
+    })
+    watcher.observe(host)
     return () => {
       cancelled = true
+      watcher.disconnect()
+      window.clearTimeout(timer)
       stop?.()
     }
   }, [dark])

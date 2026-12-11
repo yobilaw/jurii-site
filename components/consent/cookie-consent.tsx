@@ -10,9 +10,10 @@ const choice =
   "min-h-11 flex-1 rounded-lg bg-violet px-4 text-sm font-semibold text-white hover:bg-violet-deep"
 
 export function CookieConsent() {
-  // The server cannot know the choice, so nothing is shown until the browser reads it.
-  const raw = useSyncExternalStore(subscribe, readRaw, () => undefined)
-  const consent = parseConsent(raw ?? null)
+  // The banner is part of the server HTML so it paints with the page. For
+  // returning visitors a script in the layout hides it before that paint.
+  const raw = useSyncExternalStore(subscribe, readRaw, () => null)
+  const consent = parseConsent(raw)
   const [managing, setManaging] = useState(false)
   const [analytics, setAnalytics] = useState(false)
 
@@ -29,7 +30,7 @@ export function CookieConsent() {
     saveConsent({ analytics: allowed })
     setManaging(false)
   }
-  const show = raw !== undefined && (managing || !consent)
+  const show = managing || !consent
 
   return (
     <>
@@ -37,6 +38,7 @@ export function CookieConsent() {
       {show && (
         <section
           aria-label="Cookies"
+          data-first-visit={managing ? undefined : true}
           className="fixed inset-x-3 bottom-3 z-50 mx-auto flex max-h-[80vh] max-w-xl flex-col gap-4 overflow-y-auto rounded-2xl border bg-white p-5 text-ink shadow-[0_24px_60px_-20px_rgba(22,10,58,0.45)] md:p-6"
         >
           <div className="flex flex-col gap-1.5">

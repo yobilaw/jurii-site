@@ -44,6 +44,8 @@ const columns = {
 export function CardGridBlock({ block }: { block: CardGrid }) {
   // Cards with no heading, icon or link read as a row of principles.
   const plain = !block.heading && block.cards.every((card) => !card.icon && !card.cta)
+  // Without a section heading the card titles are the next level down from h1.
+  const Title = block.heading ? "h3" : "h2"
   return (
     <Section>
       <SectionHead heading={block.heading} intro={block.intro} />
@@ -71,7 +73,7 @@ export function CardGridBlock({ block }: { block: CardGrid }) {
                   </span>
                 )
               )}
-              <h3 className="text-xl font-semibold tracking-tight">{card.title}</h3>
+              <Title className="text-xl font-semibold tracking-tight">{card.title}</Title>
               {card.body && (
                 <p className="break-words text-[15px] leading-relaxed text-muted-foreground">
                   {card.body}

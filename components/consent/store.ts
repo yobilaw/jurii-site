@@ -1,7 +1,7 @@
 // The visitor's cookie choice, kept in localStorage.
 export type Consent = { analytics: boolean }
 
-const KEY = "jurii-consent-v1"
+export const KEY = "jurii-consent-v1"
 const CHANGED = "jurii-consent-changed"
 export const OPEN_SETTINGS = "jurii-cookie-settings"
 
