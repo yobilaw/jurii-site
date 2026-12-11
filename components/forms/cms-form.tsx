@@ -1,5 +1,6 @@
 "use client"
 
+import Link from "next/link"
 import { useActionState, useId } from "react"
 import { type FormState, submitForm } from "@/app/actions/submit-form"
 import type { CmsForm as Form, FormField } from "@/lib/cms/types"
@@ -98,6 +99,13 @@ export function CmsForm({ form, variant = "card" }: { form: Form; variant?: "car
           {pending ? "Sending…" : form.submit_label}
         </button>
         {message}
+        <p className="text-sm text-muted-foreground">
+          See our{" "}
+          <Link href="/legal/privacy-policy" className="text-violet underline">
+            privacy policy
+          </Link>{" "}
+          for how we use your details.
+        </p>
       </div>
     </form>
   )

@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { JetBrains_Mono, TASA_Orbiter } from "next/font/google"
 import { draftMode } from "next/headers"
 import type { ReactNode } from "react"
+import { CookieConsent } from "@/components/consent/cookie-consent"
 import { Footer } from "@/components/site/footer"
 import { Header } from "@/components/site/header"
 import { getFooter, getForm, getMenu, getSettings } from "@/lib/cms/content"
@@ -52,6 +53,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
         <Header links={links} />
         <main>{children}</main>
         <Footer columns={footer} settings={settings} newsletter={newsletter} />
+        <CookieConsent />
       </body>
     </html>
   )
