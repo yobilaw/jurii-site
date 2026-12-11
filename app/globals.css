@@ -123,3 +123,16 @@
 html[data-consent] [data-first-visit] {
   display: none;
 }
+
+html:has(#mobile-menu[open]) {
+  overflow: hidden;
+}
+
+@media print {
+  body > header,
+  body > footer,
+  [data-print-hide] {
+    /* biome-ignore lint/complexity/noImportantStyles: must beat the utility classes */
+    display: none !important;
+  }
+}

@@ -17,7 +17,6 @@
     "includes": [
       "app/**/*",
       "components/**/*",
-      "!components/ui",
       "actions/**/*",
       "hooks/**/*",
       "lib/**/*",

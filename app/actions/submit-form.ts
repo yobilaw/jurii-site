@@ -1,6 +1,8 @@
 "use server"
 
 import { headers } from "next/headers"
+import { after } from "next/server"
+import { acknowledge } from "@/lib/acknowledge"
 import { cmsConfigured, cmsFetch } from "@/lib/cms/client"
 import { getForm } from "@/lib/cms/content"
 
@@ -50,7 +52,12 @@ export async function submitForm(
       },
       body: JSON.stringify(payload),
     })
-    if (res.ok) return { status: "ok", message: form.success_message }
+    if (res.ok) {
+      const trapped = Boolean(form.honeypot_field && payload[form.honeypot_field])
+      const email = payload.email
+      if (!trapped && typeof email === "string") after(() => acknowledge(email))
+      return { status: "ok", message: form.success_message }
+    }
     if (res.status === 404) return closed
     const body = (await res.json().catch(() => null)) as {
       errors?: Record<string, string[]>

@@ -1,15 +1,17 @@
 "use client"
 
-import { useEffect, useRef } from "react"
+import { useEffect, useRef, useState } from "react"
 import { cn } from "@/lib/utils"
+import { NetworkArt } from "./network-art"
 import { startNetwork } from "./network-scene"
 
 /**
  * The three.js network. Decorative: it stops while off screen, draws a single
- * still frame for reduced motion, and is simply absent without WebGL.
+ * still frame for reduced motion, and shows a still drawing without WebGL.
  */
 export function NetworkCanvas({ dark = false, className }: { dark?: boolean; className?: string }) {
   const ref = useRef<HTMLDivElement>(null)
+  const [failed, setFailed] = useState(false)
 
   useEffect(() => {
     const host = ref.current
@@ -23,7 +25,7 @@ export function NetworkCanvas({ dark = false, className }: { dark?: boolean; cla
           if (cancelled) cleanup()
           else stop = cleanup
         })
-        .catch(() => {})
+        .catch(() => setFailed(true))
     }
     // three.js is only fetched once the network is actually on screen (never
     // where CSS hides it), and after the page has had a moment to settle.
@@ -44,5 +46,9 @@ export function NetworkCanvas({ dark = false, className }: { dark?: boolean; cla
     }
   }, [dark])
 
-  return <div ref={ref} aria-hidden="true" className={cn("pointer-events-none", className)} />
+  return (
+    <div ref={ref} aria-hidden="true" className={cn("pointer-events-none", className)}>
+      {failed && <NetworkArt seed={9} dark={dark} />}
+    </div>
+  )
 }

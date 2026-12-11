@@ -38,6 +38,7 @@ export function CookieConsent() {
       {show && (
         <section
           aria-label="Cookies"
+          data-print-hide
           data-first-visit={managing ? undefined : true}
           className="fixed inset-x-3 bottom-3 z-50 mx-auto flex max-h-[80vh] max-w-xl flex-col gap-4 overflow-y-auto rounded-2xl border bg-white p-5 text-ink shadow-[0_24px_60px_-20px_rgba(22,10,58,0.45)] md:p-6"
         >

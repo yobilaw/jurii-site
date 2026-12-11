@@ -1,8 +1,11 @@
 import { defineConfig, devices } from "@playwright/test"
 
 const port = 3917
+const cms = "http://localhost:3919"
+const env = { CMS_API_URL: cms, CMS_API_KEY: "test", RESEND_API_KEY: "", FORM_REPLY_FROM: "" }
 
-// Tests run against a production build without a CMS, so content is the built-in copy.
+// Tests build the site against a stand-in CMS that only has blog posts, so
+// every other page is the built-in copy.
 export default defineConfig({
   testDir: "tests",
   fullyParallel: true,
@@ -18,10 +21,14 @@ export default defineConfig({
     { name: "desktop", use: { ...devices["Desktop Chrome"] } },
     { name: "mobile", use: { ...devices["Pixel 7"] } },
   ],
-  webServer: {
-    command: `npx next start -p ${port}`,
-    url: `http://localhost:${port}`,
-    reuseExistingServer: !process.env.CI,
-    env: { CMS_API_URL: "", CMS_API_KEY: "" },
-  },
+  webServer: [
+    { command: "node tests/mock-cms.mjs", url: `${cms}/health`, reuseExistingServer: false },
+    {
+      command: `npx next build && npx next start -p ${port}`,
+      url: `http://localhost:${port}`,
+      reuseExistingServer: false,
+      timeout: 240_000,
+      env,
+    },
+  ],
 })

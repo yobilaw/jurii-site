@@ -1,6 +1,9 @@
 import { cn } from "@/lib/utils"
 import { HubShape } from "./hub"
 
+/** A stable seed for a page's artwork. */
+export const seedFor = (text: string) => [...text].reduce((sum, c) => sum + c.charCodeAt(0), 0)
+
 /** A small still network with one hub. The same seed always draws the same picture. */
 export function NetworkArt({
   seed = 1,

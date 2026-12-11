@@ -22,10 +22,16 @@ test("title and description are in the head", async ({ request }) => {
   }
 })
 
-test("the mobile menu opens and navigates", async ({ page, isMobile }) => {
+test("the mobile menu opens, closes with Escape and navigates", async ({ page, isMobile }) => {
   test.skip(!isMobile, "the menu button only shows on small screens")
   await page.goto("/")
   await page.getByRole("button", { name: "Reject all" }).click()
+  const menu = page.getByRole("dialog", { name: "Menu" })
+  await page.getByRole("button", { name: "Open menu" }).click()
+  // Focus moves into the menu and the page behind cannot be reached.
+  await expect(menu.locator(":focus")).toHaveCount(1)
+  await page.keyboard.press("Escape")
+  await expect(menu).toBeHidden()
   await page.getByRole("button", { name: "Open menu" }).click()
   await page.locator("#mobile-menu").getByRole("link", { name: "Barristers" }).click()
   await expect(page).toHaveURL(/\/barristers$/)
