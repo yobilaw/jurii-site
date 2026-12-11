@@ -28,10 +28,23 @@ export function cmsFetch(path: string, init: RequestInit = {}) {
   return fetch(`${baseUrl}${path}`, { ...init, headers, signal: AbortSignal.timeout(10_000) })
 }
 
+const RETRY_SECONDS = [1, 2, 4]
+
+/** A read that waits and tries again when the CMS rate limit (429) is hit. */
+export async function cmsRead(path: string, init: RequestInit = {}) {
+  for (let attempt = 0; ; attempt++) {
+    const res = await cmsFetch(path, init)
+    if (res.status !== 429 || attempt === RETRY_SECONDS.length) return res
+    const asked = Number(res.headers.get("Retry-After")) || 0
+    const seconds = Math.min(Math.max(asked, RETRY_SECONDS[attempt]), 10)
+    await new Promise((resolve) => setTimeout(resolve, seconds * 1000))
+  }
+}
+
 /** A cached read. Returns null for 404 or when the CMS is not configured. */
 export async function cmsGet<T>(path: string, cacheTags: string[]): Promise<T | null> {
   if (!cmsConfigured) return null
-  const res = await cmsFetch(path, { next: { tags: cacheTags, revalidate: 600 } })
+  const res = await cmsRead(path, { next: { tags: cacheTags, revalidate: 600 } })
   if (res.status === 404) return null
   if (!res.ok) throw new CmsError(res.status, path)
   return (await res.json()) as T

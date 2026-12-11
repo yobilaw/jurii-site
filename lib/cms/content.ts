@@ -1,4 +1,5 @@
 import "server-only"
+import { unstable_cache } from "next/cache"
 import { cache } from "react"
 import { cmsConfigured, cmsGet, previewItem, tags } from "./client"
 import fallbackForms from "./fallback/forms.json"
@@ -31,10 +32,20 @@ async function soft<T>(read: Promise<T | null>): Promise<T | null> {
   }
 }
 
+/**
+ * Every published page, in one request. Asking page by page would spend the
+ * CMS rate limit on unpublished slugs, because "not found" is never cached.
+ */
+const listPages = cache(async (): Promise<Page[]> => {
+  const read = cmsGet<Page[]>("/pages", [tags.pages])
+  // Where the built-in copy can stand in, a CMS error must not break the build.
+  return (await (useFallback ? soft(read) : read)) ?? []
+})
+
 export const getPage = cache(async (slug: string): Promise<Page | null> => {
   const preview = await previewItem("page", slug)
   if (preview) return preview
-  const live = await cmsGet<Page>(`/pages/${encodeURIComponent(slug)}`, [tags.page(slug)])
+  const live = (await listPages()).find((page) => page.slug === slug)
   if (live) return live
   return useFallback && Object.hasOwn(pages, slug) ? pages[slug] : null
 })
@@ -71,8 +82,17 @@ export const getSettings = cache(async (): Promise<SiteSettings> => {
   return (await soft(cmsGet<SiteSettings>("/site-settings", [tags.settings]))) ?? site.settings
 })
 
+/** Caches the answer even when it is "not published", which `fetch` would not. */
+function readForm(key: string) {
+  return unstable_cache(
+    () => cmsGet<CmsForm>(`/forms/${encodeURIComponent(key)}`, [tags.form(key)]),
+    ["cms-form", key],
+    { tags: [tags.form(key)], revalidate: 600 },
+  )()
+}
+
 export const getForm = cache(async (key: string): Promise<CmsForm | null> => {
-  const live = await soft(cmsGet<CmsForm>(`/forms/${encodeURIComponent(key)}`, [tags.form(key)]))
+  const live = await soft(readForm(key))
   // Forms stay visible while unpublished; submitting reports that they are closed.
   return live ?? (Object.hasOwn(forms, key) ? forms[key] : null)
 })
