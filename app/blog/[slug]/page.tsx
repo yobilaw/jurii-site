@@ -2,9 +2,11 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { Blocks } from "@/components/blocks/render"
+import { JsonLd } from "@/components/site/json-ld"
 import { Container, Eyebrow } from "@/components/site/ui"
 import { getPost } from "@/lib/cms/content"
 import { pageMetadata } from "@/lib/cms/metadata"
+import { article } from "@/lib/structured-data"
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -21,6 +23,7 @@ export default async function ArticlePage({ params }: Props) {
 
   return (
     <article>
+      <JsonLd data={article(post)} />
       <Container className="flex max-w-3xl flex-col gap-6 pt-16 pb-4">
         <Eyebrow>
           <Link href="/blog" className="text-violet">

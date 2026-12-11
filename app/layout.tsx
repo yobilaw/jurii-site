@@ -5,9 +5,11 @@ import type { ReactNode } from "react"
 import { CookieConsent } from "@/components/consent/cookie-consent"
 import { Footer } from "@/components/site/footer"
 import { Header } from "@/components/site/header"
+import { JsonLd } from "@/components/site/json-ld"
 import { getFooter, getForm, getMenu, getSettings } from "@/lib/cms/content"
 import { linkHref } from "@/lib/cms/links"
 import { siteUrl } from "@/lib/site-url"
+import { organization } from "@/lib/structured-data"
 import { cn } from "@/lib/utils"
 import "./globals.css"
 
@@ -50,6 +52,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
             </a>
           </p>
         )}
+        <JsonLd data={organization(settings.display_name)} />
         <Header links={links} />
         <main>{children}</main>
         <Footer columns={footer} settings={settings} newsletter={newsletter} />
