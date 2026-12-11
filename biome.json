@@ -21,6 +21,7 @@
       "actions/**/*",
       "hooks/**/*",
       "lib/**/*",
+      "tests/**/*",
       "public/**/*",
       "*.ts",
       "!next-env.d.ts",
